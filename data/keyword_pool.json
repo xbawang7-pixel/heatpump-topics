@@ -12418,5 +12418,65 @@
     "sample_title": "UK to invest £9.5m in Ukraine windfarm to bolster war-hit energy system",
     "sample_link": "https://www.reddit.com/r/energy/comments/1y6ho6l/uk_to_invest_95m_in_ukraine_windfarm_to_bolster/",
     "keyword_validated": false
+  },
+  "vrf system flexibility for commercial projects": {
+    "keyword": "VRF system flexibility for commercial projects",
+    "region": "europe",
+    "product_category": "air_conditioner",
+    "content_format": "buyer_faq",
+    "first_seen": "2026-12-01",
+    "last_seen": "2026-12-01",
+    "times_seen": 1,
+    "sample_title": "Nuevo GREE GMV9 Flex",
+    "sample_link": "https://www.climanoticias.com/texto-diario/mostrar/6109095/nuevo-gree-gmv9-flex",
+    "keyword_validated": false
+  },
+  "hvac technician training and workforce development": {
+    "keyword": "HVAC technician training and workforce development",
+    "region": "global",
+    "product_category": "both",
+    "content_format": "blog",
+    "first_seen": "2026-12-01",
+    "last_seen": "2026-12-01",
+    "times_seen": 1,
+    "sample_title": "Bring Back the Trades Expands Skills Expo Series for 2027",
+    "sample_link": "https://www.achrnews.com/articles/167040-bring-back-the-trades-expands-skills-expo-series-for-2027",
+    "keyword_validated": false
+  },
+  "hvac permitting and installation regulations": {
+    "keyword": "HVAC permitting and installation regulations",
+    "region": "global",
+    "product_category": "both",
+    "content_format": "blog",
+    "first_seen": "2026-12-01",
+    "last_seen": "2026-12-01",
+    "times_seen": 1,
+    "sample_title": "Senate Passes Permitting Reform Bill Backed by HVAC, Construction Groups",
+    "sample_link": "https://www.achrnews.com/articles/167030-senate-passes-permitting-reform-bill-backed-by-hvac-construction-groups",
+    "keyword_validated": false
+  },
+  "hvac business marketing strategies for contractors": {
+    "keyword": "HVAC business marketing strategies for contractors",
+    "region": "global",
+    "product_category": "both",
+    "content_format": "blog",
+    "first_seen": "2026-12-01",
+    "last_seen": "2026-12-01",
+    "times_seen": 1,
+    "sample_title": "Don’t ‘Do’ Social Media: 4 Basic Rules for HVAC Contractors",
+    "sample_link": "https://www.achrnews.com/articles/167036-dont-do-social-media-4-basic-rules-for-hvac-contractors",
+    "keyword_validated": false
+  },
+  "hvac supplier audit and compliance standards": {
+    "keyword": "HVAC supplier audit and compliance standards",
+    "region": "global",
+    "product_category": "both",
+    "content_format": "buyer_faq",
+    "first_seen": "2026-12-01",
+    "last_seen": "2026-12-01",
+    "times_seen": 1,
+    "sample_title": "Panasonic HVAC & CC Announces Personnel Change of Audit & Supervisory Board Member",
+    "sample_link": "https://news.panasonic.com/global/press/en261201-7",
+    "keyword_validated": false
   }
 }
