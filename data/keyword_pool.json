@@ -8885,8 +8885,8 @@
     "product_category": "both",
     "content_format": "buyer_faq",
     "first_seen": "2026-10-18",
-    "last_seen": "2026-10-18",
-    "times_seen": 1,
+    "last_seen": "2026-12-02",
+    "times_seen": 2,
     "sample_title": "Saturday Night Live Sketch Goofs on the HVAC Industry",
     "sample_link": "https://www.achrnews.com/blogs/17-opinions/post/166791-saturday-night-live-sketch-goofs-on-the-hvac-industry",
     "keyword_validated": false
@@ -12477,6 +12477,30 @@
     "times_seen": 1,
     "sample_title": "Panasonic HVAC & CC Announces Personnel Change of Audit & Supervisory Board Member",
     "sample_link": "https://news.panasonic.com/global/press/en261201-7",
+    "keyword_validated": false
+  },
+  "energy efficient residential air conditioning savings": {
+    "keyword": "energy efficient residential air conditioning savings",
+    "region": "europe",
+    "product_category": "air_conditioner",
+    "content_format": "blog",
+    "first_seen": "2026-12-02",
+    "last_seen": "2026-12-02",
+    "times_seen": 1,
+    "sample_title": "Haier presenta sus ofertas en aire acondicionado y climatización para el Black Friday",
+    "sample_link": "https://www.climanoticias.com/texto-diario/mostrar/6110946/haier-presenta-ofertas-aire-acondicionado-climatizacion-black-friday",
+    "keyword_validated": false
+  },
+  "hvac industry professional networking": {
+    "keyword": "HVAC industry professional networking",
+    "region": "south_america",
+    "product_category": "both",
+    "content_format": "blog",
+    "first_seen": "2026-12-02",
+    "last_seen": "2026-12-02",
+    "times_seen": 1,
+    "sample_title": "Comitê de Mulheres reúne profissionais do HVAC-R em São Paulo",
+    "sample_link": "https://revistadofrio.com.br/coquetel-mulheres-hvac-r-sao-paulo/",
     "keyword_validated": false
   }
 }
