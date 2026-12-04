@@ -52,6 +52,32 @@
     "published": "2026-11-30T22:01:23+00:00"
   },
   {
+    "id": "7b9b0c73592bf07f",
+    "title": "AREA launches €1,000 video competition",
+    "link": "https://www.coolingpost.com/world-news/area-launches-e1000-video-competition/",
+    "summary": "<p>BELGIUM: European contractors association AREA is inviting entries for its 2027 European Rising Stars video competition, placing the spotlight on excellence and innovation among young professionals in RACHP....</p>\n<p class=\"text-end\"><a class=\"btn btn-outline-secondary picostrap-read-more-link mt-3\" href=\"https://www.coolingpost.com/world-news/area-launches-e1000-video-competition/\">Read More.",
+    "source_type": "news",
+    "source_name": "Cooling Post (欧洲制冷/热泵行业媒体)",
+    "region": "europe",
+    "country": "UK",
+    "language": "en",
+    "engagement": null,
+    "published": "2026-12-04T12:24:43+00:00"
+  },
+  {
+    "id": "322a79178925416d",
+    "title": "Stackable ground-source R290 heat pump",
+    "link": "https://www.coolingpost.com/products/stackable-ground-source-r290-heat-pump/",
+    "summary": "<p>LIECHTENSTEIN: Hoval is expanding its portfolio to include an R290 ground-source heat pump solution for single-family and two-family homes....</p>\n<p class=\"text-end\"><a class=\"btn btn-outline-secondary picostrap-read-more-link mt-3\" href=\"https://www.coolingpost.com/products/stackable-ground-source-r290-heat-pump/\">Read More...</a></p>\n<p>The post <a href=\"https://www.coolingpost.com/products/",
+    "source_type": "news",
+    "source_name": "Cooling Post (欧洲制冷/热泵行业媒体)",
+    "region": "europe",
+    "country": "UK",
+    "language": "en",
+    "engagement": null,
+    "published": "2026-12-04T10:28:15+00:00"
+  },
+  {
     "id": "3805b8cc69b90af5",
     "title": "EHPA honours the best",
     "link": "https://www.coolingpost.com/world-news/ehpa-honours-the-best/",
@@ -156,32 +182,6 @@
     "published": "2026-12-01T19:43:52+00:00"
   },
   {
-    "id": "782ee25334e8dbe5",
-    "title": "Schneider and Veolia partner on liquid cooling",
-    "link": "https://www.coolingpost.com/world-news/schneider-and-veolia-partner-on-liquid-cooling/",
-    "summary": "<p>FRANCE: Environmental services company Veolia is to collaborate with Schneider Electric to address the growing service requirements of liquid-cooled data centres....</p>\n<p class=\"text-end\"><a class=\"btn btn-outline-secondary picostrap-read-more-link mt-3\" href=\"https://www.coolingpost.com/world-news/schneider-and-veolia-partner-on-liquid-cooling/\">Read More...</a></p>\n<p>The post <a href=\"http",
-    "source_type": "news",
-    "source_name": "Cooling Post (欧洲制冷/热泵行业媒体)",
-    "region": "europe",
-    "country": "UK",
-    "language": "en",
-    "engagement": null,
-    "published": "2026-12-01T19:13:00+00:00"
-  },
-  {
-    "id": "31d83c5cce644bdf",
-    "title": "Compact suspended AHU",
-    "link": "https://www.coolingpost.com/products/compact-suspended-ahu/",
-    "summary": "<p>GERMANY: The ECO Flat suspended air handling unit is a new compact ventilation solution for commercial buildings from the FläktGroup....</p>\n<p class=\"text-end\"><a class=\"btn btn-outline-secondary picostrap-read-more-link mt-3\" href=\"https://www.coolingpost.com/products/compact-suspended-ahu/\">Read More...</a></p>\n<p>The post <a href=\"https://www.coolingpost.com/products/compact-suspended-ahu/\"",
-    "source_type": "news",
-    "source_name": "Cooling Post (欧洲制冷/热泵行业媒体)",
-    "region": "europe",
-    "country": "UK",
-    "language": "en",
-    "engagement": null,
-    "published": "2026-12-01T14:34:30+00:00"
-  },
-  {
     "id": "fdf5e58efafc5287",
     "title": "NPG, pompa di calore polivalente con refrigerante R32",
     "link": "https://www.impiantinews.it/rci/rci-innovazione-2026/npg-pompa-di-calore-polivalente-con-refrigerante-r32/",
@@ -208,58 +208,6 @@
     "published": "2026-12-03T16:55:53+00:00"
   },
   {
-    "id": "e8b7d35ba97caf54",
-    "title": "xBALL, valvole intelligenti che semplificano la refrigerazione",
-    "link": "https://www.impiantinews.it/rci/rci-innovazione-2026/xball-valvole-intelligenti-che-semplificano-la-refrigerazione/",
-    "summary": "<p>La crescente diffusione delle pompe di calore, l’adozione di refrigeranti a basso GWP e la richiesta di macchine sempre più efficienti stanno cambiando il modo in cui vengono progettati i circuiti frigoriferi. Per i costruttori OEM, l’obiettivo non è soltanto migliorare le prestazioni, ma farlo riducendo complessità, tempi di sviluppo, attività di integrazione e costi&#8230;</p>\n<p>L'articolo <",
-    "source_type": "news",
-    "source_name": "Impianti News (意大利)",
-    "region": "europe",
-    "country": "IT",
-    "language": "it",
-    "engagement": null,
-    "published": "2026-12-03T13:32:18+00:00"
-  },
-  {
-    "id": "dcb92ee8b9c6ae73",
-    "title": "Caleffi XL serie 579, filtro magnetico in acciaio inox",
-    "link": "https://www.impiantinews.it/rci/rci-innovazione-2026/caleffi-xl-serie-579-filtro-magnetico-in-acciaio-inox/",
-    "summary": "<p>Negli impianti di climatizzazione di medie e grandi dimensioni, la presenza di impurità, fanghi e magnetite nel fluido termovettore è una delle prime cause di usura dei componenti della centrale e di perdita di rendimento energetico. In questi contesti impiantistici complessi, spesso caratterizzati da carichi elevati di sporco, l’installazione di un dispositivo di filtrazione efficace&#8230;</p",
-    "source_type": "news",
-    "source_name": "Impianti News (意大利)",
-    "region": "europe",
-    "country": "IT",
-    "language": "it",
-    "engagement": null,
-    "published": "2026-12-03T11:55:40+00:00"
-  },
-  {
-    "id": "ffcf0fdf36ea7f5b",
-    "title": "WEATHERFLEX™ 50FC R-454C, la nuova generazione di rooftop commerciali per un futuro a basso GWP",
-    "link": "https://www.impiantinews.it/rci/rci-innovazione-2026/weatherflex-50fc-r-454c-la-nuova-generazione-di-rooftop-commerciali/",
-    "summary": "<p>L’industria HVAC si trova oggi di fronte a una svolta epocale. Con l’inasprimento delle norme europee sugli F-Gas, destinate a diventare ancora più rigorose a partire dal 2027, il mercato delle unità rooftop è chiamato a un cambio di passo radicale. La normativa prevede che alcune applicazioni rooftop, in particolare quelle con potenze inferiori a&#8230;</p>\n<p>L'articolo <a href=\"https://www.i",
-    "source_type": "news",
-    "source_name": "Impianti News (意大利)",
-    "region": "europe",
-    "country": "IT",
-    "language": "it",
-    "engagement": null,
-    "published": "2026-12-03T11:33:10+00:00"
-  },
-  {
-    "id": "8ae177bc5a3e0969",
-    "title": "ZEPHIR4: VRF evoluto, una soluzione completa per il comfort e la qualità dell’aria",
-    "link": "https://www.impiantinews.it/rci/rci-innovazione-2026/zephir4-vrf-evoluto-una-soluzione-completa-per-il-comfort-e-la-qualita-dellaria/",
-    "summary": "<p>Nel panorama della progettazione per il settore terziario e commerciale, l’efficienza energetica e la qualità dell’aria indoor non sono più obiettivi disgiunti, ma elementi di un unico ecosistema tecnologico. L’orizzonte più recente è quello dell’integrazione tra sistemi per il rinnovo aria e sistemi di climatizzazione. Con il sistema VRF evoluto, Clivet offre una soluzione completa&#8230;</p>\n",
-    "source_type": "news",
-    "source_name": "Impianti News (意大利)",
-    "region": "europe",
-    "country": "IT",
-    "language": "it",
-    "engagement": null,
-    "published": "2026-12-03T11:17:02+00:00"
-  },
-  {
     "id": "7bf946aaba70e4e2",
     "title": "Bosch Home Comfort amplía su gama de aire acondicionado con novedades para 2027",
     "link": "https://www.caloryfrio.com/aire-acondicionado/aire-acondicionado-domestico/bosch-home-comfort-tarifa-catalogo-aire-acondicionado-residencial-semicomercial-2027.html",
@@ -271,19 +219,6 @@
     "language": "es",
     "engagement": null,
     "published": "2026-12-03T12:36:17+00:00"
-  },
-  {
-    "id": "ec7f453ac3702320",
-    "title": "Jaga Briza 12 Plug & Play: componentes integrados para simplificar la obra",
-    "link": "https://www.caloryfrio.com/energias-renovables/aerotermia/jaga-briza-12-plug-play-componentes-integrados-simplificar-instalacion.html",
-    "summary": "<div class=\"K2FeedImage\"><img alt=\"Jaga Briza 12 Plug &amp; Play: componentes integrados para simplificar la obra\" src=\"https://www.caloryfrio.com/media/k2/items/cache/1c1ef56d2ce24f066affaf96cd9028fe_L.jpg\" /></div><div class=\"K2FeedIntroText\"><p><strong>La instalación de un sistema de climatización exige coordinar conexiones hidráulicas, alimentación eléctrica y regulación.</strong> Cuando estos",
-    "source_type": "news",
-    "source_name": "Caloryfrio (西班牙)",
-    "region": "europe",
-    "country": "ES",
-    "language": "es",
-    "engagement": null,
-    "published": "2026-12-02T08:13:53+00:00"
   },
   {
     "id": "936bd586903decc0",
@@ -323,6 +258,19 @@
     "language": "es",
     "engagement": null,
     "published": "2026-12-03T06:44:39+00:00"
+  },
+  {
+    "id": "be29933892ddf94e",
+    "title": "Zaragoza lidera el crecimiento en formación de climatización",
+    "link": "https://www.climanoticias.com/texto-diario/mostrar/6120697/zaragoza-lidera-crecimiento-formacion-climatizacion",
+    "summary": "<p>Zaragoza se ha convertido en la ciudad en la que más ha crecido la demanda de cursos de climatización enfocados a la obtención del carnet Rite.</p>",
+    "source_type": "news",
+    "source_name": "Climanoticias (西班牙)",
+    "region": "europe",
+    "country": "ES",
+    "language": "es",
+    "engagement": null,
+    "published": "2026-12-03T06:13:09+00:00"
   },
   {
     "id": "590aad9564cf9cf9",
@@ -455,17 +403,17 @@
     "published": "2026-12-02T13:23:11+00:00"
   },
   {
-    "id": "4916bee3daddd077",
-    "title": "Pieniądze z ETS2 na pompy ciepła? Nowe wsparcie ma pomóc najmniej zamożnym",
-    "link": "https://globenergia.pl/ets2-finansowanie-pomp-ciepla/",
-    "summary": "<p>Pompa ciepła z montażem, serwisem, a nawet kosztami nieprzewidzianych napraw finansowanymi z jednego mechanizmu? Taką propozycję przedstawiło 71 firm i organizacji, które chcą wykorzystać pieniądze z ETS2 do wsparcia mniej zamożnych gospodarstw domowych. Czy to nowy sposób na obniżenie kosztów wymiany ogrzewania?</p>\n<p>Artykuł <a href=\"https://globenergia.pl/ets2-finansowanie-pomp-ciepla/\" rel",
+    "id": "b83816087a77a50c",
+    "title": "Refrigeration Workforce Shapes Supermarket System Choices",
+    "link": "https://www.achrnews.com/articles/167069-refrigeration-workforce-shapes-supermarket-system-choices",
+    "summary": "Supermarkets are evolving, and new fulfillment models and technician shortages are reshaping refrigeration needs, putting greater emphasis on flexible, serviceable equipment.",
     "source_type": "news",
-    "source_name": "GlobEnergia (波兰)",
-    "region": "europe",
-    "country": "PL",
-    "language": "pl",
+    "source_name": "ACHR News (北美HVACR行业权威媒体)",
+    "region": "global",
+    "country": "",
+    "language": "",
     "engagement": null,
-    "published": "2026-12-03T08:27:10+00:00"
+    "published": "2026-12-04T12:00:00+00:00"
   },
   {
     "id": "c7b131460d305732",
@@ -702,17 +650,43 @@
     "published": "2026-11-28T12:00:00+00:00"
   },
   {
-    "id": "2c7ed46fac087a28",
-    "title": "Holiday Gift Guide: 5 Tools HVACR Technicians Actually Want in Their Bag",
-    "link": "https://www.achrnews.com/articles/167042-holiday-gift-guide-5-tools-hvacr-technicians-actually-want-in-their-bag",
-    "summary": "Help the HVACR professional on the shopping list gear up for another busy year with tools built for precision, efficiency, and everyday service work.",
+    "id": "1c11c92aaf8789cd",
+    "title": "Prefabricated HVAC could help address skills and cost pressures",
+    "link": "https://refrigerationandaircon.co.za/prefabricated-hvac-could-help-address-skills-and-cost-pressures/",
+    "summary": "<p>By Lizwe Ndlovu South Africa’s HVAC industry needs to deliver increasingly sophisticated systems while dealing with labour constraints and pressure to control project costs. Prefabrication could help contractors use skilled workers more efficiently by shifting much of the assembly process into controlled manufacturing environments.  Prefabrication reduces the amount of complex assembly required",
     "source_type": "news",
-    "source_name": "ACHR News (北美HVACR行业权威媒体)",
-    "region": "global",
-    "country": "",
-    "language": "",
+    "source_name": "RACA Journal (南非)",
+    "region": "africa",
+    "country": "ZA",
+    "language": "en",
     "engagement": null,
-    "published": "2026-11-27T12:00:00+00:00"
+    "published": "2026-12-04T06:44:54+00:00"
+  },
+  {
+    "id": "10a308b3b12bcffb",
+    "title": "Better HVAC handovers begin with testing and documentation",
+    "link": "https://refrigerationandaircon.co.za/better-hvac-handovers-begin-with-testing-and-documentation/",
+    "summary": "<p>By Lizwe Ndlovu A newly completed building may appear ready for occupation once its air-conditioning equipment is running. However, switching on the system does not confirm that every component is working together as intended.  DC Studio  For South African construction projects, proper HVAC commissioning before handover can help identify installation and control problems  [...]</p>\n<p>The post ",
+    "source_type": "news",
+    "source_name": "RACA Journal (南非)",
+    "region": "africa",
+    "country": "ZA",
+    "language": "en",
+    "engagement": null,
+    "published": "2026-12-04T06:40:39+00:00"
+  },
+  {
+    "id": "945d02668cb402e1",
+    "title": "PIR Africa to introduce its PIR and Rock Wool Sandwich Panel Range at FRIGAIR Cape Town 2027",
+    "link": "https://refrigerationandaircon.co.za/pir-africa-to-introduce-its-pir-and-rock-wool-sandwich-panel-range-at-frigair-cape-town-2027/",
+    "summary": "<p>Supplied by PIR PIR Africa will be exhibiting at FRIGAIR Cape Town 2027, taking place at the CTICC from 2–4 March 2027.  © RACA Journal  The company will introduce its planned range of PIR cold- and freezer-room panels, wall and roof panels and lamella rock wool panels, which will be produced on a  [...]</p>\n<p>The post <a href=\"https://refrigerationandaircon.co.za/pir-africa-to-introduce-its-p",
+    "source_type": "news",
+    "source_name": "RACA Journal (南非)",
+    "region": "africa",
+    "country": "ZA",
+    "language": "en",
+    "engagement": null,
+    "published": "2026-12-04T06:36:45+00:00"
   },
   {
     "id": "d96e2ed9c16b05ad",
@@ -804,45 +778,6 @@
     "language": "en",
     "engagement": null,
     "published": "2026-12-02T06:57:35+00:00"
-  },
-  {
-    "id": "062a1f1c1eb0879f",
-    "title": "R66 000 in an afternoon: raffle, auction and a buffet at the SAIRAC lunch",
-    "link": "https://refrigerationandaircon.co.za/r66-000-in-an-afternoon-raffle-auction-and-a-buffet-at-the-sairac-lunch/",
-    "summary": "<p>By John Ackermann With the master of ceremonies in full flow, the SAIRAC lunch turned from welcome to fundraiser. Here is how the room raised R66,000 for Karl Bremer. If the first hour was about handshakes, the second was about noise. Master of ceremonies Darren ‘Whackhead’ Simpson kept the room laughing with his humour and  [...]</p>\n<p>The post <a href=\"https://refrigerationandaircon.co.za/r6",
-    "source_type": "news",
-    "source_name": "RACA Journal (南非)",
-    "region": "africa",
-    "country": "ZA",
-    "language": "en",
-    "engagement": null,
-    "published": "2026-12-02T06:55:43+00:00"
-  },
-  {
-    "id": "774fe13beafd043a",
-    "title": "Bringing HVAC and building controls together in one integrated IoT solution for commercial buildings",
-    "link": "https://refrigerationandaircon.co.za/bringing-hvac-and-building-controls-together-in-one-integrated-iot-solution-for-commercial-buildings/",
-    "summary": "<p>Supplied by ABB, edited by Eamonn Ryan ABB and Samsung Electronics are making it simpler for building owners and investors to plan, install and run connected HVAC and building systems in commercial buildings, from offices and retail stores to restaurant chains, hotels and apartment buildings.  Chanwoo Park, Samsung Electronics and Mike Mustapha, ABBSupplied by  [...]</p>\n<p>The post <a href=\"ht",
-    "source_type": "news",
-    "source_name": "RACA Journal (南非)",
-    "region": "africa",
-    "country": "ZA",
-    "language": "en",
-    "engagement": null,
-    "published": "2026-12-02T02:07:05+00:00"
-  },
-  {
-    "id": "2fe54026ed5f717b",
-    "title": "Fix the cause, not the symptom: why method beats part-swapping",
-    "link": "https://refrigerationandaircon.co.za/fix-the-cause-not-the-symptom-why-method-beats-part-swapping/",
-    "summary": "<p>Compiled by Eamonn Ryan A unit that keeps failing after three new components is not unlucky. It is usually being diagnosed from the wrong end.  Record what was found, what was changed and what the readings were before and after.DC Studio | Magnific.com  Every service department has a version of the same story.  [...]</p>\n<p>The post <a href=\"https://refrigerationandaircon.co.za/fix-the-cause-no",
-    "source_type": "news",
-    "source_name": "RACA Journal (南非)",
-    "region": "africa",
-    "country": "ZA",
-    "language": "en",
-    "engagement": null,
-    "published": "2026-12-02T02:00:48+00:00"
   },
   {
     "id": "0fca1a2745d36332",
