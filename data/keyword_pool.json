@@ -12562,5 +12562,89 @@
     "sample_title": "GREE ofrece factores técnicos para evaluar el impacto ambiental de un sistema",
     "sample_link": "https://www.climanoticias.com/texto-diario/mostrar/6115743/gree-ofrece-factores-tecnicos-evaluar-impacto-ambiental-sistema",
     "keyword_validated": false
+  },
+  "hvac commissioning for commercial building energy efficiency": {
+    "keyword": "HVAC commissioning for commercial building energy efficiency",
+    "region": "europe",
+    "product_category": "both",
+    "content_format": "blog",
+    "first_seen": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "times_seen": 1,
+    "sample_title": "La clave oculta del rendimiento energético en el terciario",
+    "sample_link": "https://www.climanoticias.com/texto-diario/mostrar/6115740/clave-oculta-rendimiento-energetico-terciario",
+    "keyword_validated": false
+  },
+  "sustainable hvac solutions for professional buildings": {
+    "keyword": "sustainable HVAC solutions for professional buildings",
+    "region": "europe",
+    "product_category": "both",
+    "content_format": "blog",
+    "first_seen": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "times_seen": 1,
+    "sample_title": "Panasonic Heating & Cooling presenta sus últimas innovaciones en climatización sostenible",
+    "sample_link": "https://www.climanoticias.com/texto-diario/mostrar/6115588/panasonic-heating-cooling-presenta-ultimas-innovaciones-climatizacion-sostenible",
+    "keyword_validated": false
+  },
+  "professional hvac maintenance and service solutions": {
+    "keyword": "professional HVAC maintenance and service solutions",
+    "region": "europe",
+    "product_category": "both",
+    "content_format": "blog",
+    "first_seen": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "times_seen": 1,
+    "sample_title": "Convesa incorpora a Progalva Ibérica",
+    "sample_link": "https://www.climanoticias.com/texto-diario/mostrar/6115541/convesa-incorpora-progalva-iberica",
+    "keyword_validated": false
+  },
+  "air to water heat pump with radiant floor heating": {
+    "keyword": "air to water heat pump with radiant floor heating",
+    "region": "global",
+    "product_category": "heat_pump",
+    "content_format": "blog",
+    "first_seen": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "times_seen": 1,
+    "sample_title": "Are Heat Pumps and Radiant Heating a Perfect Match?",
+    "sample_link": "https://www.achrnews.com/articles/167051-are-heat-pumps-and-radiant-heating-a-perfect-match",
+    "keyword_validated": false
+  },
+  "advantages of modular chiller systems for commercial buildings": {
+    "keyword": "advantages of modular chiller systems for commercial buildings",
+    "region": "global",
+    "product_category": "air_conditioner",
+    "content_format": "buyer_faq",
+    "first_seen": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "times_seen": 1,
+    "sample_title": "How Modular Chiller Systems Are Simplifying Commercial HVAC Design",
+    "sample_link": "https://www.achrnews.com/articles/166949-how-modular-chiller-systems-are-simplifying-commercial-hvac-design",
+    "keyword_validated": false
+  },
+  "abb acquisition of ziehl-abegg": {
+    "keyword": "ABB acquisition of Ziehl-Abegg",
+    "region": "global",
+    "product_category": "both",
+    "content_format": "blog",
+    "first_seen": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "times_seen": 1,
+    "sample_title": "ABB to Buy EC Motor Manufacturer Ziehl-Abegg",
+    "sample_link": "https://www.achrnews.com/articles/167049-abb-to-buy-ec-motor-manufacturer-ziehl-abegg",
+    "keyword_validated": false
+  },
+  "cybersecurity for commercial refrigeration systems": {
+    "keyword": "cybersecurity for commercial refrigeration systems",
+    "region": "europe",
+    "product_category": "air_conditioner",
+    "content_format": "blog",
+    "first_seen": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "times_seen": 1,
+    "sample_title": "Hackers Turn Up the Heat on Refrigeration Systems",
+    "sample_link": "https://www.achrnews.com/blogs/17-opinions/post/167044-hackers-turn-up-the-heat-on-refrigeration-systems",
+    "keyword_validated": false
   }
 }
