@@ -65,6 +65,19 @@
     "published": "2026-11-30T22:01:23+00:00"
   },
   {
+    "id": "be07abac3546e441",
+    "title": "Panasonic backs new training approach",
+    "link": "https://www.coolingpost.com/training/panasonic-backs-new-training-approach/",
+    "summary": "<p>UK: Panasonic has become a founding partner of Energy Punk, a new training and community platform created to provide heating engineers with the necessary competence in low-carbon heating....</p>\n<p class=\"text-end\"><a class=\"btn btn-outline-secondary picostrap-read-more-link mt-3\" href=\"https://www.coolingpost.com/training/panasonic-backs-new-training-approach/\">Read More...</a></p>\n<p>The post",
+    "source_type": "news",
+    "source_name": "Cooling Post (欧洲制冷/热泵行业媒体)",
+    "region": "europe",
+    "country": "UK",
+    "language": "en",
+    "engagement": null,
+    "published": "2026-12-06T21:23:44+00:00"
+  },
+  {
     "id": "65c3b2f7caa28f27",
     "title": "Samsung in talks to acquire Modexus Solutions",
     "link": "https://www.coolingpost.com/world-news/samsung-in-talks-to-acquire-modexus-solutions/",
@@ -180,19 +193,6 @@
     "language": "en",
     "engagement": null,
     "published": "2026-12-02T11:10:50+00:00"
-  },
-  {
-    "id": "35565344ca7f58f7",
-    "title": "Data centre cooling guide",
-    "link": "https://www.coolingpost.com/world-news/data-centre-cooling-guide/",
-    "summary": "<p>BELGIUM: A new guidebook from Eurovent offers a comprehensive technical resource on data centre cooling....</p>\n<p class=\"text-end\"><a class=\"btn btn-outline-secondary picostrap-read-more-link mt-3\" href=\"https://www.coolingpost.com/world-news/data-centre-cooling-guide/\">Read More...</a></p>\n<p>The post <a href=\"https://www.coolingpost.com/world-news/data-centre-cooling-guide/\">Data centre cool",
-    "source_type": "news",
-    "source_name": "Cooling Post (欧洲制冷/热泵行业媒体)",
-    "region": "europe",
-    "country": "UK",
-    "language": "en",
-    "engagement": null,
-    "published": "2026-12-02T10:39:46+00:00"
   },
   {
     "id": "fdf5e58efafc5287",
@@ -414,6 +414,45 @@
     "language": "nl",
     "engagement": null,
     "published": "2026-12-02T13:23:11+00:00"
+  },
+  {
+    "id": "636646a2dbfd677c",
+    "title": "Pompa ciepła na tanim prądzie przez 95% czasu? Sprawdzamy, ile trzeba zainwestować w magazyn energii",
+    "link": "https://globenergia.pl/pompa-ciepla-na-tanim-pradzie/",
+    "summary": "<p>Czy można sprawić, aby pompa ciepła przez 95% czasu korzystała z tańszej energii elektrycznej? Okazuje się, że jest to możliwe, przynajmniej w określonych warunkach i przy odpowiednio dobranym magazynie energii. Problem pojawia się jednak wtedy, gdy do technicznych możliwości dołożymy koszty inwestycji. Większy akumulator pozwala przesunąć większą część zużycia do tańszej strefy, ale jego pojem",
+    "source_type": "news",
+    "source_name": "GlobEnergia (波兰)",
+    "region": "europe",
+    "country": "PL",
+    "language": "pl",
+    "engagement": null,
+    "published": "2026-12-06T10:42:54+00:00"
+  },
+  {
+    "id": "5065b55e09869c87",
+    "title": "RETA-RSES Announces 2026-27 International Board of Directors",
+    "link": "https://www.achrnews.com/articles/167075-reta-rses-announces-2026-27-international-board-of-directors",
+    "summary": "RETA-RSES has named its 2026-27 international board of directors, with a focus on technical education, workforce readiness and career development across the HVACR industry.",
+    "source_type": "news",
+    "source_name": "ACHR News (北美HVACR行业权威媒体)",
+    "region": "global",
+    "country": "",
+    "language": "",
+    "engagement": null,
+    "published": "2026-12-06T15:00:00+00:00"
+  },
+  {
+    "id": "18161f2e7d20e8a4",
+    "title": "Total Duct Performance: The Part of the System Nobody Sees",
+    "link": "https://www.achrnews.com/articles/167077-total-duct-performance-the-part-of-the-system-nobody-sees",
+    "summary": "Even the best HVAC equipment can't overcome a poorly performing duct system. Here's why testing airflow, static pressure and duct leakage matters before making repairs.",
+    "source_type": "news",
+    "source_name": "ACHR News (北美HVACR行业权威媒体)",
+    "region": "global",
+    "country": "",
+    "language": "",
+    "engagement": null,
+    "published": "2026-12-06T12:00:00+00:00"
   },
   {
     "id": "1ebf516ff6ab9d08",
