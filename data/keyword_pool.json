@@ -13030,5 +13030,29 @@
     "sample_title": "When outdoor temperatures rise, HVAC equipment must work harder",
     "sample_link": "https://refrigerationandaircon.co.za/when-outdoor-temperatures-rise-hvac-equipment-must-work-harder/",
     "keyword_validated": false
+  },
+  "geothermal heat pump district heating integration": {
+    "keyword": "geothermal heat pump district heating integration",
+    "region": "europe",
+    "product_category": "heat_pump",
+    "content_format": "whitepaper",
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "times_seen": 1,
+    "sample_title": "Squeezing more heat from geothermal",
+    "sample_link": "https://ehpa.org/news-and-resources/projects/squeezing-more-heat-from-geothermal/",
+    "keyword_validated": false
+  },
+  "post-pandemic hvac system design trends": {
+    "keyword": "post-pandemic HVAC system design trends",
+    "region": "global",
+    "product_category": "both",
+    "content_format": "blog",
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "times_seen": 1,
+    "sample_title": "COVID-19: The Pandemic That Reshaped HVAC",
+    "sample_link": "https://www.achrnews.com/articles/167078-covid-19-the-pandemic-that-reshaped-hvac",
+    "keyword_validated": false
   }
 }
