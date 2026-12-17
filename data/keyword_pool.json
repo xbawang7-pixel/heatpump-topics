@@ -13582,5 +13582,65 @@
     "sample_title": "Spray foam has rotted a roof deck we did 6 years ago.",
     "sample_link": "https://www.reddit.com/r/buildingscience/comments/1yc95f1/spray_foam_has_rotted_a_roof_deck_we_did_6_years/",
     "keyword_validated": false
+  },
+  "how to install heat pump in terrace house": {
+    "keyword": "how to install heat pump in terrace house",
+    "region": "europe",
+    "product_category": "heat_pump",
+    "content_format": "blog",
+    "first_seen": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "times_seen": 1,
+    "sample_title": "Warmtepomp zoekt broodnodige plek in rijtjeswoning",
+    "sample_link": "https://www.installatie.nl/nieuws/warmtepomp-zoekt-plek-in-rijtjeswoning/",
+    "keyword_validated": false
+  },
+  "hvac refrigerant transition compliance guide": {
+    "keyword": "HVAC refrigerant transition compliance guide",
+    "region": "global",
+    "product_category": "both",
+    "content_format": "whitepaper",
+    "first_seen": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "times_seen": 1,
+    "sample_title": "The Great Refrigerant Transition That Didn't Go As Planned",
+    "sample_link": "https://www.achrnews.com/articles/167107-the-great-refrigerant-transition-that-didnt-go-as-planned",
+    "keyword_validated": false
+  },
+  "heat pump vs central air conditioner trends": {
+    "keyword": "heat pump vs central air conditioner trends",
+    "region": "global",
+    "product_category": "both",
+    "content_format": "comparison",
+    "first_seen": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "times_seen": 1,
+    "sample_title": "Central A/C Leads Recovery as Heat Pumps Near 50% of Cooling Shipments",
+    "sample_link": "https://www.achrnews.com/articles/167110-central-a-c-leads-recovery-as-heat-pumps-near-50-of-cooling-shipments",
+    "keyword_validated": false
+  },
+  "hvac manufacturer reliability checklist": {
+    "keyword": "hvac manufacturer reliability checklist",
+    "region": "global",
+    "product_category": "both",
+    "content_format": "buyer_faq",
+    "first_seen": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "times_seen": 1,
+    "sample_title": "Plaintiffs Push to Keep HVAC Price-Fixing Lawsuit Alive",
+    "sample_link": "https://www.achrnews.com/articles/167109-plaintiffs-push-to-keep-hvac-price-fixing-lawsuit-alive",
+    "keyword_validated": false
+  },
+  "importance of heat exchanger in hvac performance": {
+    "keyword": "importance of heat exchanger in hvac performance",
+    "region": "global",
+    "product_category": "both",
+    "content_format": "blog",
+    "first_seen": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "times_seen": 1,
+    "sample_title": "Danfoss Expands Heat Exchanger Production in Mexico",
+    "sample_link": "https://www.achrnews.com/articles/167102-danfoss-expands-heat-exchanger-production-in-mexico",
+    "keyword_validated": false
   }
 }
