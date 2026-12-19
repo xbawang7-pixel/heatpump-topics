@@ -13642,5 +13642,65 @@
     "sample_title": "Danfoss Expands Heat Exchanger Production in Mexico",
     "sample_link": "https://www.achrnews.com/articles/167102-danfoss-expands-heat-exchanger-production-in-mexico",
     "keyword_validated": false
+  },
+  "integrating smart home technology with hvac systems for contractors": {
+    "keyword": "integrating smart home technology with hvac systems for contractors",
+    "region": "global",
+    "product_category": "both",
+    "content_format": "blog",
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "times_seen": 1,
+    "sample_title": "Smart Home Technology Creates New Opportunities for HVAC Contractors",
+    "sample_link": "https://www.achrnews.com/articles/167108-smart-home-technology-creates-new-opportunities-for-hvac-contractors",
+    "keyword_validated": false
+  },
+  "hvac business digital transformation strategy": {
+    "keyword": "hvac business digital transformation strategy",
+    "region": "global",
+    "product_category": "both",
+    "content_format": "blog",
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "times_seen": 1,
+    "sample_title": "Why HVAC Contractors Should Think Twice Before Buying More Software",
+    "sample_link": "https://www.achrnews.com/articles/167111-why-hvac-contractors-should-think-twice-before-buying-more-software",
+    "keyword_validated": false
+  },
+  "commercial hvac noise control energy efficiency": {
+    "keyword": "commercial hvac noise control energy efficiency",
+    "region": "africa",
+    "product_category": "both",
+    "content_format": "blog",
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "times_seen": 1,
+    "sample_title": "Why smarter HVAC acoustic design delivers long-term savings",
+    "sample_link": "https://refrigerationandaircon.co.za/why-smarter-hvac-acoustic-design-delivers-long-term-savings/",
+    "keyword_validated": false
+  },
+  "hvac system repair vs replace analysis": {
+    "keyword": "hvac system repair vs replace analysis",
+    "region": "africa",
+    "product_category": "both",
+    "content_format": "buyer_faq",
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "times_seen": 1,
+    "sample_title": "Repair or replace? Managing HVAC system lifecycles",
+    "sample_link": "https://refrigerationandaircon.co.za/repair-or-replace-managing-hvac-system-lifecycles/",
+    "keyword_validated": false
+  },
+  "hvac refrigerant selection guide safety standards": {
+    "keyword": "hvac refrigerant selection guide safety standards",
+    "region": "global",
+    "product_category": "both",
+    "content_format": "whitepaper",
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "times_seen": 1,
+    "sample_title": "Part 3: Leakage, charge limits and a checklist for selecting a refrigerant",
+    "sample_link": "https://refrigerationandaircon.co.za/part-3-leakage-charge-limits-and-a-checklist-for-selecting-a-refrigerant/",
+    "keyword_validated": false
   }
 }
