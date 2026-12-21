@@ -1,1 +1,3497 @@
-[]
+[
+  {
+    "id": "aea4c63580871706",
+    "title": "Temp propane vs heat pump",
+    "link": "https://www.reddit.com/r/HeatPump/comments/1ymmwos/temp_propane_vs_heat_pump/",
+    "summary": "So I'm wondering where I should have it set that the heat pump cuts out and the propane furnace kicks in.  I work for a large propane company and get a heavy discount on my propane.  Had a heat pump put in today to replace an 27 year old AC unit that was needing replacement.  I have it currently set that if the outside temp is 2 c (35F) or below that it switches to propane.  I live an hour north o",
+    "source_type": "reddit",
+    "source_name": "r/heatpump",
+    "region": null,
+    "engagement": {
+      "score": 2,
+      "comments": 0
+    },
+    "published": "2026-12-16T22:45:20.000Z",
+    "summary_cn": "探讨热泵与丙烷炉的切换逻辑设置，特别是针对有燃料折扣背景下的经济性及运行策略决策分析。"
+  },
+  {
+    "id": "b3e73e4a0b53d484",
+    "title": "Emergency heat connection from Nest Gen 4 with Gree heat pump.",
+    "link": "https://www.reddit.com/r/HeatPump/comments/1yir3ht/emergency_heat_connection_from_nest_gen_4_with/",
+    "summary": "I recently had a Gree heat pump with a fxa60c32ah coil unit installed.  I was look at the wiring tonight and I do not believe that the contractor hooked up the emergency heat terminal (\\*) in the Nest to anything in the coil unit or the furnace.  My question is do I wire the Emergency (\\*) connection directly to the W1 wire on my furnace along with the wire that is already running from the coil un",
+    "source_type": "reddit",
+    "source_name": "r/heatpump",
+    "region": null,
+    "engagement": {
+      "score": 1,
+      "comments": 0
+    },
+    "published": "2026-12-12T00:42:56.000Z",
+    "summary_cn": "用户在安装Gree热泵并配Nest温控器时，对紧急供暖接线（*端子）的配置存在疑问，属于典型的安装技术支持问题。"
+  },
+  {
+    "id": "3aa2f6cfe245b663",
+    "title": "Genvex Preheat 500",
+    "link": "https://www.reddit.com/r/HeatPump/comments/1y896bv/genvex_preheat_500/",
+    "summary": "Help a newbie with a Genvex Preheat 500 /\n\nI'm running a Genvex Preheat 500 with a heat source from a chimney. Heating with the chimney is only possilbe part time. The Genvex 500 runs a integrated heat pump (compressor) and should supply the fresh air with heat from that pump.\n\nVia the Display/Interface (Optima 301) I've been checking the settings, also been looking into the left side of the heatp",
+    "source_type": "reddit",
+    "source_name": "r/heatpump",
+    "region": null,
+    "engagement": {
+      "score": 1,
+      "comments": 0
+    },
+    "published": "2026-11-29T07:53:38.000Z",
+    "summary_cn": "关于Genvex Preheat 500与壁炉余热协同供暖的配置疑问，涉及系统集成与热源管理的技术应用问题。"
+  },
+  {
+    "id": "db106b72fa3ca93c",
+    "title": "Is anyone else running a Solius system",
+    "link": "https://www.reddit.com/r/HeatPump/comments/1y6bimk/is_anyone_else_running_a_solius_system/",
+    "summary": "We have a Solius probox 9 and  hygenio 330 L accumulator. This supplies our sanitary hot water and radiators. Are there others out there running such a setup?",
+    "source_type": "reddit",
+    "source_name": "r/heatpump",
+    "region": null,
+    "engagement": {
+      "score": 0,
+      "comments": 0
+    },
+    "published": "2026-11-26T20:52:52.000Z",
+    "summary_cn": "询问关于Solius系统及蓄热水箱的运行反馈，涉及特定品牌系统的用户体验与设备选型交流。"
+  },
+  {
+    "id": "7a1c62782dd014f6",
+    "title": "How to stop loud noise from HVAC heat pump liquid line",
+    "link": "https://www.reddit.com/r/HeatPump/comments/1xsjc1b/how_to_stop_loud_noise_from_hvac_heat_pump_liquid/",
+    "summary": "I was troubleshooting my HVAC since it started making a loud noise only in heat mode. I checked inside and cleaned a bit, but then realized the noise is coming from the liquid line near the evaporator where it connects with a brass nut. If I apply a light pressure towards the HVAC unit, the noise stops completely. What’s the best way to fix this issue? Thanks in advance. ",
+    "source_type": "reddit",
+    "source_name": "r/heatpump",
+    "region": null,
+    "engagement": {
+      "score": 2,
+      "comments": 0
+    },
+    "published": "2026-11-10T10:17:28.000Z",
+    "summary_cn": "排查热泵在制热模式下液管产生异常噪音的问题，涉及具体的设备故障诊断与排查步骤。"
+  },
+  {
+    "id": "74205cad4004ce4d",
+    "title": "Mitsubishi heat pump drawing 300W at idle when its 50F outside",
+    "link": "https://www.reddit.com/r/HeatPump/comments/1xrj2x9/mitsubishi_heat_pump_drawing_300w_at_idle_when/",
+    "summary": "Hey guys, I just got a heat pump installed last week and I hooked one of my Emporia power monitor clamps on the 240vac circuit to see how much power this system will draw over time. I am noticing so far, that there is a baseline power draw of 300w at all times at the heat pump, when nothing is actually running. This seems high, it is going to cost \\~400$ a year to just have the heat pump stand by ",
+    "source_type": "reddit",
+    "source_name": "r/heatpump",
+    "region": null,
+    "engagement": {
+      "score": 2,
+      "comments": 0
+    },
+    "published": "2026-11-09T05:09:53.000Z",
+    "summary_cn": "分析新安装三菱热泵在待机状态下的功耗异常，涉及设备能耗监控与待机功率标准的技术讨论。"
+  },
+  {
+    "id": "01d23856d5e0dbcd",
+    "title": "Rate my plan, AC for heating in small 30's appt",
+    "link": "https://www.reddit.com/r/HeatPump/comments/1xgu151/rate_my_plan_ac_for_heating_in_small_30s_appt/",
+    "summary": "(Hope english is okay)\n\n* 48 m2 appt in The Netherlands.\n* built 1930's\n* No isolation, double brick wall\n* double glass from 1989. Old. At some point these might be changed, no plans currently.\n* Underneath, and on both sides, are neighbours that passively heats our place\n* Back outer wall is almost no wall, its almost entirely balcony doors (3 of them!). Front outer wall is 30% windows. So in to",
+    "source_type": "reddit",
+    "source_name": "r/heatpump",
+    "region": null,
+    "engagement": {
+      "score": 1,
+      "comments": 0
+    },
+    "published": "2026-10-27T14:28:01.000Z",
+    "summary_cn": "针对未保温老旧公寓的供暖方案设计，探讨使用空调进行制热的可行性与风险评估。"
+  },
+  {
+    "id": "076dba17fab95f72",
+    "title": "Cold climate at 7,000 ft altitude advice requested.",
+    "link": "https://www.reddit.com/r/HeatPump/comments/1x5vc5m/cold_climate_at_7000_ft_altitude_advice_requested/",
+    "summary": "We have a 2400 square-foot home that is 23 years old and was constructed with in floor hydronic heating. We previously had a Propane boiler that serve the hydronic system and supplied domestic hot water. We have supplemental heat with an efficient wood stove upstairs . We really don’t need air-conditioning so that is not an issue. We live at 7000 feet elevation in the Sierra’s. Our boiler just gav",
+    "source_type": "reddit",
+    "source_name": "r/heatpump",
+    "region": null,
+    "engagement": {
+      "score": 1,
+      "comments": 0
+    },
+    "published": "2026-10-14T16:09:33.000Z",
+    "summary_cn": "在7000英尺高海拔地区使用低温空气源热泵替换丙烷锅炉，探讨供暖系统的适用性与容量选型建议。"
+  },
+  {
+    "id": "1fcbcacea4c2d036",
+    "title": "Conflicting information about efficacy of heat pump for my home. Would love to get some advice.",
+    "link": "https://www.reddit.com/r/HeatPump/comments/1x5v8db/conflicting_information_about_efficacy_of_heat/",
+    "summary": "We have a 2400 square-foot home that is 23 years old and was constructed with in floor hydronic heating. We previously had a Propane boiler that serve the hydronic system and supplied domestic hot water. We have supplemental heat with an efficient wood stove upstairs . We really don’t need air-conditioning so that is not an issue. We live at 7000 feet elevation in the Sierra’s. Our boiler just gav",
+    "source_type": "reddit",
+    "source_name": "r/heatpump",
+    "region": null,
+    "engagement": {
+      "score": 1,
+      "comments": 0
+    },
+    "published": "2026-10-14T16:05:43.000Z",
+    "summary_cn": "针对现有水力地面供暖系统，在升级热泵时遇到的信息冲突，涉及旧房改造的技术可行性分析。"
+  },
+  {
+    "id": "5f2244bba1095f5e",
+    "title": "Heat pump",
+    "link": "https://www.reddit.com/r/HeatPump/comments/1x4btr5/heat_pump/",
+    "summary": "I would appreciate some advice regarding my plans to install a heat pump in my house, particularly concerning the power output I will need.  \n**House details:**  \nTotal area: approximately 180 m².  \nLower floor: 70 m², semi-basement and a separate apartment. It is currently unoccupied and will probably remain unused for another 7–10 years.  \nUpper residence: 2 floors × 55 m² = 110 m², with an inte",
+    "source_type": "reddit",
+    "source_name": "r/heatpump",
+    "region": null,
+    "engagement": {
+      "score": 1,
+      "comments": 0
+    },
+    "published": "2026-10-12T19:44:07.000Z",
+    "summary_cn": "探讨180平米住宅更换热泵的容量选型问题，包含具体的面积需求与暖通工程基础规划。"
+  },
+  {
+    "id": "1597cb00b85ee991",
+    "title": "Electric furnace vs heat pump",
+    "link": "https://www.reddit.com/r/HeatPump/comments/1x2rfu8/electric_furnace_vs_heat_pump/",
+    "summary": "My parents have a 50 year old house that's still running the original electric furnace. It's a rural property with no access to natural gas nor do they have any appetite to install propane heating, so primary heating is going to be electric regardless. They live in a frigid climate where the average low temperature in winter months is below -20 Celsius, with -30 happening maybe a couple of weeks a",
+    "source_type": "reddit",
+    "source_name": "r/heatpump",
+    "region": null,
+    "engagement": {
+      "score": 4,
+      "comments": 0
+    },
+    "published": "2026-10-10T22:06:52.000Z",
+    "summary_cn": "对比乡村住宅中电炉与热泵的经济性差异，探讨在无天然气供应情况下的最优供暖路径。"
+  },
+  {
+    "id": "07b39b6bbab2d848",
+    "title": "MXZ-3C30NAHZ4 paired with PAA-A30AA1",
+    "link": "https://www.reddit.com/r/HeatPump/comments/1wxolby/mxz3c30nahz4_paired_with_paaa30aa1/",
+    "summary": "MXZ-3C30NAHZ4 paired with PAA-A30AA1  \n Are these compatible or should the indoor unit  be PAA-A24AA1?",
+    "source_type": "reddit",
+    "source_name": "r/heatpump",
+    "region": null,
+    "engagement": {
+      "score": 1,
+      "comments": 0
+    },
+    "published": "2026-10-04T19:42:00.000Z",
+    "summary_cn": "探讨三菱室外机与室内机的型号兼容性问题，属于暖通设备匹配及技术规格的专业核对。"
+  },
+  {
+    "id": "197364091141faf1",
+    "title": "Heat pump question.",
+    "link": "https://www.reddit.com/r/HeatPump/comments/1wm1r2q/heat_pump_question/",
+    "summary": "We have existing oil heat with ductwork. We have central AC. In a 2 level townhouse in the Hudson Valley. The oil tank is over 30 years old and due to location cannot be replaced easily. Burner is almost 20 years old. AC is about 10 years old. We have new windows and new insulation. Thinking of going with a cold climate heat pump to tie into existing ductwork and remove oil tank. Wondering if anyo",
+    "source_type": "reddit",
+    "source_name": "r/heatpump",
+    "region": null,
+    "engagement": {
+      "score": 1,
+      "comments": 0
+    },
+    "published": "2026-09-21T03:42:00.000Z",
+    "summary_cn": "在现有油供暖系统及 ductwork 基础上改造热泵，探讨设备更新决策与能源切换方案。"
+  },
+  {
+    "id": "59f3c5a615ffdf3c",
+    "title": "Bosch Ultra IDS Heat Pump - Hail Protection",
+    "link": "https://www.reddit.com/r/HeatPump/comments/1wlgwuq/bosch_ultra_ids_heat_pump_hail_protection/",
+    "summary": "After having my heat pump installed, it struck me that the grills aren't louvered and the fins are exposed.    We get several hail storms each year where I live and I'm just seeing how poorly protected from hail the unit will be.   It didn't even cross my mind to consider that when the Bosch was proposed by my contractor.    I contacted Bosch support which said it should be fine in small hail stor",
+    "source_type": "reddit",
+    "source_name": "r/heatpump",
+    "region": null,
+    "engagement": {
+      "score": 1,
+      "comments": 0
+    },
+    "published": "2026-09-20T13:19:22.000Z",
+    "summary_cn": "关于Bosch热泵室外机翅片裸露的问题，探讨在高冰雹地区如何进行设备保护的工程防范建议。"
+  },
+  {
+    "id": "5868e318c2979a78",
+    "title": "The Whalen Company Heat Pump Solid State Safety Control Board Troublesho...",
+    "link": "https://www.reddit.com/r/HeatPump/comments/1wdpys4/the_whalen_company_heat_pump_solid_state_safety/",
+    "summary": "",
+    "source_type": "reddit",
+    "source_name": "r/heatpump",
+    "region": null,
+    "engagement": {
+      "score": 1,
+      "comments": 0
+    },
+    "published": "2026-09-11T19:21:11.000Z",
+    "summary_cn": "涉及The Whalen Company热泵控制板的故障排查，属于特定品牌售后维修的技术讨论。"
+  },
+  {
+    "id": "2a5cc2ef57e35fcc",
+    "title": "Geospring hpwh, brushing sound when compressor running",
+    "link": "https://www.reddit.com/r/HeatPump/comments/1waegoo/geospring_hpwh_brushing_sound_when_compressor/",
+    "summary": "I got the geospring 80-gal hpwh installed about a month ago. For my house it runs about once a day, so i don't usually hear it much. Today I just happen to notice the brushing sound while the compressor is running and not sure what is causing it. When recording this, my phone is a few inches away from the top. I don't remember hearing it on initial installation.\n\nI will send this to the plumber wh",
+    "source_type": "reddit",
+    "source_name": "r/heatpump",
+    "region": null,
+    "engagement": {
+      "score": 2,
+      "comments": 0
+    },
+    "published": "2026-09-08T04:37:51.000Z",
+    "summary_cn": "记录热泵热水器压缩机运行时的异常刷声，涉及设备运行过程中的故障初步诊断。"
+  },
+  {
+    "id": "a0824f9562e1ee19",
+    "title": "Oil leak???",
+    "link": "https://www.reddit.com/r/HeatPump/comments/1w829cq/oil_leak/",
+    "summary": "Hope this question is appropriate.  Today while trimming bushes I noticed a small amount of oil on the pad under the unit. The unit is not making weird noises  and is cooling the house ok. FYI am in the US midwest,  its been extremely hot and humid for the last week. \n\nIs this something to worry about... and worth paying $150 service call fee?",
+    "source_type": "reddit",
+    "source_name": "r/heatpump",
+    "region": null,
+    "engagement": {
+      "score": 1,
+      "comments": 0
+    },
+    "published": "2026-09-05T14:29:35.000Z",
+    "summary_cn": "发现空调室外机底座漏油，询问其严重程度及是否属于故障，涉及空调系统密封性与维修建议。"
+  },
+  {
+    "id": "688149e94ff66b62",
+    "title": "Québec Vair central heat pump: $10,347 installed, is that a good price?",
+    "link": "https://www.reddit.com/r/HeatPump/comments/1w5u52u/qu%C3%A9bec_vair_central_heat_pump_10347_installed_is/",
+    "summary": "Je suis en train de remplacer ma thermopompe centrale dans ma maison à Côte-Saint-Luc et j’aimerais avoir vos avis avant de signer.\n\nJ’ai reçu une soumission de Chauffage Climatisation Duhamel pour une thermopompe Québec Vair, modèle QVCOND24/36K (R32), 2-3 tonnes.\n\nVoici les détails \n\nPrix de la thermopompe : 9 000 $\n\nInstallation centrale complète : incluse\n\nRetrait de l’ancien système : inclus\n",
+    "source_type": "reddit",
+    "source_name": "r/heatpump",
+    "region": null,
+    "engagement": {
+      "score": 1,
+      "comments": 0
+    },
+    "published": "2026-09-03T01:58:10.000Z",
+    "summary_cn": "针对Québec Vair中央热泵的安装报价进行询问，涉及暖通工程的市场价值评估与购买决策参考。"
+  },
+  {
+    "id": "896a6961f6354857",
+    "title": "Is anyone Using CoolCloud?",
+    "link": "https://www.reddit.com/r/HeatPump/comments/1w3ff3y/is_anyone_using_coolcloud/",
+    "summary": "[CoolCloud HVAC 2.0](https://apps.apple.com/ca/app/coolcloud-hvac-2-0/id6463789952) is an app that can be used with Goodman, Amana, and Daikin HVAC equipment to fine tune the settings like the Control Algorithm (Run Time or Rate of Change) for a furnace. Curious if others have used it and what you have learned?",
+    "source_type": "reddit",
+    "source_name": "r/heatpump",
+    "region": null,
+    "engagement": {
+      "score": 1,
+      "comments": 0
+    },
+    "published": "2026-08-31T14:27:36.000Z",
+    "summary_cn": "探讨CoolCloud等设备调试软件在Daikin/Goodman产品上的应用，涉及智能调试工具的专业使用讨论。"
+  },
+  {
+    "id": "e254cc78d2eb3cbe",
+    "title": "Did I just save $1400+ in 30 minutes?!",
+    "link": "https://www.reddit.com/r/hvacadvice/comments/1y2ar8s/did_i_just_save_1400_in_30_minutes/",
+    "summary": "During a routine seasonal check and tune up of the heat pump, the tech came back saying the defrost control unit needed to be replaced. He gave pictures with the burnt out resistors so it was a reasonable catch from what I could tell. The estimate for the repair was $1500 and I would have to wait a week. At first I signed off because I moved into the house with the unit in disrepair so I am trying",
+    "source_type": "reddit",
+    "source_name": "r/hvacadvice",
+    "region": null,
+    "engagement": {
+      "score": 300,
+      "comments": 0
+    },
+    "published": "2026-11-21T23:36:56.693Z",
+    "summary_cn": "用户通过更换热泵除霜控制单元节省开支的案例，探讨了维修策略与成本控制决策。"
+  },
+  {
+    "id": "1d972428085a8a17",
+    "title": "Why is this carrier board 1300 dollars? No chips or anything pricey. Just relays, caps, resistors, etc.",
+    "link": "https://www.reddit.com/r/hvacadvice/comments/1yi05rr/why_is_this_carrier_board_1300_dollars_no_chips/",
+    "summary": "",
+    "source_type": "reddit",
+    "source_name": "r/hvacadvice",
+    "region": null,
+    "engagement": {
+      "score": 281,
+      "comments": 0
+    },
+    "published": "2026-12-11T02:17:25.674Z",
+    "summary_cn": "对Carrier控制器板的高定价提出质疑，讨论了工业控制器部件价值与成本结构的话题。"
+  },
+  {
+    "id": "4d85ab74c81b2bd0",
+    "title": "Would it be okay to route a basement bathroom exhaust fan like this?",
+    "link": "https://www.reddit.com/r/hvacadvice/comments/1y9ogfw/would_it_be_okay_to_route_a_basement_bathroom/",
+    "summary": "",
+    "source_type": "reddit",
+    "source_name": "r/hvacadvice",
+    "region": null,
+    "engagement": {
+      "score": 238,
+      "comments": 0
+    },
+    "published": "2026-12-01T00:14:12.598Z",
+    "summary_cn": "关于地下室浴室排风扇安装方式的规范探讨，涉及暖通工程安装标准与安全性。"
+  },
+  {
+    "id": "4c45531364d1e6cd",
+    "title": "Water Heater Venting",
+    "link": "https://www.reddit.com/r/hvacadvice/comments/1y35bxm/water_heater_venting/",
+    "summary": "",
+    "source_type": "reddit",
+    "source_name": "r/hvacadvice",
+    "region": null,
+    "engagement": {
+      "score": 179,
+      "comments": 0
+    },
+    "published": "2026-11-23T01:15:30.353Z",
+    "summary_cn": "探讨热水器通风管道的合规性与安装细节，属于暖通安装标准相关的专业咨询。"
+  },
+  {
+    "id": "b26f151fb9a666c0",
+    "title": "Roof leak. Roofers covered by flue with a tarp. Am I gonna die if I run my heater or is this ok?",
+    "link": "https://www.reddit.com/r/hvacadvice/comments/1y24f4u/roof_leak_roofers_covered_by_flue_with_a_tarp_am/",
+    "summary": "",
+    "source_type": "reddit",
+    "source_name": "r/hvacadvice",
+    "region": null,
+    "engagement": {
+      "score": 171,
+      "comments": 0
+    },
+    "published": "2026-11-21T18:50:45.874Z",
+    "summary_cn": "屋顶维修人员遮盖了烟道，用户担忧暖气运行安全，涉及设备安全运行环境的合规咨询。"
+  },
+  {
+    "id": "3f0f05697fb5ba54",
+    "title": "Could this filter have cooked my furnace?",
+    "link": "https://www.reddit.com/r/hvacadvice/comments/1ymab0n/could_this_filter_have_cooked_my_furnace/",
+    "summary": "",
+    "source_type": "reddit",
+    "source_name": "r/hvacadvice",
+    "region": null,
+    "engagement": {
+      "score": 122,
+      "comments": 0
+    },
+    "published": "2026-12-16T14:01:02.019Z",
+    "summary_cn": "分析滤网积灰是否导致炉子过热故障，属于设备维护不当引发的技术排查话题。"
+  },
+  {
+    "id": "0a0c0f4f6677160e",
+    "title": "Exposed wires on new A/C install normal?",
+    "link": "https://www.reddit.com/r/hvacadvice/comments/1y1zmdz/exposed_wires_on_new_ac_install_normal/",
+    "summary": "",
+    "source_type": "reddit",
+    "source_name": "r/hvacadvice",
+    "region": null,
+    "engagement": {
+      "score": 103,
+      "comments": 0
+    },
+    "published": "2026-11-21T15:27:07.837Z",
+    "summary_cn": "询问空调安装后暴露出的电线是否合规，涉及暖通安装工艺规范的讨论。"
+  },
+  {
+    "id": "402b0262d4b95138",
+    "title": "Update on the 10-year-old Carrier HVAC system needing full replacement from yesterday!",
+    "link": "https://www.reddit.com/r/hvacadvice/comments/1y9mtez/update_on_the_10yearold_carrier_hvac_system/",
+    "summary": "For those who saw my post yesterday about our 10-year-old Carrier HVAC system, along with the outrageous invoice we received (https://www.reddit.com/r/hvacadvice/comments/1y8vywh/comment/19tfnfaniovl0/), here's an update!\n\nHad a different company stop by this afternoon, and according to him, the issue was simply that the thermostat and the main unit weren't communicating. Per my parents, he instal",
+    "source_type": "reddit",
+    "source_name": "r/hvacadvice",
+    "region": null,
+    "engagement": {
+      "score": 94,
+      "comments": 0
+    },
+    "published": "2026-11-30T23:04:40.783Z",
+    "summary_cn": "关于Carrier系统维修更换报价的后续讨论，反映了消费者在面对暖通设备更换时的决策过程。"
+  },
+  {
+    "id": "f7470f374b6f5a63",
+    "title": "Replacing thermostat, these were the only wires. Now when “heat on” furnace doesn’t turn on.",
+    "link": "https://www.reddit.com/r/hvacadvice/comments/1yipapu/replacing_thermostat_these_were_the_only_wires/",
+    "summary": "",
+    "source_type": "reddit",
+    "source_name": "r/hvacadvice",
+    "region": null,
+    "engagement": {
+      "score": 88,
+      "comments": 0
+    },
+    "published": "2026-12-11T23:17:09.274Z",
+    "summary_cn": "更换温控器后炉子无法开启，属于典型的电气接线故障排查，涉及安装调试环节的技术细节。"
+  },
+  {
+    "id": "cc7d4f0101a54903",
+    "title": "A/C Wires exposed after contractor replaced fan motor.",
+    "link": "https://www.reddit.com/r/hvacadvice/comments/1yk4jr0/ac_wires_exposed_after_contractor_replaced_fan/",
+    "summary": "",
+    "source_type": "reddit",
+    "source_name": "r/hvacadvice",
+    "region": null,
+    "engagement": {
+      "score": 84,
+      "comments": 0
+    },
+    "published": "2026-12-13T20:33:24.157Z",
+    "summary_cn": "针对承包商维修风扇电机后电线裸露的问题，探讨维修工艺标准与作业安全性。"
+  },
+  {
+    "id": "4daa1a5f1421eaad",
+    "title": "How many are still running an AC this old or older? This is a 1989 Carrier 38TG 1.5 ton condenser unit. Runs like a champ! Did a few upgrades. New Cap, Contactor, and fan motor. I also restored the outdoor unit cosmetically. Still running on its original factory charge. She just keeps purring away!",
+    "link": "https://www.reddit.com/r/hvacadvice/comments/1yk7ksu/how_many_are_still_running_an_ac_this_old_or/",
+    "summary": "",
+    "source_type": "reddit",
+    "source_name": "r/hvacadvice",
+    "region": null,
+    "engagement": {
+      "score": 76,
+      "comments": 0
+    },
+    "published": "2026-12-13T22:54:35.192Z",
+    "summary_cn": "用户分享老旧空调设备的运行维护经验，涉及电容、接触器及电机更换的专业动手实践。"
+  },
+  {
+    "id": "ef7f98df098e9c95",
+    "title": "Split System Air-cond. Warning!",
+    "link": "https://www.reddit.com/r/AirConditioners/comments/1yp6w2b/split_system_aircond_warning/",
+    "summary": "Today I learned that turning off your split system air-conditioner at the meter box to save parasitic electrical draw ($5 to $25 per year) has hidden dangers.\n\nThe compressor has a small heating element to stop refrigerant condensing into a liquid and migrating down into the compressor motor sump oil. If you turn the meter box power back on, you need to do it 12 hours before running the system. Th",
+    "source_type": "reddit",
+    "source_name": "r/AirConditioners",
+    "region": null,
+    "engagement": {
+      "score": 4,
+      "comments": 0
+    },
+    "published": "2026-12-20T05:11:41.564Z",
+    "summary_cn": "探讨关闭空调断电对压缩机加热带的影响，涉及设备长期待机的技术维护建议。"
+  },
+  {
+    "id": "2bce1b31d3c1f6cd",
+    "title": "Is American Standard gold 17 multi speed good?",
+    "link": "https://www.reddit.com/r/AirConditioners/comments/1yppknz/is_american_standard_gold_17_multi_speed_good/",
+    "summary": "Hello, looking for an advice and suggestions. I am in the process of upgrading 2.5 ton due to being undersized, single stage struggling for the temperature in the summers, ceilings and allergies and so on. After manual load calculations, 3.5 ton at minimum will be needed and the recommendation is to go for 4-ton multi speed or variable speed. One of the suggestions that was discussed was the equip",
+    "source_type": "reddit",
+    "source_name": "r/AirConditioners",
+    "region": null,
+    "engagement": {
+      "score": 1,
+      "comments": 0
+    },
+    "published": "2026-12-20T21:29:17.784Z",
+    "summary_cn": "评价American Standard设备选型及性能，涉及暖通系统容量规划与用户设备升级体验。"
+  },
+  {
+    "id": "3c7983337f3be08f",
+    "title": "Air handler and AC unit were replaced about a year ago. Is this normal?",
+    "link": "https://www.reddit.com/r/AirConditioners/comments/1ypo38t/air_handler_and_ac_unit_were_replaced_about_a/",
+    "summary": "",
+    "source_type": "reddit",
+    "source_name": "r/AirConditioners",
+    "region": null,
+    "engagement": {
+      "score": 1,
+      "comments": 0
+    },
+    "published": "2026-12-20T20:21:35.535Z",
+    "summary_cn": "查看新安装空调是否正常的施工工艺细节，属于安装质量验收范围的咨询。"
+  },
+  {
+    "id": "15a32d7081c3faf5",
+    "title": "Can two phones control the heat on the same WiFi mini split AC?",
+    "link": "https://www.reddit.com/r/AirConditioners/comments/1yplm0s/can_two_phones_control_the_heat_on_the_same_wifi/",
+    "summary": "“I’m ten minutes away. Can you turn the heat on?” I’d like whoever’s on the way home to be able to do that from their own phone. We don’t always get off work at the same time, so the person with the app might still be at work when the other one pulls into the driveway.\n\nFor a Costway Blast Pro shared through Smart Life, can the second account switch the unit to Heat and set it to 68? That’s all I’",
+    "source_type": "reddit",
+    "source_name": "r/AirConditioners",
+    "region": null,
+    "engagement": {
+      "score": 1,
+      "comments": 0
+    },
+    "published": "2026-12-20T18:36:08.620Z",
+    "summary_cn": "探讨迷你分体空调的远程控制方案，涉及智能楼宇和多用户控制的技术应用需求。"
+  },
+  {
+    "id": "6066291347b94147",
+    "title": "Can Daikin Perfera heat pumps really heat a completely uninsulated house in a cold Alpine climate?",
+    "link": "https://www.reddit.com/r/AirConditioners/comments/1ypj85i/can_daikin_perfera_heat_pumps_really_heat_a/",
+    "summary": "Can Daikin Perfera heat pumps really heat a completely uninsulated house in a cold Alpine climate?\n\nHi everyone, I live in a detached house built in 1975 in the foothills of the Italian Alps, at approximately 500 metres above sea level, in an area with cold and humid winters. The house is approximately 90 m² (970 sq ft), exposed on all four sides, with uninsulated double-brick walls, no attic or b",
+    "source_type": "reddit",
+    "source_name": "r/AirConditioners",
+    "region": null,
+    "engagement": {
+      "score": 1,
+      "comments": 0
+    },
+    "published": "2026-12-20T16:53:22.121Z",
+    "summary_cn": "质疑高寒地区未保温住宅使用热泵的可行性，深入探讨热泵在极寒环境下的运行极限。"
+  },
+  {
+    "id": "42cda48656bce09c",
+    "title": "Need advice: Buying a Haier 1.5 Ton AC (₹38.5k INR) for hallway-to-bedroom indirect cooling – Brand reviews & opinions?",
+    "link": "https://www.reddit.com/r/AirConditioners/comments/1ynafsz/need_advice_buying_a_haier_15_ton_ac_385k_inr_for/",
+    "summary": "",
+    "source_type": "reddit",
+    "source_name": "r/AirConditioners",
+    "region": null,
+    "engagement": {
+      "score": 4,
+      "comments": 0
+    },
+    "published": "2026-12-17T18:53:08.426Z",
+    "summary_cn": "评估Haier家用空调的性价比及适用场景，涉及消费者在入门品牌选型时的对比分析。"
+  },
+  {
+    "id": "c78cd09f35c5c254",
+    "title": "Will power outages damage AC?",
+    "link": "https://www.reddit.com/r/AirConditioners/comments/1yld6i1/will_power_outages_damage_ac/",
+    "summary": "I have a split AC and it shows a 60s countdown when I turn it off with remote but sometimes there is a power outage and ofc AC turns off without the countdown. So will this damage the AC? Why is there a countdown and what's the solution?",
+    "source_type": "reddit",
+    "source_name": "r/AirConditioners",
+    "region": null,
+    "engagement": {
+      "score": 4,
+      "comments": 0
+    },
+    "published": "2026-12-15T10:30:13.374Z",
+    "summary_cn": "探讨异常断电对空调变频器或保护逻辑的潜在风险，涉及电气系统保护策略。"
+  },
+  {
+    "id": "c2d56a4df9628096",
+    "title": "Idec GL17INV10 going strong after nine years and gonna be transferred for the second time into another room",
+    "link": "https://www.reddit.com/r/AirConditioners/comments/1ynt4ze/idec_gl17inv10_going_strong_after_nine_years_and/",
+    "summary": "",
+    "source_type": "reddit",
+    "source_name": "r/AirConditioners",
+    "region": null,
+    "engagement": {
+      "score": 3,
+      "comments": 0
+    },
+    "published": "2026-12-18T11:18:42.570Z",
+    "summary_cn": "分享九年持续运行设备的维护心得，探讨耐用型空调系统的设备寿命与安装灵活性。"
+  },
+  {
+    "id": "219e60836338681a",
+    "title": "Do I need to remove this styrofoam inside the air conditioner?",
+    "link": "https://www.reddit.com/r/AirConditioners/comments/1ymxhzd/do_i_need_to_remove_this_styrofoam_inside_the_air/",
+    "summary": "",
+    "source_type": "reddit",
+    "source_name": "r/AirConditioners",
+    "region": null,
+    "engagement": {
+      "score": 3,
+      "comments": 0
+    },
+    "published": "2026-12-17T08:11:05.781Z",
+    "summary_cn": "询问空调内部聚苯乙烯泡沫的处理方式，涉及空调内部构造与安装细节的疑问。"
+  },
+  {
+    "id": "857fad3e90c9dc4d",
+    "title": "Dripping aircon pipe",
+    "link": "https://www.reddit.com/r/AirConditioners/comments/1ylzgzu/dripping_aircon_pipe/",
+    "summary": "",
+    "source_type": "reddit",
+    "source_name": "r/AirConditioners",
+    "region": null,
+    "engagement": {
+      "score": 3,
+      "comments": 0
+    },
+    "published": "2026-12-16T03:25:47.301Z",
+    "summary_cn": "排查空调冷凝水管滴水问题，属于日常运维中最常见的设备故障咨询。"
+  },
+  {
+    "id": "da18c39b7a7f4813",
+    "title": "Mini split options for reefer van body turned RV/tiny home",
+    "link": "https://www.reddit.com/r/AirConditioners/comments/1ymqo4a/mini_split_options_for_reefer_van_body_turned/",
+    "summary": "I'm running into a problem I'm hoping I can get some insight into. All the AC units I'm finding are too powerful.\n\nYeah, I know. No such thing, right?\n\nWell, I'm building out a reefer van body that has ~3.5-4\" insulation all the way around - doors, floors, walls, etc. It's basically like R28.... in a 16' x 7' x7' interior box... and the math shows about 1K BTU for heating/cooling, or 2K BTU once y",
+    "source_type": "reddit",
+    "source_name": "r/AirConditioners",
+    "region": null,
+    "engagement": {
+      "score": 2,
+      "comments": 0
+    },
+    "published": "2026-12-17T01:43:19.596Z",
+    "summary_cn": "为冷藏车改装房车设计空调系统，探讨小容量高效率制冷设备在特种车辆中的应用挑战。"
+  },
+  {
+    "id": "42733eb394e8e7f0",
+    "title": "AC repair scam in Anandpur, Kendujhar. They fake a gas leak, take extra money, never come back. Warning for anyone hiring local AC technicians.",
+    "link": "https://www.reddit.com/r/AirConditioners/comments/1ym38dr/ac_repair_scam_in_anandpur_kendujhar_they_fake_a/",
+    "summary": "If you are from Anandpur city in Kendujhar district, please stay away from these two scammers. These two scammers usually work like this: when you call someone to repair your AC or for any kind of servicing at home, these guys will come. First, right in front of you, they will deliberately cause a gas leak in your AC. After the gas leak, they will say, \"This was just hot air that was inside, and w",
+    "source_type": "reddit",
+    "source_name": "r/AirConditioners",
+    "region": null,
+    "engagement": {
+      "score": 2,
+      "comments": 0
+    },
+    "published": "2026-12-16T06:56:14.858Z",
+    "summary_cn": "披露暖通维修市场的欺诈手法，提醒行业内从业者关注服务市场的规范性与道德风险。"
+  },
+  {
+    "id": "dbb7d9e07681afc9",
+    "title": "LG Standard Plus mini-split (PC18SQ) stops ~4 min while heating with a defrost \"whoosh\" at 10 °C / 51 °F. Anyone seen this?",
+    "link": "https://www.reddit.com/r/AirConditioners/comments/1ylqfvt/lg_standard_plus_minisplit_pc18sq_stops_4_min/",
+    "summary": "Title: LG Standard Plus mini-split (PC18SQ) stops ~4 min while heating with a defrost \"whoosh\" at 10 °C / 51 °F. Anyone seen this?\n\nTL;DR: My LG heat pump sometimes stops for about 4 minutes while heating, with the same hissing sound it makes during a defrost (like a whipped cream can), in mild weather. On a colder day it ran without a single stop.\n\nUnit: LG Standard Plus PC18SQ.NSK indoor + PC18S",
+    "source_type": "reddit",
+    "source_name": "r/AirConditioners",
+    "region": null,
+    "engagement": {
+      "score": 2,
+      "comments": 0
+    },
+    "published": "2026-12-15T20:28:01.740Z",
+    "summary_cn": "针对LG迷你分体机除霜模式下运行中断的问题进行技术诊断，探讨系统逻辑与异常诊断。"
+  },
+  {
+    "id": "5222d37974e06bf2",
+    "title": "Do not purchase EIKOU casement air con",
+    "link": "https://www.reddit.com/r/AirConditioners/comments/1ykgph9/do_not_purchase_eikou_casement_air_con/",
+    "summary": "It showed error code \"E1\" twice and it is not even a year. Technically under warranty but the errors. How is this acceptable.\n\nGain City is not even reachable right now due to high call volumes.\n\nEIKOU is a very new brand, therefore it doesn't last.",
+    "source_type": "reddit",
+    "source_name": "r/AirConditioners",
+    "region": null,
+    "engagement": {
+      "score": 2,
+      "comments": 0
+    },
+    "published": "2026-12-14T07:05:38.388Z",
+    "summary_cn": "用户投诉空调故障及售后响应，反映了产品质量控制及售后服务体系对品牌信誉的影响。"
+  },
+  {
+    "id": "3a356f2b139d663d",
+    "title": "Do these evaporator coils need to be cleaned really?",
+    "link": "https://www.reddit.com/r/AirConditioners/comments/1yoctbc/do_these_evaporator_coils_need_to_be_cleaned/",
+    "summary": "",
+    "source_type": "reddit",
+    "source_name": "r/AirConditioners",
+    "region": null,
+    "engagement": {
+      "score": 1,
+      "comments": 0
+    },
+    "published": "2026-12-19T02:25:13.700Z",
+    "summary_cn": "探讨蒸发器盘管的必要清洁频率，涉及设备定期维护方案对效率的影响分析。"
+  },
+  {
+    "id": "e1a61b32f4195d5d",
+    "title": "WiFi Control For Old Toshiba?",
+    "link": "https://www.reddit.com/r/AirConditioners/comments/1ynfp9j/wifi_control_for_old_toshiba/",
+    "summary": "I'm a volunteer at my local Royal British Legion hall in the UK. The hall presently runs a Toshiba AC/heating system, comprising of:\n\n2x RAV-SM1102AT-E heat exchangers\n\n2x RAV-SM1102UT-E ceiling units,\n\nboth controlled by a\n\nRBC-AMT31E (SXA1EE) control panel and\n\nRBC-EXW21E2 (EX-W2JE2) timer.\n\nThe hall is unoccupied a lot of the time, but is rented out by the hour to community groups and private p",
+    "source_type": "reddit",
+    "source_name": "r/AirConditioners",
+    "region": null,
+    "engagement": {
+      "score": 1,
+      "comments": 0
+    },
+    "published": "2026-12-17T22:37:08.966Z",
+    "summary_cn": "为旧款Toshiba商用设备寻求WiFi集成方案，涉及暖通系统智能化升级的工程改造讨论。"
+  },
+  {
+    "id": "0bf8a3092f530271",
+    "title": "Actron Air - E05 main unit display",
+    "link": "https://www.reddit.com/r/AirConditioners/comments/1yn9zd2/actron_air_e05_main_unit_display/",
+    "summary": "Ducted unit... CRV2-14as ... Wall controller is dead and COM2 on the PCB is not flashing, COM1 blinking away. Have power cycled for a good hour to ensure it's not just a hard fault that would clear.\n\nIs this just a dead wall unit? The service company who can get someone out here the fastest is straight up refusing to give the tech a wall unit even if I pay up front which at this time of year is al",
+    "source_type": "reddit",
+    "source_name": "r/AirConditioners",
+    "region": null,
+    "engagement": {
+      "score": 1,
+      "comments": 0
+    },
+    "published": "2026-12-17T18:34:36.894Z",
+    "summary_cn": "针对Actron Air风管机显示板故障的排查，属于特定复杂商业系统维修与板卡故障诊断问题。"
+  },
+  {
+    "id": "1ca2683e385d3fb8",
+    "title": "You ever just want to beat your “helper”?",
+    "link": "https://www.reddit.com/r/HVAC/comments/1yoxbck/you_ever_just_want_to_beat_your_helper/",
+    "summary": "Me: hallway stats good, RWC and slab sensors. Since the LR is missing the floor heat wire just do RWC and the sensor wire so it doesn’t end up lost in the wall. We can use that stat to run the floor for now until they get another wire there.\n\nStupid 10th year helper(equivalent to a 2nd year): sounds good. We just gotta make it run at this point?\n\nMe: We aint leaving until we have hot water in both",
+    "source_type": "reddit",
+    "source_name": "r/HVAC",
+    "region": null,
+    "engagement": {
+      "score": 36,
+      "comments": 0
+    },
+    "published": "2026-12-19T20:44:37.935Z",
+    "summary_cn": "讨论供暖系统中传感器接线和布线的技术纠结，反映了现场安装中的实操逻辑与工程细节。"
+  },
+  {
+    "id": "e25640fb36598f81",
+    "title": "Trane resistance tester",
+    "link": "https://www.reddit.com/r/HVAC/comments/1yopebw/trane_resistance_tester/",
+    "summary": "",
+    "source_type": "reddit",
+    "source_name": "r/HVAC",
+    "region": null,
+    "engagement": {
+      "score": 77,
+      "comments": 0
+    },
+    "published": "2026-12-19T14:49:27.022Z",
+    "summary_cn": "涉及Trane特定品牌的阻值测试工具，属于设备维修与专业工具使用的技术范畴。"
+  },
+  {
+    "id": "b0af5f7bb70537ce",
+    "title": "Goodman reverse polarity",
+    "link": "https://www.reddit.com/r/HVAC/comments/1yo9jfg/goodman_reverse_polarity/",
+    "summary": "UPDATE #2:It’s up and running 🙌 bad board.\n\nSo I’m an hvac tech and usually anytime I see reverse polarity it’s a board issue. I got home today after the longest week imaginable & my own Goodman furnace is giving me a reverse polarity code. I haven’t in depth checked much. I switched it to cool and that worked normally. I then switched it to heat and it went through a whole cycle and satisfied the",
+    "source_type": "reddit",
+    "source_name": "r/HVAC",
+    "region": null,
+    "engagement": {
+      "score": 12,
+      "comments": 0
+    },
+    "published": "2026-12-18T23:39:19.310Z",
+    "summary_cn": "分享Goodman暖气炉反极性故障的排查过程及更换电路板的维修结论，属于实用的技术诊断案例。"
+  },
+  {
+    "id": "a848b1274e855397",
+    "title": "What’s the catch with the union?",
+    "link": "https://www.reddit.com/r/HVAC/comments/1yo0k9i/whats_the_catch_with_the_union/",
+    "summary": "Going to try to a little vague, idk if my bosses troll reddit.\n\nI’m rounding out 4 years with a large residential PE shop with 6 years prior experience in apartments. Making $25/hr and I’ve made 90k with spiffs and bonuses, and over time this year.\n\nThe company did put me through a training program when I first got started that really helped me through these 4 years.\n\nI know the common sense is th",
+    "source_type": "reddit",
+    "source_name": "r/HVAC",
+    "region": null,
+    "engagement": {
+      "score": 40,
+      "comments": 0
+    },
+    "published": "2026-12-18T17:03:51.109Z",
+    "summary_cn": "探讨行业工会与薪资待遇的利弊，真实反映了技术人员在职业路径与薪酬决策中的纠结点。"
+  },
+  {
+    "id": "8fe9c8f0efbb0e75",
+    "title": "Anyone know off hand the clearance between 2 Bryant 3ton 454 condensers?",
+    "link": "https://www.reddit.com/r/HVAC/comments/1yngdly/anyone_know_off_hand_the_clearance_between_2/",
+    "summary": "I have to plan for it tomorrow and looking up the manual is a pain in the ass and im lazy! I would assume minimum is around 3’ since the single side minimum to walls is 18”.\n\nEdit: im actually considering turning them 45 degrees to the building. Only techs will ever see them or if the pool guy needs to work on the pool piping. Its all in an alcove that used to have a package unit that got replaced",
+    "source_type": "reddit",
+    "source_name": "r/HVAC",
+    "region": null,
+    "engagement": {
+      "score": 0,
+      "comments": 0
+    },
+    "published": "2026-12-17T23:08:21.352Z",
+    "summary_cn": "讨论两台Bryant冷凝机组安装间距的标准与实操，涉及安装手册要求与现场空间决策的平衡。"
+  },
+  {
+    "id": "fbd7bafd98cef439",
+    "title": "Owens Corning R19 \"Sound Attenuation\" batts - fine for attic insulation?",
+    "link": "https://www.reddit.com/r/HomeImprovement/comments/1ypwjsx/owens_corning_r19_sound_attenuation_batts_fine/",
+    "summary": "Shopping around for unfaced insulation to add to the attic, and stumbled onto R19, unfaced insulation from Owens Corning which is noted as \"Sound Attenuation\"  but R19 is R19, isn't it?  Any issues with using this?  Price per SF is almost a third less than other R19 unfaced batt options.",
+    "source_type": "reddit",
+    "source_name": "r/HomeImprovement",
+    "region": null,
+    "engagement": {
+      "score": 2,
+      "comments": 0
+    },
+    "published": "2026-12-21T03:17:09.000Z",
+    "summary_cn": "讨论声学阻尼材料作为 attic 保温材料的可行性，涉及材料属性与实际工程用途的专业判定。"
+  },
+  {
+    "id": "e8916ff251d97484",
+    "title": "Is there any reason I *shouldn’t* add noise deadening butyl rubber to a new sink prior to installation?",
+    "link": "https://www.reddit.com/r/HomeImprovement/comments/1ypn30o/is_there_any_reason_i_shouldnt_add_noise/",
+    "summary": "I added noise deadening butyl rubber to my truck doors/floor last year and have a lot of it left over, just taking up space. I’m currently waiting on a new 18-gauge Kraus single-basin sink to arrive, and when I was reading I noticed that it said that it has some sort of sound dampener already installed. Which made me wonder if there would be any real benefit to adding more heavy duty sound deadeni",
+    "source_type": "reddit",
+    "source_name": "r/HomeImprovement",
+    "region": null,
+    "engagement": {
+      "score": 46,
+      "comments": 0
+    },
+    "published": "2026-12-20T19:38:05.000Z",
+    "summary_cn": "探讨水槽安装前增加噪音抑制材料的可行性，涉及材料物理特性与安装工艺的技术讨论。"
+  },
+  {
+    "id": "317394b9f318e499",
+    "title": "Would love opinions on exterior cladding options",
+    "link": "https://www.reddit.com/r/HomeImprovement/comments/1ypeq7q/would_love_opinions_on_exterior_cladding_options/",
+    "summary": "I am looking to DIY most of a 24x24 garage and can’t decide on what I want the exterior to be. I am leaning towards taped seamed zip wall on everything.  I dont really want vinyl & don’t want to mess with Hardyplank products, but I’m leaning towards more LP smart siding. I think I’m leaning towards smart siding cedar grain primed 4x8 panels with trim strips as battens. I figured this would be the ",
+    "source_type": "reddit",
+    "source_name": "r/HomeImprovement",
+    "region": null,
+    "engagement": {
+      "score": 6,
+      "comments": 0
+    },
+    "published": "2026-12-20T13:25:12.000Z",
+    "summary_cn": "对比车库外墙板材选择，涉及材料性能与施工技术的决策，对建筑围护结构讨论有参考性。"
+  },
+  {
+    "id": "5d822fd4ffac41e3",
+    "title": "Wholesale online vs Flooring Store",
+    "link": "https://www.reddit.com/r/HomeImprovement/comments/1ypnngd/wholesale_online_vs_flooring_store/",
+    "summary": "Hi!\n\nI just purchased a home and need to get the carpet replaced. I am trying to do it as cost-effectively as possible. I want a carpet that is as wear-resistant as possible to last our family at least 10 years. I have learned that a nylon carpet should fit this need best. I have arrived at the Shaw Harmonious II.\n\nI have found an online wholesaler (American Carpet Wholesalers) that sells the carp",
+    "source_type": "reddit",
+    "source_name": "r/HomeImprovement",
+    "region": null,
+    "engagement": {
+      "score": 5,
+      "comments": 0
+    },
+    "published": "2026-12-20T20:02:12.000Z",
+    "summary_cn": "探讨地毯采购的渠道选择与性价比，反映了在装修预算与耐用性要求下的决策难点。"
+  },
+  {
+    "id": "c042a0c5b6322d2d",
+    "title": "Ghost Controls Trouble",
+    "link": "https://www.reddit.com/r/HomeImprovement/comments/1ypnpik/ghost_controls_trouble/",
+    "summary": "Was wondering if anyone else has had a similar problem. It's been doing a few different things one of which is the Zombie lock is unlatching as it should then latching again before the gate has a chance to open. It keeps trying to open until the pressure sensor kicks in. Sometimes it will try to close more when it should be opening, usually after the lock malfunction. Other times it closes then op",
+    "source_type": "reddit",
+    "source_name": "r/HomeImprovement",
+    "region": null,
+    "engagement": {
+      "score": 4,
+      "comments": 0
+    },
+    "published": "2026-12-20T20:04:41.000Z",
+    "summary_cn": "关于自动门锁故障的排查，涉及电子设备与机械传动的运行逻辑，具备故障诊断的参考价值。"
+  },
+  {
+    "id": "77bbfd941e3eee99",
+    "title": "Pavers holding whole home battery",
+    "link": "https://www.reddit.com/r/HomeImprovement/comments/1ypipdc/pavers_holding_whole_home_battery/",
+    "summary": "I have a whole home battery that is 450lbs total. I am putting it on the metal stand it's designed for but I wanted to add a few more inches of height. I have extra pavers. I was thinking of using construction adhesive on the sides to make one big piece. if I also construction adhesive that \"makeshift block\" down to the concrete garage floor, does this sound safe enough? I just wanted to find a wa",
+    "source_type": "reddit",
+    "source_name": "r/HomeImprovement",
+    "region": null,
+    "engagement": {
+      "score": 4,
+      "comments": 0
+    },
+    "published": "2026-12-20T16:30:13.000Z",
+    "summary_cn": "探讨全屋电池安装的结构支承与安全性，涉及设备安装规范与基础工程的专业纠结点。"
+  },
+  {
+    "id": "825231ae69325be4",
+    "title": "Pink foam - solution for closet condensation?",
+    "link": "https://www.reddit.com/r/HomeImprovement/comments/1ypv2mc/pink_foam_solution_for_closet_condensation/",
+    "summary": "I have a small closet in my office that often gets condensation (and sometimes mold) in the Chicago winters. It has two walls on the exterior of the house, and a small glass block window that seems to be the source of the problem. Not the grout, that's sealed with clear caulk, but the glass blocks themselves. When I moved some boxes around this morning the walls were dripping wet, as was the windo",
+    "source_type": "reddit",
+    "source_name": "r/HomeImprovement",
+    "region": null,
+    "engagement": {
+      "score": 2,
+      "comments": 0
+    },
+    "published": "2026-12-21T01:59:50.000Z",
+    "summary_cn": "探讨如何解决 closet 结露霉变问题，涉及建筑物理、湿度控制与隔热的技术方案。"
+  },
+  {
+    "id": "b3f82559e637117e",
+    "title": "Drain slightly above plane",
+    "link": "https://www.reddit.com/r/HomeImprovement/comments/1ypn7ow/drain_slightly_above_plane/",
+    "summary": "So three mistakes (one by me, one by the pan manufacturer, and one by the drain manufacturer) add up to create a small problem.\n\nMy linear drain is about 1/8” above the plane of the pan.\n\nSo I see myself with two options:\n\n1. Grind that small area of concrete down so the feet sit a little deeper.  That brings the next problem of how do I grind a small area that a typical grinding wheel won’t fit i",
+    "source_type": "reddit",
+    "source_name": "r/HomeImprovement",
+    "region": null,
+    "engagement": {
+      "score": 2,
+      "comments": 0
+    },
+    "published": "2026-12-20T19:43:45.000Z",
+    "summary_cn": "讨论线性排水管安装高度误差的成因分析与补救方案，具备典型的安装工程案例参考性。"
+  },
+  {
+    "id": "e8999c99a3130ba4",
+    "title": "Unfinished Basement - Sealing Rim Joists",
+    "link": "https://www.reddit.com/r/HomeImprovement/comments/1ypid04/unfinished_basement_sealing_rim_joists/",
+    "summary": "Hi There\n\n  \nFirst home for us - We have an unfinished basement (Central NJ) and dont intend to redo until down the line. Is it worth my time to seal the rim joists with Rigid Board + Foam Seal? I dont mind investing the time and money if it would actaully do anything for the main living levels whilst the basement remains unfinished... We have baseboard heat with boiler in the basement and AC Hand",
+    "source_type": "reddit",
+    "source_name": "r/HomeImprovement",
+    "region": null,
+    "engagement": {
+      "score": 2,
+      "comments": 0
+    },
+    "published": "2026-12-20T16:15:03.000Z",
+    "summary_cn": "评估在地下室密封 rim joists 的节能效益与施工方案，涉及建筑保温与气密性管理。"
+  },
+  {
+    "id": "99e5ae23ea630452",
+    "title": "DIY window insert to reduce noise from outside",
+    "link": "https://www.reddit.com/r/HomeImprovement/comments/1ypvcnd/diy_window_insert_to_reduce_noise_from_outside/",
+    "summary": "I'm trying to build a DIY window insert rather than spend thousands of dollars on an Indow insert and figured it might be worth trying to make one myself first.\n\nI understand that a DIY insert probably won't completely soundproof the window but I'm hoping it can at least help reduce some of the outside noise coming through.\n\nI've watched several tutorials on building window inserts but most of the",
+    "source_type": "reddit",
+    "source_name": "r/HomeImprovement",
+    "region": null,
+    "engagement": {
+      "score": 1,
+      "comments": 0
+    },
+    "published": "2026-12-21T02:14:19.000Z",
+    "summary_cn": "探讨 DIY 窗户隔音插件的技术可行性与替代方案，涉及声学控制与材料工程应用。"
+  },
+  {
+    "id": "192d01fb977d6ce7",
+    "title": "Sliding balcony door inside shower - water pools in track. Any ideas on how to cover or drain water back into shower?",
+    "link": "https://www.reddit.com/r/HomeImprovement/comments/1ypu0i1/sliding_balcony_door_inside_shower_water_pools_in/",
+    "summary": "The developer put a sliding door inside the shower which leads straight to the balcony. After a shower, the inner track fills with water and has nowhere to drain. I want to either prevent water from getting inside the track or have it drain back into the shower before it causes mold or water damage.\n\nPhotos: https://imgur.com/a/Afyoqfv\n\nI thought about mounting an acrylic sheet as a splash guard o",
+    "source_type": "reddit",
+    "source_name": "r/HomeImprovement",
+    "region": null,
+    "engagement": {
+      "score": 1,
+      "comments": 0
+    },
+    "published": "2026-12-21T01:03:50.000Z",
+    "summary_cn": "解决淋浴区滑门排水设计缺陷，涉及室内空间排水设计与防水工程逻辑。"
+  },
+  {
+    "id": "ea10ea4ca211c061",
+    "title": "Inexpensive soundproof material to add between shared wall closet?",
+    "link": "https://www.reddit.com/r/HomeImprovement/comments/1ypu0bt/inexpensive_soundproof_material_to_add_between/",
+    "summary": "I rent a home with two rooms that share a wall that is as follows:\n\nRoom -- Entire Wall Closet -- Shared Wall --- Room. [Here's a similar example of that](https://i0.wp.com/cocolapinedesign.com/wp-content/uploads/Calm-and-elegant-open-plan-apartment11.jpg?resize=1024%2C681&ssl=1).\n\nThe closet itself adds some level of sound proofing, but it's not enough considering one room has a tenant who is lou",
+    "source_type": "reddit",
+    "source_name": "r/HomeImprovement",
+    "region": null,
+    "engagement": {
+      "score": 1,
+      "comments": 0
+    },
+    "published": "2026-12-21T01:03:35.000Z",
+    "summary_cn": "寻找廉价隔音材料方案用于共享墙壁，涉及建筑声学改造的低成本方案对比。"
+  },
+  {
+    "id": "099ee2caedf6e8aa",
+    "title": "Best Waterproofing Sealer",
+    "link": "https://www.reddit.com/r/HomeImprovement/comments/1yptzv1/best_waterproofing_sealer/",
+    "summary": "Want to put some waterproofing sealer to block rain water from limestone. The moisture from rain is making its way to the interior of the cellar door. ",
+    "source_type": "reddit",
+    "source_name": "r/HomeImprovement",
+    "region": null,
+    "engagement": {
+      "score": 1,
+      "comments": 0
+    },
+    "published": "2026-12-21T01:02:58.000Z",
+    "summary_cn": "评估石灰岩结构的防水涂料选择，涉及石材表面处理与户外防水施工技术。"
+  },
+  {
+    "id": "3b220d20fe640bce",
+    "title": "Adding a second bathroom exhaust fan/vent",
+    "link": "https://www.reddit.com/r/HomeImprovement/comments/1yps8xa/adding_a_second_bathroom_exhaust_fanvent/",
+    "summary": "I’m having the second story master bathroom renovated and adding a closed water closet that will have its own exhaust fan.\n\nCan that vent be added to the existing exhaust vent that runs into the attic and through the roof? Does this new exhaust fan require (either by code or for functional reasons) a separate vent through the roof? If the vent is shared, and if only one fan is operating, what keep",
+    "source_type": "reddit",
+    "source_name": "r/HomeImprovement",
+    "region": null,
+    "engagement": {
+      "score": 1,
+      "comments": 0
+    },
+    "published": "2026-12-20T23:37:55.000Z",
+    "summary_cn": "探讨增加第二个排气扇并入现有通风系统的可行性，涉及暖通排风系统管路设计标准。"
+  },
+  {
+    "id": "2d50fa1dda0711e6",
+    "title": "Condensation",
+    "link": "https://www.reddit.com/r/buildingscience/comments/1yptfm6/condensation/",
+    "summary": "Help!! Has anyone experienced condensation dripping down their walls and what did you do to remedy the issue? \n\nCurrent status- still in build out phase. No HVAC unit, on temp construction power pole. Running residential dehumidifier but it’s not helping much \n\nLocation climate - Arkansas extreme humidity 70%+ in door. \n\nWall layers- steel siding, Prodex then steel beams, interior wood framing wit",
+    "source_type": "reddit",
+    "source_name": "r/buildingscience",
+    "region": null,
+    "engagement": {
+      "score": 1,
+      "comments": 0
+    },
+    "published": "2026-12-21T00:33:59.000Z",
+    "summary_cn": "用户反映在建房屋出现冷凝水滴落问题，涉及建筑初期温湿度控制与暖通系统缺失情况下的环境管理，属于专业排查案例。"
+  },
+  {
+    "id": "2894f2641696f160",
+    "title": "Potential issues with venting a vaulted ceiling in tropical climate",
+    "link": "https://www.reddit.com/r/buildingscience/comments/1ypi9sv/potential_issues_with_venting_a_vaulted_ceiling/",
+    "summary": "I live on a Caribbean island and I’m moving into a wooden house on stilts with sheet metal roofing, little if any insulation, and a mini split AC unit that will be used infrequently because of energy costs and environmental concerns. The person living here previously has told us that it gets very hot in the summer.\n\nMy rudimentary understanding of thermal dynamics leads me to think that if the upp",
+    "source_type": "reddit",
+    "source_name": "r/buildingscience",
+    "region": null,
+    "engagement": {
+      "score": 1,
+      "comments": 0
+    },
+    "published": "2026-12-20T16:11:14.000Z",
+    "summary_cn": "热带气候下木质高脚屋吊顶通风与分体式空调使用导致的节能与湿气问题，是非常对口的建筑科学与暖通设计讨论。"
+  },
+  {
+    "id": "662231568a127f34",
+    "title": "Sealing basement ventilation against stack effect",
+    "link": "https://www.reddit.com/r/buildingscience/comments/1yph6p8/sealing_basement_ventilation_against_stack_effect/",
+    "summary": "I installed a 6\" vent through the rim joist in the basement to exhaust the smoke from my laser cutter. The vent hood has a flapper in it meant to seal vent when the fan isn't on. It's obviously not doing a good job. After the vent hood was installed but before I completed the rest of the ducting, I had the stub from the vent hood covered with a plastic bag. The stack effect inflated the bag. I'm a",
+    "source_type": "reddit",
+    "source_name": "r/buildingscience",
+    "region": null,
+    "engagement": {
+      "score": 1,
+      "comments": 0
+    },
+    "published": "2026-12-20T15:23:00.000Z",
+    "summary_cn": "探讨地下室通风口在停机时的封堵问题，以及如何避免烟囱效应影响室内气密性，涉及建筑气密性与暖通工程的专业判断。"
+  },
+  {
+    "id": "f26efcd4e8cb6cf0",
+    "title": "New to spray foam – does this barndo install look right? (North Texas)",
+    "link": "https://www.reddit.com/r/buildingscience/comments/1yptwev/new_to_spray_foam_does_this_barndo_install_look/",
+    "summary": "Hey everyone, I’m pretty new to spray foam and was looking at a buddy’s barndo in north Texas. Something about the install didn’t look quite right to me, so I figured I’d ask people who know more than I do.  \nHere’s what was done:  \n•  Shop walls and roof: 1” closed cell  \n•  Living quarters walls: 1” closed cell with 4” open cell on top  \n•  Living roofline: 1” closed cell with 4” open cell on to",
+    "source_type": "reddit",
+    "source_name": "r/buildingscience",
+    "region": null,
+    "engagement": {
+      "score": 0,
+      "comments": 0
+    },
+    "published": "2026-12-21T00:58:19.000Z",
+    "summary_cn": "关于钢结构建筑（Barndo）喷涂泡沫保温层安装质量的专业咨询，涉及建筑保温施工规范与热工性能评估。"
+  },
+  {
+    "id": "e2c42d6cdf8f49ec",
+    "title": "Did we mess up the vapor barrier? We're getting condensation buildup.",
+    "link": "https://www.reddit.com/r/buildingscience/comments/1ymffdk/did_we_mess_up_the_vapor_barrier_were_getting/",
+    "summary": "",
+    "source_type": "reddit",
+    "source_name": "r/buildingscience",
+    "region": null,
+    "engagement": {
+      "score": 84,
+      "comments": 0
+    },
+    "published": "2026-12-16T17:33:26.000Z",
+    "summary_cn": "用户询问汽障层安装是否出错导致冷凝水积聚，涉及建筑物理中湿气管理和隔汽层的关键安装细节。"
+  },
+  {
+    "id": "3c1e666b67e43d64",
+    "title": "Stop me before I do something stupid...Please!",
+    "link": "https://www.reddit.com/r/buildingscience/comments/1ym0ppd/stop_me_before_i_do_something_stupidplease/",
+    "summary": "Greetings all,\n\nWe are in North-West TN in climate zone 4A. I am remodeling a church building that was likely built in the 1940's.\n\nWhen we removed the thin wood paneling from the walls on the main level I expected to find wood studs and insulation. I did not.\n\nInstead we found 1x3 furring strips on 16\" centers attached with concrete nails to 3/4 inch thick concrete troweled over a second layer of",
+    "source_type": "reddit",
+    "source_name": "r/buildingscience",
+    "region": null,
+    "engagement": {
+      "score": 12,
+      "comments": 0
+    },
+    "published": "2026-12-16T04:31:18.000Z",
+    "summary_cn": "旧建筑改造中的防潮与结构问题，涉及气候分区4A区的旧房内墙保温与防潮处理，具有很高的专业指导价值。"
+  },
+  {
+    "id": "43f08edb93958e81",
+    "title": "Looking for a building science based company in NJ to install an ERV unit",
+    "link": "https://www.reddit.com/r/buildingscience/comments/1yktqlj/looking_for_a_building_science_based_company_in/",
+    "summary": "Pretty much title - this is not news but there's not been a recent thread so figured I'd give it another shot.\n\nNJ seems to be a deadspace for finding building science based trade companies to install things like ERV units.\n\nDoes anyone have any recommendations?\n\nTIA",
+    "source_type": "reddit",
+    "source_name": "r/buildingscience",
+    "region": null,
+    "engagement": {
+      "score": 7,
+      "comments": 0
+    },
+    "published": "2026-12-14T18:07:22.000Z",
+    "summary_cn": "寻找具备建筑科学背景的专业公司安装ERV（全热交换新风系统），反映了高阶用户对室内空气品质与系统集成的需求。"
+  },
+  {
+    "id": "e23fb53aa7ccdd56",
+    "title": "Wet walls",
+    "link": "https://www.reddit.com/r/buildingscience/comments/1yp4h73/wet_walls/",
+    "summary": "",
+    "source_type": "reddit",
+    "source_name": "r/buildingscience",
+    "region": null,
+    "engagement": {
+      "score": 6,
+      "comments": 0
+    },
+    "published": "2026-12-20T02:51:54.000Z",
+    "summary_cn": "用户反映墙体潮湿问题，这是一个典型的需要专业诊断、排查渗漏源头及环境湿度控制的暖通与建筑物理案例。"
+  },
+  {
+    "id": "692e097bc3dafd62",
+    "title": "Bathroom vent CFM question…",
+    "link": "https://www.reddit.com/r/buildingscience/comments/1ymnkw7/bathroom_vent_cfm_question/",
+    "summary": "Recognizing this may be super basic…but I am suspicious that my two bathroom vents are not working properly at best and blocked at worst.\n\nWhy?\n\nMy Panasonic vents have three settings; 75/100/150 (or something very close to that) and seem to have an issue venting out my enclosed shower (vent inside the shower of course.)\n\nWould a tissue thrown up against the vent be the right test? I don’t have ex",
+    "source_type": "reddit",
+    "source_name": "r/buildingscience",
+    "region": null,
+    "engagement": {
+      "score": 4,
+      "comments": 0
+    },
+    "published": "2026-12-16T23:15:51.000Z",
+    "summary_cn": "对浴室排风扇CFM设置与效能的质疑，涉及通风设备的选型与实际排风效率的专业排查。"
+  },
+  {
+    "id": "c7376942e009b3b2",
+    "title": "Can a reinforced vapor barrier really cause the crawlspace to smell like cat pee?",
+    "link": "https://www.reddit.com/r/buildingscience/comments/1ymhbac/can_a_reinforced_vapor_barrier_really_cause_the/",
+    "summary": "Apologies if this is the wrong sub. I’m getting quotes to encapsulate my crawl space, and one company, Crawl Space Ninja, told me that some reinforced vapor barriers can delaminate and give off a smell like cat pee.\n\nI haven’t heard this from any of the other companies I’ve talked to, and I haven’t found much about it online. For those of you who install or inspect encapsulated crawl spaces, have ",
+    "source_type": "reddit",
+    "source_name": "r/buildingscience",
+    "region": null,
+    "engagement": {
+      "score": 3,
+      "comments": 0
+    },
+    "published": "2026-12-16T18:49:03.000Z",
+    "summary_cn": "讨论爬行空间防潮层材料降解导致的异味问题，涉及材料属性与空间改造的专业判断，适合作为内容参考。"
+  },
+  {
+    "id": "6f7e727edc034626",
+    "title": "Old House Rim Joist Insulation",
+    "link": "https://www.reddit.com/r/buildingscience/comments/1yo486w/old_house_rim_joist_insulation/",
+    "summary": "85 year old house, Zone 4A\n\nBasement wall is 8” thick cast in place concrete, 4 feet below grade, 4 feet above grade\n\nBasement is unfinished but conditioned with hvac and as needed, a dehumidifier \n\nRim and end joists sit directly on concrete wall, no capillary break\n\nInterior of concrete wall coated with paint, possible dry loc, exterior wall painted 4 feet above grade, top of wall has no coating",
+    "source_type": "reddit",
+    "source_name": "r/buildingscience",
+    "region": null,
+    "engagement": {
+      "score": 2,
+      "comments": 0
+    },
+    "published": "2026-12-18T19:35:07.000Z",
+    "summary_cn": "旧房地下室圈梁保温处理探讨，涉及建筑物理与暖通环境调节，对旧房改造项目的专业参考意义重大。"
+  },
+  {
+    "id": "a890c7e165a8e221",
+    "title": "Climate zone 4c vapor barrier/insulation",
+    "link": "https://www.reddit.com/r/buildingscience/comments/1ylvjp7/climate_zone_4c_vapor_barrierinsulation/",
+    "summary": "I have an exterior wall in my bathroom that I need to reinsulate located in Beaverton OR which I think is climate zone 4c. \n\nThe old insulation was kraft face fiberglass batts.\n\nReading some articles and using AI I've gotten mixed information of if I should reuse a class 2 retarder (kraft faced in this case), or do unfaced insulation and rely on the latex paint for a class 3 rerarder. I guess redo",
+    "source_type": "reddit",
+    "source_name": "r/buildingscience",
+    "region": null,
+    "engagement": {
+      "score": 2,
+      "comments": 0
+    },
+    "published": "2026-12-16T00:10:53.000Z",
+    "summary_cn": "气候4C区外墙保温与隔汽层方案选择，涉及不同隔汽材料在特定气候条件下的性能与风险权衡。"
+  },
+  {
+    "id": "d9ff01286eea8174",
+    "title": "Fiberlock Wet Wrap N Seal Alternative?",
+    "link": "https://www.reddit.com/r/buildingscience/comments/1yp3yef/fiberlock_wet_wrap_n_seal_alternative/",
+    "summary": "I am looking to encapsulate about 45 linear feet of 10 inch ductwork.  My original plan was to wrap it all in Wet Wrap N Seal and then apply Lag Kote over all of it.  I’ve discovered Fiberlock has discontinued Wet Wrap N Seal and the person I spoke with couldn’t offer any suggestions as a substitute.  Anyone have any suggestions for a similar product for wrapping first before the  Lag Kote?    \nTh",
+    "source_type": "reddit",
+    "source_name": "r/buildingscience",
+    "region": null,
+    "engagement": {
+      "score": 1,
+      "comments": 0
+    },
+    "published": "2026-12-20T02:22:15.000Z",
+    "summary_cn": "探讨管道密封与防腐材料的替代方案，涉及暖通管道维护中专业化学材料的选型与工程应用讨论。"
+  },
+  {
+    "id": "dc973e4251745205",
+    "title": "Spray foam vs flash & batt vs batt",
+    "link": "https://www.reddit.com/r/buildingscience/comments/1ynwthw/spray_foam_vs_flash_batt_vs_batt/",
+    "summary": "Spray foaming a wet or damp rim joist is a bad idea because trapping moisture behind closed-cell spray foam prevents the wood from drying inward and causes rot. You must dry the wood completely and fix any exterior water leaks before insulating.  \nSpray foam acts as a vapor retarder. If the wood is damp when sprayed, moisture gets locked against the framing with no way to evaporate into the baseme",
+    "source_type": "reddit",
+    "source_name": "r/buildingscience",
+    "region": null,
+    "engagement": {
+      "score": 1,
+      "comments": 0
+    },
+    "published": "2026-12-18T14:28:27.000Z",
+    "summary_cn": "分析闭孔喷涂泡沫对木结构受潮的影响及风险，对正确应用建筑保温材料具有极高的指导价值。"
+  },
+  {
+    "id": "fbeb5668d410cc97",
+    "title": "Rockwool vs Fiberglass get out of the Stone Age",
+    "link": "https://www.reddit.com/r/buildingscience/comments/1ygt4iz/rockwool_vs_fiberglass_get_out_of_the_stone_age/",
+    "summary": "We have been using rockwool for 15 years and never looked back ",
+    "source_type": "reddit",
+    "source_name": "r/buildingscience",
+    "region": null,
+    "engagement": {
+      "score": 0,
+      "comments": 0
+    },
+    "published": "2026-12-09T15:46:24.000Z",
+    "summary_cn": "关于岩棉与玻璃纤维保温性能与应用趋势的行业观点讨论，涉及材料性能的专业对比分析。"
+  },
+  {
+    "id": "fb7e5284ecf9f21b",
+    "title": "Recessed Blind Box Detailing",
+    "link": "https://www.reddit.com/r/buildingscience/comments/1ygyn7h/recessed_blind_box_detailing/",
+    "summary": "Hi, I am looking for some advice on concealed blind boxes in an ICF house. We are building at the moment and we would love to incorporate some of these in the house. Would anyone be able to give us advice on whether this detail would work around the windows. \n\nOur concerns would be airtightness and vapour control issues and any thermal bridging, especially between the timber (25mm plywood) and the",
+    "source_type": "reddit",
+    "source_name": "r/buildingscience",
+    "region": null,
+    "engagement": {
+      "score": 3,
+      "comments": 0
+    },
+    "published": "2026-12-09T19:29:14.000Z",
+    "summary_cn": "探讨ICF结构建筑中隐形窗帘盒的施工构造，涉及建筑结构与室内装饰集成的技术细节讨论。"
+  },
+  {
+    "id": "ee4437da9372088a",
+    "title": "Wet Basement to Dry Home?",
+    "link": "https://www.reddit.com/r/buildingscience/comments/1yg79hl/wet_basement_to_dry_home/",
+    "summary": "I’m looking to buy a home in Atlanta GA. I found one at a very good price and I love the upstairs. However the basement has standing water after it rains. And I’m very mold sensitive. Like after being in the home even the upstairs for an hour currently I get a headache. I’m just wondering, with a budget, do you think I can get to a zero headache upstairs situation? I was reading about mold VOCs an",
+    "source_type": "reddit",
+    "source_name": "r/buildingscience",
+    "region": null,
+    "engagement": {
+      "score": 1,
+      "comments": 0
+    },
+    "published": "2026-12-08T20:19:52.000Z",
+    "summary_cn": "涉及地下室渗水与环境空气质量对健康影响的案例，对暖通行业从业者来说是环境控制与除湿设备需求的典型场景。"
+  },
+  {
+    "id": "1b8c23dcbcff2f1f",
+    "title": "How to find companies that use Zip sheathing and tape for resheathing?",
+    "link": "https://www.reddit.com/r/buildingscience/comments/1y636v3/how_to_find_companies_that_use_zip_sheathing_and/",
+    "summary": "I am doing new Hardie siding next year and having a hard time finding companies around here that use Zip sheathing and tape as an option for resheathing. \n\nI don't like searching with Google because of AI, and I don't know how to find a siding or other company who is willing to offer Zip sheathing as an option. Please give me ideas. Also I'd appreciate info on how to know if people know what they'",
+    "source_type": "reddit",
+    "source_name": "r/buildingscience",
+    "region": null,
+    "engagement": {
+      "score": 0,
+      "comments": 0
+    },
+    "published": "2026-11-26T14:58:53.000Z",
+    "summary_cn": "寻找使用Zip系统进行墙面重修的专业承包商，反映了建筑外墙气密性与高性能施工流程的市场需求。"
+  },
+  {
+    "id": "d16b56e2f14c7f44",
+    "title": "Aislamiento térmico habitaciones",
+    "link": "https://www.reddit.com/r/buildingscience/comments/1ylc21h/aislamiento_t%C3%A9rmico_habitaciones/",
+    "summary": "Hola, necesito consejo de como poder aislar una habitación interior para sacarle el frio, ya que hay mucha humedad/ condensación en esta casa y las paredes con encender la calefacción la pared sigue congelada y no retiene el calor, y tengo moho negro por las esquinas y techo entiendo que de la condensación.Estaba pensando en poner sistema de Friso PVC con rastreles por la pared",
+    "source_type": "reddit",
+    "source_name": "r/buildingscience",
+    "region": null,
+    "engagement": {
+      "score": 0,
+      "comments": 0
+    },
+    "published": "2026-12-15T09:13:20.000Z",
+    "summary_cn": "针对室内墙体潮湿和冷凝的隔热解决方案探讨，属于暖通和建筑防潮领域的专业咨询。"
+  },
+  {
+    "id": "b392c07bf0e1e1cc",
+    "title": "Would you spray foam a house ?",
+    "link": "https://www.reddit.com/r/buildingscience/comments/1y4m3d3/would_you_spray_foam_a_house/",
+    "summary": "Hello. Would you spray foam a house that already has a zip system installed on the outside? I think rockwool insulation would be more than enough for the walls and I worry spray foam leads to issues. Thoughts ? Thanks ",
+    "source_type": "reddit",
+    "source_name": "r/buildingscience",
+    "region": null,
+    "engagement": {
+      "score": 11,
+      "comments": 0
+    },
+    "published": "2026-11-24T19:18:27.000Z",
+    "summary_cn": "探讨已有外墙隔气系统（Zip）的住宅是否应当追加喷涂泡沫保温，涉及建筑热工与防潮设计的复杂权衡。"
+  },
+  {
+    "id": "d88e12514b8fe53b",
+    "title": "Condensation concerns zone 3 NW Ark",
+    "link": "https://www.reddit.com/r/buildingscience/comments/1yl6fnt/condensation_concerns_zone_3_nw_ark/",
+    "summary": "I am concerned the vinyl blanket will sweat during winter months. 3 inch R-10. Am I okay to just do unfaced batts or do I need to do closed cell and remove it? Also do the “laps” or seams need to be taped? They overlap but are not taped on the interior of the overlap or outside. ",
+    "source_type": "reddit",
+    "source_name": "r/buildingscience",
+    "region": null,
+    "engagement": {
+      "score": 0,
+      "comments": 0
+    },
+    "published": "2026-12-15T03:31:44.000Z",
+    "summary_cn": "针对气候3区冷凝风险的保温方案咨询，涉及施工细节与保温材料组合的专业选择建议。"
+  },
+  {
+    "id": "c31f6a954b38a472",
+    "title": "Where does the defrost water go when the whole side yard is paved?",
+    "link": "https://www.reddit.com/r/buildingscience/comments/1ygjipk/where_does_the_defrost_water_go_when_the_whole/",
+    "summary": "The concrete in this photo runs all the way from the wall to the fence. It’s also the path you’d use to get to the rest of the yard, so you’d walk right past the pad under the Costway Blast Pro Series outdoor unit.\n\nI can see where the pad sits, but I can’t tell which way the concrete slopes. For a mini split installation here, I’d want to know whether the defrost water would run along the edge of",
+    "source_type": "reddit",
+    "source_name": "r/buildingscience",
+    "region": null,
+    "engagement": {
+      "score": 1,
+      "comments": 0
+    },
+    "published": "2026-12-09T06:37:20.000Z",
+    "summary_cn": "探讨热泵室外机在铺装地面上冷凝水的排水问题，对暖通安装工程中的排水方案设计具有直接参考价值。"
+  },
+  {
+    "id": "85f485579ca0db46",
+    "title": "Is Membrain by Certainteed appropriate for Florida (Zone 2A)",
+    "link": "https://www.reddit.com/r/buildingscience/comments/1yen9ps/is_membrain_by_certainteed_appropriate_for/",
+    "summary": "I'm in the process of renovating my home from 1996 here in Orlando.  There is polyethylene sheeting between the drywall and insulation that has been trapping moisture and producing mold.  Is this a good alternative or should I skip the vapor barrier altogether?  Are we supposed to just accept that humidity moves through our walls continuously?  What do I do?",
+    "source_type": "reddit",
+    "source_name": "r/buildingscience",
+    "region": null,
+    "engagement": {
+      "score": 0,
+      "comments": 0
+    },
+    "published": "2026-12-06T22:58:57.000Z",
+    "summary_cn": "探讨特定智能隔汽膜在佛罗里达湿热气候下的适用性，涉及暖通与建筑防潮领域中不同气候区材料性能差异的判断。"
+  },
+  {
+    "id": "bef269132d116f21",
+    "title": "Could this be the source of the musty smell in this room?",
+    "link": "https://www.reddit.com/r/buildingscience/comments/1ynkv6h/could_this_be_the_source_of_the_musty_smell_in/",
+    "summary": "Bedroom is an addition to the second story of this house. It is made up of 3 exterior walls. We recently learned from the neighbors that the previous owner DIY’d the construction of the entire bedroom.. bought the house in July, about a month later all of my clothes in my closet and dresser started to STINK. I washed everything and got a dehumidifier and it has been fine until now. We have seen a ",
+    "source_type": "reddit",
+    "source_name": "r/buildingscience",
+    "region": null,
+    "engagement": {
+      "score": 16,
+      "comments": 0
+    },
+    "published": "2026-12-18T02:53:58.000Z",
+    "summary_cn": "针对加建房间异味源头的排查，涉及室内空气质量与结构防潮施工问题的专业诊断。"
+  },
+  {
+    "id": "7720499dd43a3992",
+    "title": "Pole Barn / Woodshop Insulation",
+    "link": "https://www.reddit.com/r/buildingscience/comments/1y221ao/pole_barn_woodshop_insulation/",
+    "summary": "I have a 36x56x12’ (12’ to the trusses) pole barn woodshop. I would like to put tongue and groove paneling between the 6x6 posts and lower the ceiling to the bottom of the trusses. This will leave a 1.5” space for insulation. What would be my best option? \n\n1st pic is the barn as it is currently. \n\n2nd pic is an AI rendering of what I am envisioning. ",
+    "source_type": "reddit",
+    "source_name": "r/buildingscience",
+    "region": null,
+    "engagement": {
+      "score": 2,
+      "comments": 0
+    },
+    "published": "2026-11-21T17:10:05.000Z",
+    "summary_cn": "针对 pole barn 建筑的内部保温与吊顶改造建议，涉及结构空间改造与热工性能优化的专业设计需求。"
+  },
+  {
+    "id": "79cecf45e454bdb4",
+    "title": "Mystery white dust throughout my home for six years – lab tests reveal unusually high levels of starch.",
+    "link": "https://www.reddit.com/r/buildingscience/comments/1yhjd3u/mystery_white_dust_throughout_my_home_for_six/",
+    "summary": "**Mystery white dust throughout my home for six years – lab tests reveal unusually high levels of starch.**\n\nI live in a Florida townhouse built in 1985 with vaulted ceilings and very limited attic access. Immediately following a roof replacement six years ago, a fine, flour-like white dust began accumulating throughout my home. It covers virtually every horizontal surface and returns within 24–48",
+    "source_type": "reddit",
+    "source_name": "r/buildingscience",
+    "region": null,
+    "engagement": {
+      "score": 13,
+      "comments": 0
+    },
+    "published": "2026-12-10T13:59:11.000Z",
+    "summary_cn": "通过科学检测排查室内粉尘异味的案例，虽偏向环境科学，但对于涉及室内空气品质（IAQ）的工程诊断具有参考意义。"
+  },
+  {
+    "id": "d8cb2054b4e2692c",
+    "title": "Spray foam has rotted a roof deck we did 6 years ago.",
+    "link": "https://www.reddit.com/r/buildingscience/comments/1yc95f1/spray_foam_has_rotted_a_roof_deck_we_did_6_years/",
+    "summary": "I work for a general contractor in virginia. Approximately 6 years ago we built a house.   Open cell spray foam insulation was used on the entire roof deck.   The plywood is now mush. Rotting from the bottom up.  We have pulled shingles with no evidence of roof leak on tar paper. When we pulled nails out the shingles the nails look fine on top.  The bottom of them are completely rusted out. \n\n  \nI",
+    "source_type": "reddit",
+    "source_name": "r/buildingscience",
+    "region": null,
+    "engagement": {
+      "score": 369,
+      "comments": 0
+    },
+    "published": "2026-12-03T23:45:27.000Z",
+    "summary_cn": "关于喷涂泡沫导致屋顶腐烂的施工案例分析，涉及建筑物理中水汽迁移导致结构损坏的技术警告。"
+  },
+  {
+    "id": "9fdb57ba8a4b6194",
+    "title": "Hohe Feuchtigkeit in allen Dachsparren – problematische Innendämmung im Altbau?",
+    "link": "https://www.reddit.com/r/buildingscience/comments/1yju4hq/hohe_feuchtigkeit_in_allen_dachsparren/",
+    "summary": "​\n\nHallo zusammen,\n\nich würde gerne eure Einschätzung zu meinem Dachboden hören.\n\nVor etwa **10 Monaten wurde von einer Dachdeckerin, mit der ich heute nicht mehr befreundet bin, eine Innendämmung eingebaut.** Der Aufbau von außen nach innen:\n\nDachziegel\n\nLattung/Konterlattung\n\nAlte Dachpappe direkt auf den Sparren\n\nMineralwolle direkt an der Dachpappe (ca. 12 cm)\n\nPE-Dampfsperre, die bereits verk",
+    "source_type": "reddit",
+    "source_name": "r/buildingscience",
+    "region": null,
+    "engagement": {
+      "score": 0,
+      "comments": 0
+    },
+    "published": "2026-12-13T12:43:51.000Z",
+    "summary_cn": "分析旧建筑室内保温改造不当导致的木材受潮与冷凝问题，具有很高的建筑物理与暖通专业参考价值。"
+  },
+  {
+    "id": "0e522861047edd85",
+    "title": "RFQ: ASA resin roof tiles for project supply — what holds up in hot, coastal climates?",
+    "link": "https://www.reddit.com/r/buildingscience/comments/1ygkb0l/rfq_asa_resin_roof_tiles_for_project_supply_what/",
+    "summary": "We're sourcing roofing for overseas projects and keep hitting the same pain points with conventional materials: colour fading under strong UV, corrosion near the coast and in industrial areas, heat build-up under metal roofs, and rain noise that clients complain about.\n\nWe're looking at ASA resin roof tiles for the next batch of projects. Before we commit, I want to hear from people who have actua",
+    "source_type": "reddit",
+    "source_name": "r/buildingscience",
+    "region": null,
+    "engagement": {
+      "score": 0,
+      "comments": 0
+    },
+    "published": "2026-12-09T07:27:46.000Z",
+    "summary_cn": "针对热带沿海地区项目的屋顶建材采购需求分析，涉及高UV、高腐蚀环境下耐候建材的行业选型讨论。"
+  },
+  {
+    "id": "6cffa0b8d06fb3f9",
+    "title": "Insulation between floor joists or not?",
+    "link": "https://www.reddit.com/r/buildingscience/comments/1y9ixkh/insulation_between_floor_joists_or_not/",
+    "summary": "We are building a SFH in SF Bay area, Zone 3. It will be an unvented crawlspace with 15 mil vapor barrier and 3 inch ratslab. We will have R-13 closed cell sparyfoam insulation up the perimeter wall. We will have two humidifiers running in the crawlspace. \n\n  \nShould we include or exclude batt insulation between joists? ",
+    "source_type": "reddit",
+    "source_name": "r/buildingscience",
+    "region": null,
+    "engagement": {
+      "score": 0,
+      "comments": 0
+    },
+    "published": "2026-11-30T20:29:21.000Z",
+    "summary_cn": "关于无通风爬行空间地基保温的专业探讨，涉及气密性要求与保温材料选型的施工标准讨论。"
+  },
+  {
+    "id": "aa5302dd98f24d56",
+    "title": "How much positive pressure is too much for cathedral ceiling venting?",
+    "link": "https://www.reddit.com/r/buildingscience/comments/1y3wvm9/how_much_positive_pressure_is_too_much_for/",
+    "summary": "Please see my post on r\\\\roofing related to a tricky attic ventilation question. Thanks",
+    "source_type": "reddit",
+    "source_name": "r/buildingscience",
+    "region": null,
+    "engagement": {
+      "score": 0,
+      "comments": 0
+    },
+    "published": "2026-11-23T22:53:47.000Z",
+    "summary_cn": "关于拱形天花板通风与正压控制的技术问题，涉及复杂的建筑通风设计与室内气流平衡判断。"
+  },
+  {
+    "id": "c80b62871bdad181",
+    "title": "If I air seal my attic and rim joists, do I have to replace the boiler in my basement?",
+    "link": "https://www.reddit.com/r/buildingscience/comments/1y2aeds/if_i_air_seal_my_attic_and_rim_joists_do_i_have/",
+    "summary": "Reputable company A wants to reinsulate my attic deck and air seal the rim joists in my 120 year old house. I have a boiler and hot water heater that vent through the chimney, they aren’t forcing the air out. Company B said they won’t do air sealing or insulation without replacing the boiler because if the house is less drafty, carbon monoxide would build up in basement. Who should I trust?",
+    "source_type": "reddit",
+    "source_name": "r/buildingscience",
+    "region": null,
+    "engagement": {
+      "score": 0,
+      "comments": 0
+    },
+    "published": "2026-11-21T23:19:01.000Z",
+    "summary_cn": "老旧住宅进行气密性与保温改造时对原有燃气锅炉排气系统的影响评估，是建筑改造中的经典安全与兼容性问题。"
+  },
+  {
+    "id": "e0b79482e6c4d924",
+    "title": "Tell me this is wrong and the codes to enforce this insanity. Been exposed for months. Fully finished inside. 2221 emerald Philadelphia.",
+    "link": "https://www.reddit.com/r/buildingscience/comments/1ydrbrl/tell_me_this_is_wrong_and_the_codes_to_enforce/",
+    "summary": "Got mold?   ",
+    "source_type": "reddit",
+    "source_name": "r/buildingscience",
+    "region": null,
+    "engagement": {
+      "score": 67,
+      "comments": 0
+    },
+    "published": "2026-12-05T20:24:50.000Z",
+    "summary_cn": ""
+  },
+  {
+    "id": "1f3c41cc7299443d",
+    "title": "Efflorescence, peeling paint and 76% humidity in a partially below-grade bedroom in Norway – building science expert advice needed",
+    "link": "https://www.reddit.com/r/buildingscience/comments/1ymzjh6/efflorescence_peeling_paint_and_76_humidity_in_a/",
+    "summary": "Hi everyone,  \nMy partner and I rent a partially below-grade apartment in Trondheim, Norway. We have discovered what appears to be efflorescence, peeling paint and dark discoloration on the walls in our bedroom and entrance vestibule.  \nThe bedroom exterior wall is partially below ground level.  \nI’ve been monitoring indoor temperature and relative humidity using Home Assistant since November 9.  ",
+    "source_type": "reddit",
+    "source_name": "r/buildingscience",
+    "region": null,
+    "engagement": {
+      "score": 1,
+      "comments": 0
+    },
+    "published": "2026-12-17T10:28:31.000Z",
+    "summary_cn": "挪威地下公寓环境中的反碱与高湿度问题，涉及建筑物理、防潮治理与通风除湿方案的专业诊断咨询。"
+  },
+  {
+    "id": "511344ef72ba84a2",
+    "title": "Energy Permitting & Compliance Career Advice",
+    "link": "https://www.reddit.com/r/energy/comments/1ypval8/energy_permitting_compliance_career_advice/",
+    "summary": "Hi all, I (24) currently work in air quality compliance for a state regulator. I’ve worked here for 2 years, during which time I have enjoyed learning about adjacent energy-related topics and issues. Specifically, I have worked with demand response programs, various power generating facilities, and energy regulators. I’d like to take the skills I have built in air quality regulation (permit review",
+    "source_type": "reddit",
+    "source_name": "r/energy",
+    "region": null,
+    "engagement": {
+      "score": 3,
+      "comments": 0
+    },
+    "published": "2026-12-21T02:11:20.000Z",
+    "summary_cn": "关于能源许可与合规领域的职业建议，涉及建筑节能标准与政策监管方向，对行业从业者具有信息价值。"
+  },
+  {
+    "id": "36a9508edb6f92ca",
+    "title": "Mining engineer told London bankers we have 42 years of gas left on the books. Their reply: \"That's someone else's problem. You can stop talking now.\"",
+    "link": "https://www.reddit.com/r/energy/comments/1yps003/mining_engineer_told_london_bankers_we_have_42/",
+    "summary": "Dr. Simon Michaux presented to the banking sector in Westminster about a week after the Iberian Peninsula blackout (1:16:58):\n\n\"They said, 'Nice job, son, but you haven't told us anything we don't already know. We've already decided to withdraw whole cloth away from renewable energy, and we're gonna fall back on gas-fired gensets.'\"\n\nSo he showed them the gas data:\n\n\"If we consume that amount of g",
+    "source_type": "reddit",
+    "source_name": "r/energy",
+    "region": null,
+    "engagement": {
+      "score": 92,
+      "comments": 0
+    },
+    "published": "2026-12-20T23:25:34.000Z",
+    "summary_cn": "能源矿产与天然气存量的讨论，反映了金融与行业能源安全的大背景，对了解宏观能源转型方向有帮助。"
+  },
+  {
+    "id": "38fa4cd1e6b0c2ac",
+    "title": "Are Distributed Natural Gas Power Plants Profitable in West Texas?",
+    "link": "https://www.reddit.com/r/energy/comments/1ypr0p9/are_distributed_natural_gas_power_plants/",
+    "summary": "I've been researching a proposed distributed natural gas power generation project in West Texas called Edge Bravo Power, also known as CMB Group 106.\n\nThe project is part of a larger development consisting of 20 natural gas power plants with a total planned capacity of 200 MW.\n\nI'd appreciate independent perspectives from people familiar with the Texas power market:\n\n1. Are small distributed natur",
+    "source_type": "reddit",
+    "source_name": "r/energy",
+    "region": null,
+    "engagement": {
+      "score": 0,
+      "comments": 0
+    },
+    "published": "2026-12-20T22:37:20.000Z",
+    "summary_cn": "分布式天然气电站的盈利性讨论，涉及能源开发、基建投资，对B2B能源设备供应商具有决策参考意义。"
+  },
+  {
+    "id": "c4b3fc23be3e24ac",
+    "title": "Are grid geeks interested in a subreddit for the industry?",
+    "link": "https://www.reddit.com/r/energy/comments/1yplkdu/are_grid_geeks_interested_in_a_subreddit_for_the/",
+    "summary": "I’m kind of shocked there’s no good subreddit for grid geeks who actually work in the industry — professionals in utilities, clean energy, etc. The kind of people who watch FERC proceedings, listen to Jigar Shah, subscribe to UtilityDive, want to debate the intricacies of large load policies, NERC reliability assessments, alternative utility regulation, interconnection policy, grid flexibility mod",
+    "source_type": "reddit",
+    "source_name": "r/energy",
+    "region": null,
+    "engagement": {
+      "score": 2,
+      "comments": 0
+    },
+    "published": "2026-12-20T18:34:12.000Z",
+    "summary_cn": "探讨成立电网技术专业社区的需求，反映了能源与公用事业领域从业者对高质量专业交流平台的需求。"
+  },
+  {
+    "id": "660ee7ab7581c68c",
+    "title": "Court orders Trump administration to reinstate billions in green grants yanked from blue states",
+    "link": "https://www.reddit.com/r/energy/comments/1ypl3ij/court_orders_trump_administration_to_reinstate/",
+    "summary": "",
+    "source_type": "reddit",
+    "source_name": "r/energy",
+    "region": null,
+    "engagement": {
+      "score": 310,
+      "comments": 0
+    },
+    "published": "2026-12-20T18:14:03.000Z",
+    "summary_cn": "关于法院判决恢复绿色能源补贴的消息，直接影响行业市场需求与政策导向，对营销策略制定具有参考意义。"
+  },
+  {
+    "id": "be35f748b72927e6",
+    "title": "Can the new house and senate do anything to get us back on the green track?",
+    "link": "https://www.reddit.com/r/energy/comments/1yph9ls/can_the_new_house_and_senate_do_anything_to_get/",
+    "summary": "I own an electric car I could never have purchased without the incentives. I also have a solar array and battery I could not have afforded without incentives. \n\nWhy can’t we allow cheaper, better electric cars from china? I understand the US is far behind china in many ways, but excluding them is not capitalism, where competition is supposed to net the best value, at the best price for the consume",
+    "source_type": "reddit",
+    "source_name": "r/energy",
+    "region": null,
+    "engagement": {
+      "score": 2,
+      "comments": 0
+    },
+    "published": "2026-12-20T15:26:44.000Z",
+    "summary_cn": "关于政策对清洁能源设施与电动车普及的影响讨论，涉及绿能补贴对市场采购意愿的关键推动作用。"
+  },
+  {
+    "id": "768888f0dead5c52",
+    "title": "The Unexpected Solar Champions of 2026: Romania, Nigeria and the Philippines",
+    "link": "https://www.reddit.com/r/energy/comments/1ypfpmy/the_unexpected_solar_champions_of_2026_romania/",
+    "summary": "",
+    "source_type": "reddit",
+    "source_name": "r/energy",
+    "region": null,
+    "engagement": {
+      "score": 94,
+      "comments": 0
+    },
+    "published": "2026-12-20T14:14:33.000Z",
+    "summary_cn": "讨论罗马尼亚、尼日利亚等新兴市场的太阳能发展，体现了全球能源转型背景下不同区域的市场潜力变化。"
+  },
+  {
+    "id": "8c47e7d248e3705a",
+    "title": "Heating Oil Is Latest War-Driven Squeeze on American Budgets",
+    "link": "https://www.reddit.com/r/energy/comments/1ypel8f/heating_oil_is_latest_wardriven_squeeze_on/",
+    "summary": "*Heating oil bills this winter are likely to be higher than ever, another fallout of the Iran war. A federal program aimed at helping lower-income people pay their bills is operating with less money, even as more people apply for help.*",
+    "source_type": "reddit",
+    "source_name": "r/energy",
+    "region": null,
+    "engagement": {
+      "score": 28,
+      "comments": 0
+    },
+    "published": "2026-12-20T13:17:41.000Z",
+    "summary_cn": "分析战争导致的取暖油价格波动对预算的影响，反映了终端用户在能源成本压力下的设备替换与采购决策背景。"
+  },
+  {
+    "id": "cb4e091c01a59049",
+    "title": "First commercial ethanol-to-hydrogen plant targets 50% cost cuts",
+    "link": "https://www.reddit.com/r/energy/comments/1yp859a/first_commercial_ethanoltohydrogen_plant_targets/",
+    "summary": "",
+    "source_type": "reddit",
+    "source_name": "r/energy",
+    "region": null,
+    "engagement": {
+      "score": 23,
+      "comments": 0
+    },
+    "published": "2026-12-20T06:27:12.000Z",
+    "summary_cn": "乙醇制氢技术的成本创新，体现了氢能产业链技术革新，对前沿能源技术营销具有参考意义。"
+  },
+  {
+    "id": "d258b37f29767f46",
+    "title": "U.S. electricity rates have increased 43% since 2020 — and secret discounts for data centers mean your bill is subsidizing them",
+    "link": "https://www.reddit.com/r/energy/comments/1youuqz/us_electricity_rates_have_increased_43_since_2020/",
+    "summary": "",
+    "source_type": "reddit",
+    "source_name": "r/energy",
+    "region": null,
+    "engagement": {
+      "score": 150,
+      "comments": 0
+    },
+    "published": "2026-12-19T18:53:18.000Z",
+    "summary_cn": "分析电价上涨及数据中心对电费的交叉补贴问题，揭示了终端用户能源成本的痛点，有助于暖通方案的营销定位。"
+  },
+  {
+    "id": "764744a1dc45bebc",
+    "title": "Smart meter time-of-use rates quietly shifted my entire evening routine",
+    "link": "https://www.reddit.com/r/energy/comments/1youb83/smart_meter_timeofuse_rates_quietly_shifted_my/",
+    "summary": "My utility switched everyone to time-of-use pricing six months ago without much fanfare. The difference between 2 PM and 7 PM electricity rates is now 34 cents versus 8 cents per kWh where I live, which feels absurdly steep.\n\nI started running the dishwasher at 10 PM and doing laundry after midnight, but the real shock was how many neighbors had no idea this happened to their bills. The utility se",
+    "source_type": "reddit",
+    "source_name": "r/energy",
+    "region": null,
+    "engagement": {
+      "score": 7,
+      "comments": 0
+    },
+    "published": "2026-12-19T18:29:22.000Z",
+    "summary_cn": "用户分享分时电价对生活习惯的影响，反映了分布式能源与智能储能系统的市场驱动力及终端使用行为变化。"
+  },
+  {
+    "id": "8cba7c69313c366d",
+    "title": "It’s now or never for permitting reform in Congress. The House is set to vote on BAAJA, the most important piece of permitting reform legislation in our lifetimes. The US has built up a regime of anti-development regulations to the point where it's impossible to build anything of consequence anymore",
+    "link": "https://www.reddit.com/r/energy/comments/1y80l5q/its_now_or_never_for_permitting_reform_in/",
+    "summary": "",
+    "source_type": "reddit",
+    "source_name": "r/energy",
+    "region": null,
+    "engagement": {
+      "score": 0,
+      "comments": 0
+    },
+    "published": "2026-11-29T00:10:35.000Z",
+    "summary_cn": "探讨能源审批制度改革对基建开发的影响，对了解大型暖通项目开发周期与法规挑战具有参考价值。"
+  },
+  {
+    "id": "9a07d81c83e2f4ab",
+    "title": "The Misguided Democratic Opposition to Permitting Reform. BAAJA would reduce greenhouse-gas emissions and bring down the cost of energy without spending any taxpayer dollars. Incredibly, some Democrats cannot decide whether to help pass it.",
+    "link": "https://www.reddit.com/r/energy/comments/1y5cq9q/the_misguided_democratic_opposition_to_permitting/",
+    "summary": "",
+    "source_type": "reddit",
+    "source_name": "r/energy",
+    "region": null,
+    "engagement": {
+      "score": 67,
+      "comments": 0
+    },
+    "published": "2026-11-25T17:07:19.000Z",
+    "summary_cn": "讨论能源审批改革法案的争议，涉及清洁能源政策与环境法规博弈，对预测行业增长环境有很大价值。"
+  },
+  {
+    "id": "e0f0d7840ef3fab0",
+    "title": "America Just Passed the Most Important Energy Law in a Generation. The new permitting law could prove to be a bigger deal for energy and climate than Obamacare was for health reform. It could lower electricity costs, speed up clean energy, and modernize the grid—if Trump lets it.",
+    "link": "https://www.reddit.com/r/energy/comments/1yedei6/america_just_passed_the_most_important_energy_law/",
+    "summary": "",
+    "source_type": "reddit",
+    "source_name": "r/energy",
+    "region": null,
+    "engagement": {
+      "score": 89,
+      "comments": 0
+    },
+    "published": "2026-12-06T16:00:26.000Z",
+    "summary_cn": "分析Permitting Reform新法案对清洁能源部署的影响，涉及政策性红利与能源现代化建设，是行业市场关注焦点。"
+  },
+  {
+    "id": "f4b3906fb927a722",
+    "title": "Most Democrats Whiffed on a Near-Miraculous Bill. That Is Ominous. BAAJA will reduce electricity costs and emissions while costing taxpayers nothing. Yet a majority of Democrats opposed it. Many paid fealty to legacy environmental groups who bitterly opposed it. This is wrongheaded policy.",
+    "link": "https://www.reddit.com/r/energy/comments/1ycs5gx/most_democrats_whiffed_on_a_nearmiraculous_bill/",
+    "summary": "",
+    "source_type": "reddit",
+    "source_name": "r/energy",
+    "region": null,
+    "engagement": {
+      "score": 0,
+      "comments": 0
+    },
+    "published": "2026-12-04T16:15:12.000Z",
+    "summary_cn": "对能源政策法案进展的分析，探讨了立法变动对电力成本与减排工程的影响，对专业营销内容的选题具指导作用。"
+  },
+  {
+    "id": "f04ea34218163a77",
+    "title": "New York’s climate law aimed for efficient buildings. Where energy use fell, no-heat complaints jumped 75%",
+    "link": "https://www.reddit.com/r/energy/comments/1yhs7kn/new_yorks_climate_law_aimed_for_efficient/",
+    "summary": "",
+    "source_type": "reddit",
+    "source_name": "r/energy",
+    "region": null,
+    "engagement": {
+      "score": 26,
+      "comments": 0
+    },
+    "published": "2026-12-10T20:06:57.000Z",
+    "summary_cn": "分析纽约气候法律要求建筑提升能效后导致的投诉激增，探讨了政策法规与暖通系统实际运行维护之间脱节的问题。"
+  },
+  {
+    "id": "ffcce72ab1d12367",
+    "title": "Why does the grid sometimes produce more electricity than it can use?",
+    "link": "https://www.reddit.com/r/energy/comments/1y2hj7z/why_does_the_grid_sometimes_produce_more/",
+    "summary": "I’ve been wondering why this happens. If there’s enough generation available, why can’t the grid always use that electricity? Is the main problem timing, transmission limits, or something else? I'd be interested to hear how this works in practice.",
+    "source_type": "reddit",
+    "source_name": "r/energy",
+    "region": null,
+    "engagement": {
+      "score": 1,
+      "comments": 0
+    },
+    "published": "2026-11-22T05:32:14.000Z",
+    "summary_cn": "专业探讨电网为何会出现弃电现象，解释了供需匹配与输电限制问题，对理解热泵负荷管理及电网互动有参考价值。"
+  },
+  {
+    "id": "2b421e60cee33889",
+    "title": "Why grid‑scale battery storage locations explode and burn",
+    "link": "https://www.reddit.com/r/energy/comments/1y9gfj9/why_gridscale_battery_storage_locations_explode/",
+    "summary": "",
+    "source_type": "reddit",
+    "source_name": "r/energy",
+    "region": null,
+    "engagement": {
+      "score": 0,
+      "comments": 0
+    },
+    "published": "2026-11-30T18:55:06.000Z",
+    "summary_cn": "深入分析电网级电池储能系统发生火灾事故的原因，对工程公司及涉及储能配置的暖通项目有很高的安全与技术参考价值。"
+  },
+  {
+    "id": "8a02ede685476c1c",
+    "title": "When a data center plugs in, who should pay for the grid upgrade — the company, or everyone on the same system?",
+    "link": "https://www.reddit.com/r/energy/comments/1y859ih/when_a_data_center_plugs_in_who_should_pay_for/",
+    "summary": "AI data centers are asking utilities for power at a scale that needs new substations, transmission upgrades, and years of queue time. The open question in several states right now is cost allocation: when a single large load triggers grid work, how much of that bill should land on that customer, and how much gets spread across residential ratepayers?\n\nTwo live examples:\n- In Virginia, dockets PUR-",
+    "source_type": "reddit",
+    "source_name": "r/energy",
+    "region": null,
+    "engagement": {
+      "score": 9,
+      "comments": 0
+    },
+    "published": "2026-11-29T04:11:32.000Z",
+    "summary_cn": "探讨AI数据中心给电网带来的电力需求压力及成本分配问题，对于从事高能效工程的暖通公司有很好的行业趋势参考价值。"
+  },
+  {
+    "id": "80d51a5cbcc0bd02",
+    "title": "Are solar panels actually worth it, or do the savings sound better on paper?",
+    "link": "https://www.reddit.com/r/energy/comments/1ykbdy2/are_solar_panels_actually_worth_it_or_do_the/",
+    "summary": "Are residential solar panels really worth the investment?  \nFor those who have installed solar at home, are you actually saving as much as you expected?  \nWould love to hear some real experiences.",
+    "source_type": "reddit",
+    "source_name": "r/energy",
+    "region": null,
+    "engagement": {
+      "score": 175,
+      "comments": 0
+    },
+    "published": "2026-12-14T02:05:05.000Z",
+    "summary_cn": "业内人士评测某些营销导向型能源线索公司，呼吁行业同行共同抵制虚假营销，涉及行业生态与采购渠道判断，有参考意义。"
+  },
+  {
+    "id": "e717d3a19e11e593",
+    "title": "Scientists just broke the \"impossible\" 100% efficiency barrier for solar cells. Here is what it actually means for your roof.",
+    "link": "https://www.reddit.com/r/solar/comments/1umhdvh/scientists_just_broke_the_impossible_100/",
+    "summary": "A team at Kyushu University published research in March 2026 showing a quantum yield of around 130% using a process called singlet fission. This means roughly 1.3 electrons were produced per photon absorbed. This experiment was conducted in liquid solution, not in an actual solar cell.\n\nThe Shockley-Queisser limit is the theoretical ceiling on single junction solar cell efficiency, sitting at arou",
+    "source_type": "reddit",
+    "source_name": "r/solar",
+    "region": null,
+    "engagement": {
+      "score": 153,
+      "comments": 0
+    },
+    "published": "2026-07-03T15:23:38.000Z",
+    "summary_cn": "介绍量子效率突破的科研进展，探讨其对屋顶光伏转化的实际意义，适合关注能源转型前沿的专业人士阅读。"
+  },
+  {
+    "id": "8377d7782d7a2413",
+    "title": "Panels aren’t paying off and can’t afford them anymore",
+    "link": "https://www.reddit.com/r/solar/comments/1rp4gow/panels_arent_paying_off_and_cant_afford_them/",
+    "summary": "Bought a house 5 years ago and took over a solar lease with it. Our landlord was selling so we had limited time to pick something. Weren’t happy about the lease but this was the only place after months of searching we could get an offer accepted on. We are currently in year 15 of a 20 year lease. Anyways, for the first 2-3 years we had almost no electric bill. Highest we would get is $200 during t",
+    "source_type": "reddit",
+    "source_name": "r/solar",
+    "region": null,
+    "engagement": {
+      "score": 0,
+      "comments": 0
+    },
+    "published": "2026-03-09T16:12:20.000Z",
+    "summary_cn": "用户分享接手太阳能租赁合同后的负面经历，真实反馈了消费者对太阳能投资回报率及设备维护合同的痛点与纠结。"
+  },
+  {
+    "id": "f1a71f3affbc794e",
+    "title": "New!! Illinois 2026 solar tax credit",
+    "link": "https://www.reddit.com/r/solar/comments/1ruoqbx/new_illinois_2026_solar_tax_credit/",
+    "summary": "Anyone have the details on Illinois providing an additional tax credit now that federal is gone?  It’s capped at 10k$ using 25% of system cost.  Is this new or has this always been available?  TIA",
+    "source_type": "reddit",
+    "source_name": "r/solar",
+    "region": null,
+    "engagement": {
+      "score": 0,
+      "comments": 0
+    },
+    "published": "2026-03-15T20:25:30.000Z",
+    "summary_cn": "关于伊利诺伊州太阳能税收抵免政策的细节咨询，属于真实的政策执行与采购信息咨询，具备较高的专业讨论参考价值。"
+  },
+  {
+    "id": "9d8a4d51fa75f7cb",
+    "title": "Is this safe?  Local library",
+    "link": "https://www.reddit.com/r/solar/comments/1qe5ku4/is_this_safe_local_library/",
+    "summary": "Saw this at the local library where they installed this canopy mounted PV system over the parking lot last year.  There was heretofore a box (inverter?) mounted on the pole that the red cables terminated into.  Said box is now gone and the runs are just dangling about 2 feet off the ground.  Seems like someone could stick something in one of these connectors and get zapped, no?  No idea where the ",
+    "source_type": "reddit",
+    "source_name": "r/solar",
+    "region": null,
+    "engagement": {
+      "score": 4,
+      "comments": 0
+    },
+    "published": "2026-01-16T03:55:39.000Z",
+    "summary_cn": "用户通过照片询问公共场所光伏系统安装的安全性，涉及逆变器安装与布线规范，具有技术排查和安全意识的实操参考性。"
+  },
+  {
+    "id": "2cad5e9b25c28dce",
+    "title": "FREE - I'll check whether your solar system is actually producing what it should",
+    "link": "https://www.reddit.com/r/solar/comments/1yb3i8t/free_ill_check_whether_your_solar_system_is/",
+    "summary": "I want to understand how to spot underperforming solar arrays and diagnose the why (dead inverters, panel issues, etc)...**I want to emphasize that I'm not selling/commercializing anything.**\n\n**I'll analyze your data for free and send you a health summary** (based on how you want to view the data, but at minimum):\n\n1. Whether your system looks healthy\n2. Days or patterns that look off\n3. Roughly ",
+    "source_type": "reddit",
+    "source_name": "r/solar",
+    "region": null,
+    "engagement": {
+      "score": 0,
+      "comments": 0
+    },
+    "published": "2026-12-02T16:42:20.000Z",
+    "summary_cn": "个人提供太阳能阵列性能诊断服务，探讨如何诊断逆变器损坏或面板故障，具备宝贵的设备运维与专业诊断知识。"
+  },
+  {
+    "id": "2d80cc9f46f43d43",
+    "title": "Tesla System: Should my electric bill be $806?",
+    "link": "https://www.reddit.com/r/solar/comments/1tuwy3l/tesla_system_should_my_electric_bill_be_806/",
+    "summary": "The answer is NO. This is a follow up post about how Tesla went back on their word at the 11th hour.\n\nYou may remember my post a few months back about the phantom draw from my SolarEdge inverter (the crummy brand that Tesla used to install before they made their TESLA branded inverters). On March 25th, 2026 after much arguing and testing, Tesla actually agreed to replace my old Solar Edge inverter",
+    "source_type": "reddit",
+    "source_name": "r/solar",
+    "region": null,
+    "engagement": {
+      "score": 23,
+      "comments": 0
+    },
+    "published": "2026-06-02T16:56:16.000Z",
+    "summary_cn": "关于特斯拉家用储能系统预期收益与实际账单差异的维权反馈，涉及逆变器幻影功耗等具体故障，有重要的售后与运维参考价值。"
+  },
+  {
+    "id": "b5b577fa148d498e",
+    "title": "Which home battery brand actually earned your one spot  H1 2026?",
+    "link": "https://www.reddit.com/r/solar/comments/1wb6xty/which_home_battery_brand_actually_earned_your_one/",
+    "summary": "Looking back at the first half of 2026, I’m curious what everyone thinks is the best home battery brand right now.\n\nNot just the brand with the loudest marketing. Which one actually stands out for product quality, reliability and the overall experience?\n\nI’m also curious whether the brands people rate most highly are the same ones shipping the most units globally in H1 2026or whether “brand” and “",
+    "source_type": "reddit",
+    "source_name": "r/solar",
+    "region": null,
+    "engagement": {
+      "score": 0,
+      "comments": 0
+    },
+    "published": "2026-09-09T01:00:50.000Z",
+    "summary_cn": "邀请专业人士讨论市面上家用电池品牌的性能差异，排除市场营销口径，侧重于技术可靠性和实际运维表现，对采购决策有指导意义。"
+  },
+  {
+    "id": "b457c38caadeb26c",
+    "title": "What’s the real reaaaal payback period for solar?",
+    "link": "https://www.reddit.com/r/solar/comments/1srbvlp/whats_the_real_reaaaal_payback_period_for_solar/",
+    "summary": "I started looking into solar after my electric bills kept going up 🤦🏻‍♀️ At first it sounded like an easy way to save money but the more I ask around, the more confusing it gets.\n\nDifferent companies are giving me different timelines I dont know what to believe anymore. Ive seen numbers like 5 years, 8 years, 12+ years. Which one is actually real? Did you really, as in save money like they said th",
+    "source_type": "reddit",
+    "source_name": "r/solar",
+    "region": null,
+    "engagement": {
+      "score": 0,
+      "comments": 0
+    },
+    "published": "2026-04-21T03:16:49.000Z",
+    "summary_cn": "讨论太阳能系统的实际回收期，对比不同方案的经济性，揭示了消费者在项目预算和收益评估中的困惑，对销售转化具有参考性。"
+  },
+  {
+    "id": "8b96dd33f598e844",
+    "title": "Solar = Awful Decision",
+    "link": "https://www.reddit.com/r/solar/comments/1qw0nec/solar_awful_decision/",
+    "summary": "never install solar on a roof, especially if it’s not brand new. Got my system installed in 2021. I asked questions about roof repairs and issues. Salesman said “I have a concrete tile roof, they last 50-100 years.”\n\nI googled that and it was correct. Unfortunately I now found out that the underlayment is what actually waterproofs the roof. 4 years into my system and I’ve had 2 roof leaks. Now the",
+    "source_type": "reddit",
+    "source_name": "r/solar",
+    "region": null,
+    "engagement": {
+      "score": 0,
+      "comments": 0
+    },
+    "published": "2026-02-04T20:54:50.000Z",
+    "summary_cn": "关于屋顶安装光伏造成损坏的血泪抱怨，涉及屋顶维护与系统安装的冲突，对安装工程公司改进服务流程有警示意义。"
+  },
+  {
+    "id": "ca15bc680b05e4b1",
+    "title": "New system sanity check",
+    "link": "https://www.reddit.com/r/solar/comments/1ypu0bl/new_system_sanity_check/",
+    "summary": "I'm looking for a sanity check prior to my install.  Permits are issued and I'm just waiting for the weather to cooperate for the install.\n\nSo, I'm in central Florida with a perfectly south facing metal roof and a southern porch with a flat roof.  The installer is putting 5 panels on the flat roof with a 10 degree tilt.  There will be 21 panels on the main roof (22 degree pitch).  They are Hyundai",
+    "source_type": "reddit",
+    "source_name": "r/solar",
+    "region": null,
+    "engagement": {
+      "score": 1,
+      "comments": 0
+    },
+    "published": "2026-12-21T01:03:34.000Z",
+    "summary_cn": "安装前对系统配置的Sanity Check（合理性检查），针对佛罗里达光照环境的专业配置咨询，极具安装设计决策参考价值。"
+  },
+  {
+    "id": "959b4396f9805b47",
+    "title": "Attaching Panels to a deck rail",
+    "link": "https://www.reddit.com/r/solar/comments/1ypjlwp/attaching_panels_to_a_deck_rail/",
+    "summary": "Looking for the best lighter weight panels and attachment options for emergency use.  We have a \"grilling deck\" off the screened porch that is that is 12' long by 7' deep.  The 12' side faces full South, so it would be ideal to hang some panels off the railing.  It has 8\" square deck posts on either end, and a Trex-topped metal picket rail in between.  It aslo has a double 2\" x 8\" band just below ",
+    "source_type": "reddit",
+    "source_name": "r/solar",
+    "region": null,
+    "engagement": {
+      "score": 1,
+      "comments": 0
+    },
+    "published": "2026-12-20T17:09:24.000Z",
+    "summary_cn": "针对甲板导轨安装光伏组件的咨询，涉及轻量化面板选择及安装支架方案，是典型的家庭分布式能源工程实践场景。"
+  },
+  {
+    "id": "803fd0ae972b6eec",
+    "title": "Honest Reviews of TNW Energy Leads: The Same Company Behind TNW Marketing and SolarSurveys.UK",
+    "link": "https://www.reddit.com/r/solar/comments/1yphugm/honest_reviews_of_tnw_energy_leads_the_same/",
+    "summary": "Having been involved in the solar industry for over a decade, I believe it's important that we look out for one another as a community and share information that helps other solar businesses make informed decisions.\n\nFor anyone considering purchasing commercial solar leads or surveys from TNW Energy, I'd strongly recommend researching TNW Marketing and SolarSurveys.UK before handing over any money",
+    "source_type": "reddit",
+    "source_name": "r/solar",
+    "region": null,
+    "engagement": {
+      "score": 1,
+      "comments": 0
+    },
+    "published": "2026-12-20T15:53:11.000Z",
+    "summary_cn": ""
+  },
+  {
+    "id": "d25dd2ff9f6a5011",
+    "title": "Not Bad for December - Portable Solar",
+    "link": "https://www.reddit.com/r/solar/comments/1yphckv/not_bad_for_december_portable_solar/",
+    "summary": "I have 900 Watts of portable solar with a power storage unit.  This is a supplement to my Netmetered renewables (wind and solar).  I use this power for my garage - riding mower, E-Bikes, mower, trimmer, etc.  Any surplus goes into my EVs.\n\nI average 5-6 KWH per day, with a few days in the Summer, exceeding 8 KWH.  That’s about 25 miles per day that get added to my EV.  I’m in Colorado - over 300 h",
+    "source_type": "reddit",
+    "source_name": "r/solar",
+    "region": null,
+    "engagement": {
+      "score": 3,
+      "comments": 0
+    },
+    "published": "2026-12-20T15:30:35.000Z",
+    "summary_cn": "分享便携式光伏与电池系统作为电网补充的实际应用情况，涉及具体用电设备监控，对分布式小微能源应用有借鉴意义。"
+  },
+  {
+    "id": "b5598281ccd72855",
+    "title": "Active Surfaces raises $8 million to bring ultralight solar to weight-restricted roofs",
+    "link": "https://www.reddit.com/r/solar/comments/1yp9whl/active_surfaces_raises_8_million_to_bring/",
+    "summary": "",
+    "source_type": "reddit",
+    "source_name": "r/solar",
+    "region": null,
+    "engagement": {
+      "score": 36,
+      "comments": 0
+    },
+    "published": "2026-12-20T08:19:08.000Z",
+    "summary_cn": "报道超轻量化光伏材料的研发融资，针对承重受限屋顶，提供了行业前沿材料技术动态，适合关注建筑一体化光伏的专业人士。"
+  },
+  {
+    "id": "b998a29b0a8d7256",
+    "title": "Adding balcony solar to an existing Solar System",
+    "link": "https://www.reddit.com/r/solar/comments/1yp4izw/adding_balcony_solar_to_an_existing_solar_system/",
+    "summary": "I already have a grid tied solar system with 2 Enphase 5P batteries.  It would be nice if  I could add another or two batteries to cover my daily usage as my two batteries were fully used up everyday and  had to import some while I also export quite a lot when my batteries were fully charged.  \n\nIt would be quite expensive to add Enphase battery. That required permit and extensive installation. \n\n",
+    "source_type": "reddit",
+    "source_name": "r/solar",
+    "region": null,
+    "engagement": {
+      "score": 7,
+      "comments": 0
+    },
+    "published": "2026-12-20T02:54:45.000Z",
+    "summary_cn": "探讨在已有储能系统基础上扩容电池组的兼容性问题，涉及Enphase系统与电量配比的逻辑，具备实际安装调试的参考价值。"
+  },
+  {
+    "id": "f2a270cbe573ab81",
+    "title": "AVR voltage regulators actively boosting 127V wall outlets to 113V output after solar wiring change?",
+    "link": "https://www.reddit.com/r/solar/comments/1yo7o6d/avr_voltage_regulators_actively_boosting_127v/",
+    "summary": "I would like to hear if someone has experienced this. \n\nRecently had my solar panels connected (for about 2 weeks with a zero export), and everything had been working fine with my consumer AVR voltage regulators (the ones used for PCs and TVs). Normally they output 120V, and the only time they'd kick into regulation mode was at night when grid voltage dipped to around \\~110V.\n\n​Yesterday they modi",
+    "source_type": "reddit",
+    "source_name": "r/solar",
+    "region": null,
+    "engagement": {
+      "score": 1,
+      "comments": 0
+    },
+    "published": "2026-12-18T22:08:22.000Z",
+    "summary_cn": "用户反馈光伏联网后电压调节器出现异常工作表现，涉及详细的电压、电路参数数据，属于极具价值的故障排查与技术讨论案例。"
+  },
+  {
+    "id": "e1b95eea88901c49",
+    "title": "$23,699 - Quote for 8686kWh system: Waaree 400 W panels, Growatt inverter, LG RESU 16 Prime battery- is it worth it? It seems pretty reasonable to me.",
+    "link": "https://www.reddit.com/r/solar/comments/1yo21yu/23699_quote_for_8686kwh_system_waaree_400_w/",
+    "summary": "$23,699 USD a fair bid? It seems pretty reasonable to me. I'd rather not name the company to avoid bias. Here is a breakdown of of the equipment and specs. I know a bit, have done a ton a research, but I'm not a DIY person or an electrician.\n\nRooftop Solar w/ Battery Backup - Central Wisconsin\n\nPanels: Waaree 400 W Solar Panel  \nModel: WSMDi-400 (All Black) Rated power 400 W, DCKW 7.2 kW  \nNumber:",
+    "source_type": "reddit",
+    "source_name": "r/solar",
+    "region": null,
+    "engagement": {
+      "score": 2,
+      "comments": 0
+    },
+    "published": "2026-12-18T18:03:51.000Z",
+    "summary_cn": "用户展示报价单并询问系统配置合理性，包含具体的品牌与组件规格，是行业内常见的采购评估与技术可行性讨论。"
+  },
+  {
+    "id": "68def7b19f330207",
+    "title": "Y’all guys know any software for processing thermal drone images for solar panel inspection?",
+    "link": "https://www.reddit.com/r/solar/comments/1yo0qi6/yall_guys_know_any_software_for_processing/",
+    "summary": "So I’ve been looking into drone-based thermal inspections for solar farms and wanted to know what software you guys  are using to process the images and generate inspection reports from those. I’m particularly interested in identifying hotspots, defective modules and other thermal anomalies across large solar installations. Like collecting the images is one thing , but organising the findings and ",
+    "source_type": "reddit",
+    "source_name": "r/solar",
+    "region": null,
+    "engagement": {
+      "score": 2,
+      "comments": 0
+    },
+    "published": "2026-12-18T17:10:31.000Z",
+    "summary_cn": "询问太阳能电站热成像无人机巡检的处理软件，涉及工程运维数字化工具的应用，对运维管理人员有直接的参考价值。"
+  },
+  {
+    "id": "b1b2b6fc50493573",
+    "title": "Growatt 12000 inverter mppt charger burned up?",
+    "link": "https://www.reddit.com/r/solar/comments/1ynws83/growatt_12000_inverter_mppt_charger_burned_up/",
+    "summary": "Anyone else have this problem?   Luckily, it appears to have not damaged the unit otherwise.  Judging from the logs, it did not go over voltage or amperage so I am not sure why it happened.  The solar chargers are offline but the inverter is still working fine.  The voltage on the one solar input is stuck at 6 volts when hooked up, or the incoming panel voltage is \\~200 volts when not hooked up.  ",
+    "source_type": "reddit",
+    "source_name": "r/solar",
+    "region": null,
+    "engagement": {
+      "score": 2,
+      "comments": 0
+    },
+    "published": "2026-12-18T14:26:50.000Z",
+    "summary_cn": "讨论逆变器MPPT充电模块烧毁的技术故障，详细描述了异常现象与日志分析过程，是极高质量的产品可靠性与故障排查讨论。"
+  },
+  {
+    "id": "0e8ecf80bff418e2",
+    "title": "Winter battery strategy with almost no solar",
+    "link": "https://www.reddit.com/r/solar/comments/1ynlqpk/winter_battery_strategy_with_almost_no_solar/",
+    "summary": "We had solar and an Anker E10 put in outside Madison this spring, and all summer I got used to watching our E10 fill up before lunch. December has been humbling. With the days this short and the sun this low, the panels are making maybe a fifth of what they did in June, so most days it barely moves.\n\nRight now I keep it close to full in case we lose power, which means it mostly sits there doing no",
+    "source_type": "reddit",
+    "source_name": "r/solar",
+    "region": null,
+    "engagement": {
+      "score": 0,
+      "comments": 0
+    },
+    "published": "2026-12-18T03:40:56.000Z",
+    "summary_cn": "讨论冬季光照不足时的电池管理策略，涉及用户的用电习惯调整与储能系统运行逻辑，对储能系统维护具有实务价值。"
+  },
+  {
+    "id": "cef8914d578ddcb8",
+    "title": "Fronius Symo 10k 208v",
+    "link": "https://www.reddit.com/r/solar/comments/1ynl3py/fronius_symo_10k_208v/",
+    "summary": "Hopefully this is an allowed post - Installer here desperately looking for 1 Fronius Symo 10k 208v inverter. Do you have one sitting around in your warehouse? They are discontinued, and I have a build that I have 2 installed on but need 1 more to complete.  Anyone know where to find one?  And don't just google it, all of the retailers that say the have them in stock don't - they are trying to drop",
+    "source_type": "reddit",
+    "source_name": "r/solar",
+    "region": null,
+    "engagement": {
+      "score": 2,
+      "comments": 0
+    },
+    "published": "2026-12-18T03:06:30.000Z",
+    "summary_cn": "工程承包商紧急寻找已停产的特定型号逆变器，反映了行业维修维护中零配件供应的痛点，具备实际的业务协作价值。"
+  },
+  {
+    "id": "b77b41398e261670",
+    "title": "America Can Make Solar Panels Again. Now How Do We Get Rooftop Solar to $2 a Watt?",
+    "link": "https://www.reddit.com/r/solar/comments/1ynb7kk/america_can_make_solar_panels_again_now_how_do_we/",
+    "summary": "My first time hearing about tandem solar cells. Essentially, today's rooftop solar panels turn about 20–25% of sunlight into electricity. Tandem panels stack a new kind of solar material (perovskite) on top of a standard silicon panel. Each layer catches a different part of the sunlight, so together they could reach 40–45%. \n\nThat means a panel the same size as today's could make about 600 watts i",
+    "source_type": "reddit",
+    "source_name": "r/solar",
+    "region": null,
+    "engagement": {
+      "score": 80,
+      "comments": 0
+    },
+    "published": "2026-12-17T19:24:00.000Z",
+    "summary_cn": "讨论钙钛矿叠层电池技术与降本目标，分析如何将屋顶太阳能成本降低至每瓦2美元，对关注先进技术趋势的专家有价值。"
+  },
+  {
+    "id": "91746a3382c50c57",
+    "title": "Help with understanding Aurora report.",
+    "link": "https://www.reddit.com/r/solar/comments/1yn9q6p/help_with_understanding_aurora_report/",
+    "summary": "Hi, I was hoping someone could help me out with this report, explain what the findings say, and give their opinion.    \n  \nThank you.  ",
+    "source_type": "reddit",
+    "source_name": "r/solar",
+    "region": null,
+    "engagement": {
+      "score": 1,
+      "comments": 0
+    },
+    "published": "2026-12-17T18:24:25.000Z",
+    "summary_cn": "请求专业人士解读Aurora系统生成的报表报告，涉及对设计方案合理性的评估，对于销售及工程技术人员具备专业参考价值。"
+  },
+  {
+    "id": "aa473b21fcd1efc3",
+    "title": "Has anyone put together a SolArk 15 with Yixiang 16kwh batteries with their solar setup?",
+    "link": "https://www.reddit.com/r/solar/comments/1yn8s0f/has_anyone_put_together_a_solark_15_with_yixiang/",
+    "summary": "Just want to make sure they will communicate with each other (and the app) before I pull the trigger and buy the inverter... \n\nCurrently grid tied, trying to use less grid power. ",
+    "source_type": "reddit",
+    "source_name": "r/solar",
+    "region": null,
+    "engagement": {
+      "score": 4,
+      "comments": 0
+    },
+    "published": "2026-12-17T17:46:54.000Z",
+    "summary_cn": "咨询储能逆变器与第三方电池通信协议的兼容性问题，这是能源工程项目中极具代表性的系统集成技术难题。"
+  },
+  {
+    "id": "8c2beceb81b9a66e",
+    "title": "51 panels - String or micro inverters?",
+    "link": "https://www.reddit.com/r/solar/comments/1yn6sqs/51_panels_string_or_micro_inverters/",
+    "summary": "Was close to pulling the trigger on a 51 panel system with Enphase micros and 2-10c batteries.  Received another proposal with EG string inverter and batteries for almost $20k less.  Any thoughts on string vs micros? EG batteries?\n\n51 x AE Solar 440 Watt Panels (AE440CMD-108BDE \\[30 years\\])  \n1 x EG4 FlexBOSS21 (EG4 Electronics)  \n2 x EG4 WallMount 280Ah All Weather Battery (EG4 Electronics)\n\nEDI",
+    "source_type": "reddit",
+    "source_name": "r/solar",
+    "region": null,
+    "engagement": {
+      "score": 13,
+      "comments": 0
+    },
+    "published": "2026-12-17T16:26:52.000Z",
+    "summary_cn": "深度对比串联逆变器与微型逆变器的成本与技术优劣，结合具体报价差异，直接命中工程公司在方案设计中的核心决策逻辑。"
+  },
+  {
+    "id": "daaa6fcb63768577",
+    "title": "New Low in Solar Production due to prolonged Overcast (Florida)",
+    "link": "https://www.reddit.com/r/solar/comments/1yn31ux/new_low_in_solar_production_due_to_prolonged/",
+    "summary": "November 2026 was my lowest monthly solar production since my system was installed in 2021. We have had an uncharacteristic amount of rain and cloudy conditions. December is on track to be equally low. The previous lowest month was Jan 2024, and Nov 2026 was only about 93% of that month. \n\nI felt like I had never seen such a run of overcast conditions, and a look at my solar production confirmed i",
+    "source_type": "reddit",
+    "source_name": "r/solar",
+    "region": null,
+    "engagement": {
+      "score": 11,
+      "comments": 0
+    },
+    "published": "2026-12-17T13:47:04.000Z",
+    "summary_cn": "分享天气变化对光伏发电量的影响，虽然属于运维观测，但这种关于环境因素对系统产出影响的反馈，有助于系统设计优化。"
+  },
+  {
+    "id": "738de799b93bdcb3",
+    "title": "Hired a solar contractor to reinstall. Professionals here: what are your thoughts on the silicone application?",
+    "link": "https://www.reddit.com/r/solar/comments/1ymzrt9/hired_a_solar_contractor_to_reinstall/",
+    "summary": "",
+    "source_type": "reddit",
+    "source_name": "r/solar",
+    "region": null,
+    "engagement": {
+      "score": 10,
+      "comments": 0
+    },
+    "published": "2026-12-17T10:43:16.000Z",
+    "summary_cn": "询问防水硅胶涂抹工艺，展示了对屋顶安装细节的极致关注，涉及安装质量保障，对安装施工团队有极高的规范参考价值。"
+  },
+  {
+    "id": "5a73268750cbb510",
+    "title": "FPV cleaning recommendations",
+    "link": "https://www.reddit.com/r/solar/comments/1ymm7uh/fpv_cleaning_recommendations/",
+    "summary": "Anyone have any luck using cleaning robots on their arrays? Looking to procure a robot for our floating solar array and would love recommendations. ",
+    "source_type": "reddit",
+    "source_name": "r/solar",
+    "region": null,
+    "engagement": {
+      "score": 0,
+      "comments": 0
+    },
+    "published": "2026-12-16T22:14:32.000Z",
+    "summary_cn": "咨询浮动光伏阵列清洁机器人方案，涉及特种环境下的运维自动化设备，对大型光伏电站运维公司有实际参考意义。"
+  },
+  {
+    "id": "678775bbdb109458",
+    "title": "2 months on and all PV labels on south facing EMTs are faded ( S FL)...",
+    "link": "https://www.reddit.com/r/solar/comments/1ymkv60/2_months_on_and_all_pv_labels_on_south_facing/",
+    "summary": "",
+    "source_type": "reddit",
+    "source_name": "r/solar",
+    "region": null,
+    "engagement": {
+      "score": 19,
+      "comments": 0
+    },
+    "published": "2026-12-16T21:15:20.000Z",
+    "summary_cn": "反映光伏标签在高温强紫外线下褪色的问题，涉及工程细节与材料耐久性，提醒安装团队重视组件选型与标签工艺。"
+  },
+  {
+    "id": "22f293f5ecab348e",
+    "title": "When more inverter power means buying another battery rack",
+    "link": "https://www.reddit.com/r/solar/comments/1ymjie6/when_more_inverter_power_means_buying_another/",
+    "summary": "",
+    "source_type": "reddit",
+    "source_name": "r/solar",
+    "region": null,
+    "engagement": {
+      "score": 2,
+      "comments": 0
+    },
+    "published": "2026-12-16T20:17:21.000Z",
+    "summary_cn": "探讨逆变器功率增加导致必须扩容电池柜的系统设计逻辑，涉及电力配比的工程限制，是深度的系统配置讨论。"
+  },
+  {
+    "id": "3cd7396809f5ba00",
+    "title": "Erfahrungsbericht",
+    "link": "https://www.reddit.com/r/Waermepumpe/comments/1y7z0pm/erfahrungsbericht/",
+    "summary": "Ich schreib‘s mal, weil es mir auch geholfen hätte. Wir haben in unserem Haus die Gastherme gegen Wärmepumpe getauscht. Aus Platzgründen ging bei uns nur Splitblock, unser Heizungsmonteur hat Weishaupt empfohlen, die er auch schon häufig verbaut hat. Mein persönliches Fazit: Gasheizung hat kaum Platz weggenommen, Regler rauf und runter in den Räumen hatten sofort Effekt, Heizung praktisch geräusch",
+    "source_type": "reddit",
+    "source_name": "r/Waermepumpe (德国)",
+    "region": "europe",
+    "engagement": {
+      "score": 26,
+      "comments": 0
+    },
+    "published": "2026-11-28T22:57:42.000Z",
+    "summary_cn": "分享将燃气锅炉更换为热泵的分体式方案安装实录，涵盖了安装空间考量与设备选型经验，具有典型的暖通工程安装借鉴意义。"
+  },
+  {
+    "id": "84721114d1d6dd8b",
+    "title": "EHS Mono Samsung Rückseite Lamellen gefroren - normal?",
+    "link": "https://www.reddit.com/r/Waermepumpe/comments/1y8a37q/ehs_mono_samsung_r%C3%BCckseite_lamellen_gefroren/",
+    "summary": "wir haben die Wärmepumpe seit circa einer Woche. Ist das normal, dass die Lamellen auf der Rückseite eine Frostschicht haben? ",
+    "source_type": "reddit",
+    "source_name": "r/Waermepumpe (德国)",
+    "region": "europe",
+    "engagement": {
+      "score": 3,
+      "comments": 0
+    },
+    "published": "2026-11-29T08:50:54.000Z",
+    "summary_cn": "用户询问热泵冷凝器后部结霜是否正常，涉及热泵低温运行机理，对暖通安装售后人员回答用户疑问有直接价值。"
+  },
+  {
+    "id": "f66e89c93a7d2aaa",
+    "title": "Gibt es 2027 noch Förderung für den Austausch WP zu WP?",
+    "link": "https://www.reddit.com/r/Waermepumpe/comments/1yot75f/gibt_es_2027_noch_f%C3%B6rderung_f%C3%BCr_den_austausch_wp/",
+    "summary": "Hallo, da die Antworten der KI alle ziemlich widersprüchlich sind, meine Frage an die Runde:  \nBekommt man nächstes Jahr noch eine Förderung, wenn man eine WP (2010) gegen eine neue austauscht?\n\nTeilweise hat die KI geantwortet, dass man noch eine Förderung bekommt, solange die KFW noch keinen Stopp-Termin kommuniziert hat. Dass dies aber wahrscheinlich im Januar erfolgt und dann die Förderung rec",
+    "source_type": "reddit",
+    "source_name": "r/Waermepumpe (德国)",
+    "region": "europe",
+    "engagement": {
+      "score": 0,
+      "comments": 0
+    },
+    "published": "2026-12-19T17:40:04.000Z",
+    "summary_cn": "询问关于更换旧热泵的补贴政策，是经销商与终端客户在进行更新替换决策时非常关心的问题，具备很高的市场洞察价值。"
+  },
+  {
+    "id": "04584be92986749e",
+    "title": "R32 für DIY kaufen oder lieber R290?",
+    "link": "https://www.reddit.com/r/Waermepumpe/comments/1y93wmz/r32_f%C3%BCr_diy_kaufen_oder_lieber_r290/",
+    "summary": "Moin zusammen, \n\n  \nich habe zwei Einfamilienhäuser, welche ich aktuell vermiete. Diese laufen noch auf Gas mit Brennwerttherme sowie Flüssiggas. Ich möchte diese nun gerne umrüsten, um den Mietern günstiges Heizen zu ermöglichen.\n\n  \nDas Ganze möchte ich gern DIY durchführen. Klempner und Elektriker habe ich an der Hand. \n\n  \nHeizlastberechnung ist (zumindest für das erste Gebäude) gemacht. \n\n  \n",
+    "source_type": "reddit",
+    "source_name": "r/Waermepumpe (德国)",
+    "region": "europe",
+    "engagement": {
+      "score": 0,
+      "comments": 0
+    },
+    "published": "2026-11-30T09:29:09.000Z",
+    "summary_cn": "咨询R32与R290制冷剂在DIY热泵改造中的选择，涉及环保冷媒政策与安装安全性的技术细节，是专业探讨热泵技术趋势的好问题。"
+  },
+  {
+    "id": "fb509cd0e8b5c725",
+    "title": "Entäuscht nach Umbau ?",
+    "link": "https://www.reddit.com/r/Waermepumpe/comments/1yhguyi/ent%C3%A4uscht_nach_umbau/",
+    "summary": "Hallo, gibt es Leute die den Umbau von Gasheizung auf Wärmepumpe bereut haben und es gerne wieder rückgängig machen würden? Wer hat große Probleme gehabt und wurden die dann auch gelöst? Ich habe noch Gasheizung ( Flüssiggas) und kann mich noch nicht entscheiden zu wechseln.",
+    "source_type": "reddit",
+    "source_name": "r/Waermepumpe (德国)",
+    "region": "europe",
+    "engagement": {
+      "score": 9,
+      "comments": 0
+    },
+    "published": "2026-12-10T11:49:22.000Z",
+    "summary_cn": "汇总用户从燃气更换为热泵后的真实反馈，探讨普遍遇到的问题及其解决方案，对暖通公司改进项目评估与售后方案有指导意义。"
+  },
+  {
+    "id": "281491aba45d3d4c",
+    "title": "Warnung vor Bosch/Buderus Wärmepumpen",
+    "link": "https://www.reddit.com/r/Waermepumpe/comments/1yhla5t/warnung_vor_boschbuderus_w%C3%A4rmepumpen/",
+    "summary": "Moin zusammen. Ich möchte euch hier davor warnen Bosch/Buderus Wärmepumpen zu installieren.\n\nBei Problemen wird man komplett im Stich gelassen. Der Werkskundendienst nimmt keine neuen Kunden mehr an aktuell. \n\nDie Reaktionszeiten sind/waren schon so unerträglich. Wenn man ein Problem meldet, im schlimmsten Fall sogar ein Ausfall, wartet man dennoch 3-4 Wochen auf einen Termin. Teilweise melden sie",
+    "source_type": "reddit",
+    "source_name": "r/Waermepumpe (德国)",
+    "region": "europe",
+    "engagement": {
+      "score": 0,
+      "comments": 0
+    },
+    "published": "2026-12-10T15:23:08.000Z",
+    "summary_cn": "用户反馈博世/布德鲁斯热泵售后服务极差，厂家客服不再接收新用户，设备故障后无法获得厂家技术支持。"
+  },
+  {
+    "id": "e261100b2d862ead",
+    "title": "Meine Vermutung: Unterdemensioniert. Gewährleistung?",
+    "link": "https://www.reddit.com/r/Waermepumpe/comments/1yfreja/meine_vermutung_unterdemensioniert_gew%C3%A4hrleistung/",
+    "summary": "Hallo zusammen,\n\nich habe mal eine Frage, vielleicht hat ja wer ein ähnliches Szenario durchlebt.  \nIch habe eine Immobilie erworben und vorm Einzug in diesem Jahr von einer Ölheizung zur Wärmepumpe gewechselt (nur mit Heizkörpern).\n\nDie gesamte Planung inkl. Einbau habe ich von einem lokalen Heizungsbauer erledigen lassen. Wie man so schön sagt: Alles aus einer Hand.\n\nNun ist es so, dass jetzt de",
+    "source_type": "reddit",
+    "source_name": "r/Waermepumpe (德国)",
+    "region": "europe",
+    "engagement": {
+      "score": 6,
+      "comments": 0
+    },
+    "published": "2026-12-08T07:32:34.000Z",
+    "summary_cn": "用户咨询新安装的热泵是否因功率不足导致供暖效果不佳，并讨论了此类情况下应如何界定安装方的质保责任。"
+  },
+  {
+    "id": "2794d8772bf75941",
+    "title": "COP geht in die in Knie",
+    "link": "https://www.reddit.com/r/Waermepumpe/comments/1yfq6jy/cop_geht_in_die_in_knie/",
+    "summary": "Hi zusammen, was macht denn so der COP bei dem Wetter? Ich war bei mir eigentlich immer recht zufrieden mit 4-5,5 aber jetzt bei den kalten Bedingungen gab’s noch knapp über 3 und jetzt dann bei -5C-0C und Nebel bleiben im Mittel 2,9 - maßgeblich wegen Enteisen, die eigentlichen Zeitwerte sind eher um die 3,5-4. enteist wird gefühlt mindestens alle 2h, muss die Daten noch sauber auswerten…\n\nAnlage",
+    "source_type": "reddit",
+    "source_name": "r/Waermepumpe (德国)",
+    "region": "europe",
+    "engagement": {
+      "score": 3,
+      "comments": 0
+    },
+    "published": "2026-12-08T06:20:35.000Z",
+    "summary_cn": "探讨在低温环境下热泵系统COP显著下降的问题，用户对比了温度变化对热泵运行能效的具体影响。"
+  },
+  {
+    "id": "f4199eed902dbd73",
+    "title": "Hilfe fängt nicht an zu Heizung",
+    "link": "https://www.reddit.com/r/Waermepumpe/comments/1yn89il/hilfe_f%C3%A4ngt_nicht_an_zu_heizung/",
+    "summary": "Hallo ich habe logatherm WLW186 i2.E inneneinheit und diese macht nur Warmwasser. Ich habe vom meinen Installateur gesagt bekommen die WP macht erst Wasser in der Vorranhschaltung warm und macht sich dann an die Heizung. Jetzt ist Warmwasser aber bei 59 Grad und die WP läuft nur noch mit 36 VL ohne zu heizen woran kann das liegen? Die Heizkreispumpe ist offen.",
+    "source_type": "reddit",
+    "source_name": "r/Waermepumpe (德国)",
+    "region": "europe",
+    "engagement": {
+      "score": 0,
+      "comments": 0
+    },
+    "published": "2026-12-17T17:26:11.000Z",
+    "summary_cn": "用户求助博世热泵无法供暖仅提供热水的问题，涉及安装调试中优先供热模式设置的专业技术排查。"
+  },
+  {
+    "id": "3bb01bd6ad7313a7",
+    "title": "Wechsel zu Wärmepumpe. Öl-Brennwert als Backup behalten ja oder nein?",
+    "link": "https://www.reddit.com/r/Waermepumpe/comments/1yn7y0x/wechsel_zu_w%C3%A4rmepumpe_%C3%B6lbrennwert_als_backup/",
+    "summary": "Hallo,\n\nfolgende Situation.\n\nIch überlege, ob ich meine vorhandene Buderus GB125 18 kW aus 2010 mit ca. 17k Betriebsstunden beim Einbau einer Wärmepumpe behalten sollte oder nicht.\n\nIch dachte bis vor kurzem, dass man überhaupt keine Förderung bekommt, wenn man nicht die alte Heizung außer Betrieb nimmt. So wie ich es jetzt verstanden habe, verliert man lediglich den Geschwindigkeitsbonus i.H.v. 1",
+    "source_type": "reddit",
+    "source_name": "r/Waermepumpe (德国)",
+    "region": "europe",
+    "engagement": {
+      "score": 0,
+      "comments": 0
+    },
+    "published": "2026-12-17T17:13:12.000Z",
+    "summary_cn": "讨论热泵改造项目中是否应保留旧有的油气锅炉作为备用热源，权衡了设备寿命与备份方案的必要性。"
+  },
+  {
+    "id": "af2218f4859b90ea",
+    "title": "Erfahrungen Verdichter defekt, Heizstab Verbrauch",
+    "link": "https://www.reddit.com/r/Waermepumpe/comments/1y8ki04/erfahrungen_verdichter_defekt_heizstab_verbrauch/",
+    "summary": "Hi,\n\nleider scheint unsere Nibe VVM S320 nach 4 Jahren einen defekten Verdichter zu haben. Wir Heizen also aktuell nur mit dem Heizstab. Der Austausch etc. sollte laut Heizungsbauer relativ einfach über die Garantie laufen.\n\nWas mich aber zusätzlich interessieren würde: Hat jemand Erfahrungen, wie es bezüglich der Garantie aussieht, wenn der Verbrauch durch das Heizen mit dem Heizstab so hoch ist?",
+    "source_type": "reddit",
+    "source_name": "r/Waermepumpe (德国)",
+    "region": "europe",
+    "engagement": {
+      "score": 1,
+      "comments": 0
+    },
+    "published": "2026-11-29T17:40:38.000Z",
+    "summary_cn": "用户反映Nibe热泵四年后压缩机损坏，需依赖加热棒供暖，讨论了维修难度及能效影响的真实案例。"
+  },
+  {
+    "id": "f92267279a08f5c8",
+    "title": "Hydraulischer Abgleich bei Diy mit Förderung",
+    "link": "https://www.reddit.com/r/Waermepumpe/comments/1ykmh5d/hydraulischer_abgleich_bei_diy_mit_f%C3%B6rderung/",
+    "summary": "Hallo zusammen, \n\nfolgende Situation: Einfamilienhaus mit Einliegerwohnung, deshalb darf es dem. Mieter auf keinen Fall zu kalt werden.\n\nGeplant ist diy Einbau im kommenden Jahr nach Dämmung des Hauses, raumweise Heizlastberechnung mit mh-Software hat 19,6 kW Heizlast ergeben. \n\nEs wird wahrscheinlich auf eine Panasonic mit 16 kw hinauslaufen, da bin ich mir noch nicht final sicher.\n\nEin Angebot e",
+    "source_type": "reddit",
+    "source_name": "r/Waermepumpe (德国)",
+    "region": "europe",
+    "engagement": {
+      "score": 0,
+      "comments": 0
+    },
+    "published": "2026-12-14T13:06:01.000Z",
+    "summary_cn": "涉及热泵系统DIY安装中的液压平衡问题，讨论了如何在多户住宅改造中确保供暖稳定性并满足补贴要求。"
+  },
+  {
+    "id": "e762b0773e0fd7d2",
+    "title": "Umrüstung sinnvoll oder noch warten",
+    "link": "https://www.reddit.com/r/Waermepumpe/comments/1yi88ka/umr%C3%BCstung_sinnvoll_oder_noch_warten/",
+    "summary": "Hallo zusammen,\n\n  \nmeine Eltern sind 70 Jahre alt und bewohnen aktuell alleine ein Haus mit zwei Wohnungen aus den 70ern mit einer Ölheizung. Irgendwann soll ich das Haus bekommen und würde es dann vermieten, da ich selber Eigentum habe.\n\nNun umtreibt Sie das Thema Wäremepumpe, wahrscheinlich weil da gerade viel drüber geredet wird. \n\nAktuell bekämen Sie wohl eine Förderung, sodass Sie noch ca. 2",
+    "source_type": "reddit",
+    "source_name": "r/Waermepumpe (德国)",
+    "region": "europe",
+    "engagement": {
+      "score": 0,
+      "comments": 0
+    },
+    "published": "2026-12-11T10:21:57.000Z",
+    "summary_cn": "探讨老旧建筑从油炉向热泵转型的时机与可行性，分析了成本投入与长期收益的决策考量。"
+  },
+  {
+    "id": "733b76f2524c88dd",
+    "title": "Kurzer Stromausfall (5-10 Sekunden) und Verdichter",
+    "link": "https://www.reddit.com/r/Waermepumpe/comments/1yfelkb/kurzer_stromausfall_510_sekunden_und_verdichter/",
+    "summary": "Hallo in die Runde, ist mein erster Beitrag hier. Ich habe seit 4 Tagen eine Viessmann Vitocal 250A A13 und frage mich, was die wohl macht, wenn der Strom einen kurzen Wackler hat. Die WP hängt am normalen Hausnetz und unsere betagte PV Anlage von 2014 mit Speicher hat eine Ersatzstromfunktion, die das Haus mit 3phasig 18-24kW versorgen kann (3x SMA SunnyIsland 8.0H mit 45kWh LFP Akkus). Die Umsch",
+    "source_type": "reddit",
+    "source_name": "r/Waermepumpe (德国)",
+    "region": "europe",
+    "engagement": {
+      "score": 0,
+      "comments": 0
+    },
+    "published": "2026-12-07T21:04:34.000Z",
+    "summary_cn": "用户询问菲斯曼热泵对短时断电的耐受性，探讨了瞬间电压波动对系统及压缩机运行安全的影响。"
+  },
+  {
+    "id": "35c5eea8f72f3630",
+    "title": "Auflösung Heizkurve",
+    "link": "https://www.reddit.com/r/Waermepumpe/comments/1y6d158/aufl%C3%B6sung_heizkurve/",
+    "summary": "Liebe WP-Gemeinde, ich bin auch endlich mit dabei und habe mein Gerät endlich soweit eingestellt bekommen. \n\nAber es gibt einen Punkt der mir nicht aus dem Kopf geht. Ich kann meine Heizkurve tatsächlich nur in ganzen K-Schritten einstellen, ohne Komma. Also die Aussentemperatur in 5K schritten von -20 - +20°C, und die Vorlauftemperatur dann aber immer nur in ganzen Grad. Die Auflösung ergibt sich",
+    "source_type": "reddit",
+    "source_name": "r/Waermepumpe (德国)",
+    "region": "europe",
+    "engagement": {
+      "score": 0,
+      "comments": 0
+    },
+    "published": "2026-11-26T22:06:14.000Z",
+    "summary_cn": "分享热泵调试经验，讨论加热曲线设置的精细化调整，反映了用户对设备运行效率优化的专业诉求。"
+  },
+  {
+    "id": "a70e426225edafda",
+    "title": "Vitocal 250-A steht auf Gehwegplatten – große Eispfütze durch Kondenswasser. Normal oder Installationsfehler?",
+    "link": "https://www.reddit.com/r/Waermepumpe/comments/1y9zdlc/vitocal_250a_steht_auf_gehwegplatten_gro%C3%9Fe/",
+    "summary": "Hallo zusammen,\n\nwir haben seit diesem Jahr eine Viessmann Vitocal 250-A (Monoblock, R290). Die Außeneinheit steht auf den Viessmann-Gummifüßen direkt auf unserer gepflasterten Terrasse aus Gehwegplatten. Ein Kiesbett oder einen sichtbaren Kondensatablauf sehe ich nicht (Foto anbei).\n\nJetzt im Winter bildet sich rund um das Gerät eine große Eispfütze, weil das Kondenswasser beim Abtauen einfach au",
+    "source_type": "reddit",
+    "source_name": "r/Waermepumpe (德国)",
+    "region": "europe",
+    "engagement": {
+      "score": 13,
+      "comments": 0
+    },
+    "published": "2026-12-01T09:54:02.000Z",
+    "summary_cn": "菲斯曼热泵室外机冷凝水结冰导致地面湿滑，讨论这是否属于安装位置设计缺陷或排水系统安装问题。"
+  },
+  {
+    "id": "6e9beb1846dfa8f8",
+    "title": "Bewertung Angebot Wärmepumpe Daikin Altherma 4 in NRW",
+    "link": "https://www.reddit.com/r/Waermepumpe/comments/1yncapw/bewertung_angebot_w%C3%A4rmepumpe_daikin_altherma_4_in/",
+    "summary": "Hallo zusammen,\n\nbräuchte einmal eine Einschätzung zu diesem Angebot. An sich denke ich, dass der Preis ganz gut ist und auch die Daikin Altherma 4 hatte ich mir schon mal angeschaut.\n\n  \nDHH in NRW 105 qm aus 2005.  \nGasverbrauch etwa 8-10k mit Heizkörpern, keine FBH.  \nHeizung steht im OG, Heizlastberechnung wurde schon gemacht.  \nBekannter Monteuer aus der Umgebung mit einem guten Namen.\n\nEs wü",
+    "source_type": "reddit",
+    "source_name": "r/Waermepumpe (德国)",
+    "region": "europe",
+    "engagement": {
+      "score": 6,
+      "comments": 0
+    },
+    "published": "2026-12-17T20:09:07.000Z",
+    "summary_cn": "用户对大金Altherma 4系列热泵的安装报价进行专业求证，对比了特定区域的市场价格与设备规格。"
+  },
+  {
+    "id": "425b6bc95aab1868",
+    "title": "LWWp vs LLWP",
+    "link": "https://www.reddit.com/r/Waermepumpe/comments/1yarw7z/lwwp_vs_llwp/",
+    "summary": "Hallo,\n\nWir wollen in unser Haus eine neue Wärmepumpe verbauen lassen. Ich habe ein wenig recherchiert und die meisten lassen sich noch eine Lwwp verbauen. Ich habe mir einige Videos und Berichte dazu angeschaut und in jedem Fall ist eine (meiner Meinung nach) llwp die bessere Wahl.\n\nNun die Frage: wieso entscheiden sich dennoch so viele für eine lwwp? Abgesehen von der Lautstärke sollte sie doch ",
+    "source_type": "reddit",
+    "source_name": "r/Waermepumpe (德国)",
+    "region": "europe",
+    "engagement": {
+      "score": 0,
+      "comments": 0
+    },
+    "published": "2026-12-02T07:00:43.000Z",
+    "summary_cn": "讨论空气源热泵（LWWP）与空气源冷风机（LLWP）的技术区别及在家居供暖中的适用性对比。"
+  },
+  {
+    "id": "ca35179d854eed1c",
+    "title": "Wärmepumpe & Fußbodenheizung im Mehrfamilienhaus: Wohnung wird nicht warm, und die Aussagen des Heizungsbauers verwirren mich",
+    "link": "https://www.reddit.com/r/Waermepumpe/comments/1yh1qqo/w%C3%A4rmepumpe_fu%C3%9Fbodenheizung_im_mehrfamilienhaus/",
+    "summary": "Hallo zusammen,\n\nwir hatten Probleme mit unserer Fußbodenheizung, deshalb war der Heizungsbauer da. Wir wohnen im Obergeschoss eines Mehrfamilienhauses mit Wärmepumpe. Unsere Wohnung wird nicht wärmer als 19 bis 19,5 Grad, obwohl das Thermostat einen ganzen Tag lang auf 20 Grad steht. Entlüften hat nichts gebracht. Die Heizungsanlage läuft laut Heizungsbauer gut, und daran liege es nicht. Alle and",
+    "source_type": "reddit",
+    "source_name": "r/Waermepumpe (德国)",
+    "region": "europe",
+    "engagement": {
+      "score": 4,
+      "comments": 0
+    },
+    "published": "2026-12-09T21:41:40.000Z",
+    "summary_cn": "公寓热泵供暖不热故障排查，记录了安装方表述不清导致的专业疑惑，涉及集中供暖系统调试问题。"
+  },
+  {
+    "id": "53d53f5dbc3a0b94",
+    "title": "Sind Wärmepumpen die relativen Gewinner der Energiekrisen? Eine Datenanalyse von 2016 bis 2026",
+    "link": "https://www.reddit.com/r/Waermepumpe/comments/1ymvy8w/sind_w%C3%A4rmepumpen_die_relativen_gewinner_der/",
+    "summary": "Wir haben uns die historischen Haushaltsstrom- und Gaspreise der Bundesnetzagentur angesehen. Besonders interessant ist dabei nicht die absolute Preisentwicklung, sondern das Verhältnis zwischen beiden Energieträgern.\n\nVor der Energiekrise 2022 lag das Strompreis-Gaspreis-Verhältnis durchschnittlich bei 4,86. Im April 2026 lag es bei 3,12.\n\nBei einem Gasheizungsnutzungsgrad von 90 % ergibt sich da",
+    "source_type": "reddit",
+    "source_name": "r/Waermepumpe (德国)",
+    "region": "europe",
+    "engagement": {
+      "score": 47,
+      "comments": 0
+    },
+    "published": "2026-12-17T06:31:17.000Z",
+    "summary_cn": "基于2016-2026年德国电力与天然气价格数据，分析热泵在能源危机背景下作为替代方案的经济效益。"
+  },
+  {
+    "id": "279ce06b562ddad1",
+    "title": "Probleme mit GEP",
+    "link": "https://www.reddit.com/r/Waermepumpe/comments/1ynph1e/probleme_mit_gep/",
+    "summary": "Hallo zusammen,\n\nbei uns das selbe Problem. Pumpe wurde im Oktober installiert durch zwei Ukrainische Monteure die in einem tschechischen Transporter ohne Firmenlogo vorgefahren sind. Pumpe läuft zwar, wir hatten ebenfalls keine Einweisung. Hydraulischer Abgleich wurde nicht gemacht. Durchführung durch die Außenwand wurde mit Bauschaum verschlossen obwohl im Angebot extra eine Durchführungsmansche",
+    "source_type": "reddit",
+    "source_name": "r/Waermepumpe (德国)",
+    "region": "europe",
+    "engagement": {
+      "score": 0,
+      "comments": 0
+    },
+    "published": "2026-12-18T07:19:40.000Z",
+    "summary_cn": "用户反映非正规安装团队导致的热泵运行故障，强调了选择专业合规安装渠道对系统性能的重要性。"
+  },
+  {
+    "id": "e1e10312f4270b66",
+    "title": "Confronto Preventivi efficentamento energetico villetta PDC + FV + Split.",
+    "link": "https://www.reddit.com/r/Waermepumpe/comments/1yj5bem/confronto_preventivi_efficentamento_energetico/",
+    "summary": "Buongiorno a tutti. Mi trovo a dover valutare opere di efficentamento energetico di un immobile appena acquistato. Villetta libera su tre lati, tre piani 250 mq, tetto a falda esp. Sud ovest, zona climatica E (basso Piemonte). Anno costruzione 2000, riscaldamento a radiatori, caldaia a condensazione del 2010 a GPL con bombolone interrato, infissi risalenti a quando hanno costruito comunque doppio ",
+    "source_type": "reddit",
+    "source_name": "r/Waermepumpe (德国)",
+    "region": "europe",
+    "engagement": {
+      "score": 0,
+      "comments": 0
+    },
+    "published": "2026-12-12T14:41:21.000Z",
+    "summary_cn": "意大利用户征求有关热泵、光伏与分体式空调结合的能效改造方案，涉及设备选型与成本效益分析。"
+  },
+  {
+    "id": "83dbdf22a2346e01",
+    "title": "Bewertung Angebot Wärmepumpe",
+    "link": "https://www.reddit.com/r/Waermepumpe/comments/1yi9bh9/bewertung_angebot_w%C3%A4rmepumpe/",
+    "summary": "Hallo zusammen,\n\nes handelt sich um ein Reihenmittelhaus ca. 150m², teilsaniert. (etwas mehr Dachdämmung von innen, neue Dachflächenfenster, aber noch alte Fenster im EG und demnächst eine neue Haustür, fast überall neue Heizkörper Typ 33 verbaut, Bad FBH)   \nEine aktuelle Heizlastberechnung ergab eine Heizlast von 6,9 kW. Diese wurde zur Angebotsabgabe mitgegeben.  \nWarum dann eine 10kW WP? Warum",
+    "source_type": "reddit",
+    "source_name": "r/Waermepumpe (德国)",
+    "region": "europe",
+    "engagement": {
+      "score": 1,
+      "comments": 0
+    },
+    "published": "2026-12-11T11:30:37.000Z",
+    "summary_cn": "针对半改造联排房屋的热泵安装报价进行分析，涉及建筑热工性能对热泵选型的影响。"
+  },
+  {
+    "id": "224e970c20ee2931",
+    "title": "wie am besten/effizientesten die Wärme steuern?",
+    "link": "https://www.reddit.com/r/Waermepumpe/comments/1ybdnda/wie_am_besteneffizientesten_die_w%C3%A4rme_steuern/",
+    "summary": "Hallo allerseits.\n\nHeute habe ich gesehen, dass Ikea endlich die smarten Thermostate auf den Markt gebracht hat und ich habe mich natürlich sofort mit den tollen dingern eingedeckt und diese bereits installiert. Nun stellt sich mir die Frage, was wohl am effizientesten ist. \n\nkurze Eckdaten:  \nZFH mit jeweils 5 und 6 Heizkörpern, Altbau, Aktuell noch keine Einblasdämmung, Wärmebedarf inklusive abg",
+    "source_type": "reddit",
+    "source_name": "r/Waermepumpe (德国)",
+    "region": "europe",
+    "engagement": {
+      "score": 1,
+      "comments": 0
+    },
+    "published": "2026-12-02T23:04:53.000Z",
+    "summary_cn": "探讨智能家居温控器在热泵供暖系统中的应用，寻找能效最优的热量控制管理方式。"
+  },
+  {
+    "id": "74351f9121011e4a",
+    "title": "24 Jahre alte Ölheizung gegen eine LG THERMA V getauscht!",
+    "link": "https://www.reddit.com/r/Waermepumpe/comments/1tghlc9/24_jahre_alte_%C3%B6lheizung_gegen_eine_lg_therma_v/",
+    "summary": "Wir nutzen die 30 % Förderung der Sanierungsoffensive in Österreich und haben uns nach der Haus- und Dachsanierung unseres 1971er-Bungalows entschieden, nun auch den letzten großen Baustein anzugehen – die Heizung. 🔥\n\nUnsere Wahl fiel auf die 9 kW LG Therma V mit dem natürlichen Kältemittel R290.\n\nWir sind wirklich froh, die alte Ölheizung ersetzt zu haben und dadurch deutlich unabhängiger zu sein",
+    "source_type": "reddit",
+    "source_name": "r/Waermepumpe (德国)",
+    "region": "europe",
+    "engagement": {
+      "score": 556,
+      "comments": 0
+    },
+    "published": "2026-05-18T09:41:05.000Z",
+    "summary_cn": "奥地利翻新项目案例，详细描述了从旧油炉更换为LG热泵的过程，包含补贴获取经验与工程改建思路。"
+  },
+  {
+    "id": "5b6f7b750a0f396b",
+    "title": "Was kostet WP inkl. Installation? DE vs andere Ländern",
+    "link": "https://www.reddit.com/r/Waermepumpe/comments/1v74wub/was_kostet_wp_inkl_installation_de_vs_andere/",
+    "summary": "In Österreich viele Wohnungen haben Gas-Heizungsanlage in der Wohnung insbesondere im Altbau, ich habe Bekannten, die in Ihrer Altbauwohnung eine WP von Daikin mit integriertem WWS unter 15k brutto ohne Förderung installiert haben, Außeneinheit liess auf Innenhof, auf Dach oder am Fenster problemlos aufstellen.\n\nIn den USA kostet HVAC für 150qm EFH inkl.  Kühlen, Heizen, Lüften unter $20k\n\nAufwach",
+    "source_type": "reddit",
+    "source_name": "r/Waermepumpe (德国)",
+    "region": "europe",
+    "engagement": {
+      "score": 434,
+      "comments": 0
+    },
+    "published": "2026-07-26T14:08:56.000Z",
+    "summary_cn": "对比奥地利与其他国家热泵安装成本，讨论了老旧公寓安装热泵的预算空间与技术方案。"
+  },
+  {
+    "id": "c03b48b0bcd28e34",
+    "title": "In Köln entsteht gerade Europas größte Flusswärmepumpe",
+    "link": "https://www.reddit.com/r/Waermepumpe/comments/1u3rs2l/in_k%C3%B6ln_entsteht_gerade_europas_gr%C3%B6%C3%9Fte/",
+    "summary": "RheinEnergie baut in Köln-Niehl für 280 Mio. Euro eine 150-MW-Flusswasser-Wärmepumpe.\n\nAb 2028 versorgt \"Europas größte Flusswärmepumpe\" 50.000 Haushalte mit Fernwärme aus Rheinwasser und spart 100.000 t CO₂/Jahr. 🌊🎇🚿 \n\n[https://www.energie-experten.org/projekte/waermepumpe-nutzt-rheinwasser-zur-koelner-fernwaerme-versorgung](https://www.energie-experten.org/projekte/waermepumpe-nutzt-rheinwasser-",
+    "source_type": "reddit",
+    "source_name": "r/Waermepumpe (德国)",
+    "region": "europe",
+    "engagement": {
+      "score": 420,
+      "comments": 0
+    },
+    "published": "2026-06-12T10:44:11.000Z",
+    "summary_cn": "介绍德国科隆大型河水热泵项目，展示了区域供热领域的技术动向与工业级热泵的应用案例。"
+  },
+  {
+    "id": "06671deff1518d0c",
+    "title": "Wärmepumpe in meinem alten Haus. Nur zur Motivation",
+    "link": "https://www.reddit.com/r/Waermepumpe/comments/1uguxfj/w%C3%A4rmepumpe_in_meinem_alten_haus_nur_zur_motivation/",
+    "summary": "Ahoi zusammen. \n\nIch möchte hiermit lediglich Mut machen.\n\nWir haben ein Haus von 1826 gekauft inkl. Denkmalschutz, 256 qm.\n\nWir haben eine Wärmepumpe eingebaut und es verlief völlig problemlos. Sowohl mit der Behörde, als auch mit der Installation durch den regionalen  Anbieter.\n\nEnergieberatung und Auswertung/ Berechnung war problemlos, trotz mittelmäßiger Dämmung aus 1980/2000.\n\nKosten 29.000€ ",
+    "source_type": "reddit",
+    "source_name": "r/Waermepumpe (德国)",
+    "region": "europe",
+    "engagement": {
+      "score": 390,
+      "comments": 0
+    },
+    "published": "2026-06-27T06:16:48.000Z",
+    "summary_cn": "历史建筑热泵改造案例，分享了在文物保护限制下成功安装热泵的经验，提供了技术可行性的心理参考。"
+  },
+  {
+    "id": "9de73cd0090a24eb",
+    "title": "Wie groß ist das Problem vereister Gehwege?",
+    "link": "https://www.reddit.com/r/Waermepumpe/comments/1y7l89n/wie_gro%C3%9F_ist_das_problem_vereister_gehwege/",
+    "summary": "Ich habe selbst noch keine Wärmepumpe, plane aber die Anschaffung. Ich kann sie im Garten aufstellen, so das die frei in die Wiese bläst, könnte sie aber auch vorne zum Gehweg hin hinstellen.  \nDieses Haus bei mir in der Gegend hatte als Reihenhaus keine andere Möglichkeit als auf den Gehweg zu pusten.\n\nOb es hier nur an der WP liegt, oder ob der Bewohner hier halt den Schnee nicht rechtzeitig ger",
+    "source_type": "reddit",
+    "source_name": "r/Waermepumpe (德国)",
+    "region": "europe",
+    "engagement": {
+      "score": 372,
+      "comments": 0
+    },
+    "published": "2026-11-28T12:41:50.000Z",
+    "summary_cn": "探讨热泵安装位置引起的冷凝水结冰问题，分析了室外机布局对公共区域影响的预防方案。"
+  },
+  {
+    "id": "9cf83853c393155f",
+    "title": "META: This sub (and trades in general) needs to think more about the environment and sustainability.",
+    "link": "https://www.reddit.com/r/DIYUK/comments/sdvige/meta_this_sub_and_trades_in_general_needs_to/",
+    "summary": "I get it, people want their homes to look great and this sub is obviously the place to come when people are unsure how to proceed with any work.\n\nHowever the number of posts about fixing tiny imperfections is astronomical, I write this after seeing a post about some flaky paint on a radiator where the OP was considering replacing the thing. It's not just here either, I work for an organisation tha",
+    "source_type": "reddit",
+    "source_name": "r/DIYUK",
+    "region": "europe",
+    "engagement": {
+      "score": 22,
+      "comments": 0
+    },
+    "published": "2022-01-27T10:37:40.000Z",
+    "summary_cn": "呼吁建筑装饰行业加强对环保和可持续发展的关注，反思行业过度追求细节而忽视环境影响的现状。"
+  },
+  {
+    "id": "bcbf19be4329eb6c",
+    "title": "Unreasonable amount of time ?",
+    "link": "https://www.reddit.com/r/DIYUK/comments/1er3rpd/unreasonable_amount_of_time/",
+    "summary": "Heya, is it unreasonable to ask a floor-layer to come back 11 months later to fix a threshold they installed incorrectly ?\n\nHave some executive dysfunction and struggle with phoning them up.",
+    "source_type": "reddit",
+    "source_name": "r/DIYUK",
+    "region": "europe",
+    "engagement": {
+      "score": 0,
+      "comments": 0
+    },
+    "published": "2024-08-13T09:48:24.000Z",
+    "summary_cn": "业主讨论要求装修工人在安装后11个月回来返修错误门槛的合理性，涉及工程质保与责任界定。"
+  },
+  {
+    "id": "81a280b64b03d6f0",
+    "title": "Is this acceptable workmanship from our carpenter?",
+    "link": "https://www.reddit.com/r/DIYUK/comments/1y4d40s/is_this_acceptable_workmanship_from_our_carpenter/",
+    "summary": "We had a carpenter in to fit some new doors. I'm not entirely pleased with how the latches were done, but would like to understand if this is standard? Am I meant to fill gaps myself?\n\nEdit: Thanks, everyone, for giving me a good laugh during these trying times. You've given me the confidence to go back to them instead of DIYing a fix. I fortunately have only paid for the materials at this point, ",
+    "source_type": "reddit",
+    "source_name": "r/DIYUK",
+    "region": "europe",
+    "engagement": {
+      "score": 0,
+      "comments": 0
+    },
+    "published": "2026-11-24T13:20:11.000Z",
+    "summary_cn": "业主通过照片展示木工安装门锁的缝隙，询问这是否符合行业安装标准，属于典型的工程施工质量判定。"
+  },
+  {
+    "id": "b06182968c887256",
+    "title": "How should I cut into this arch to pass my fridge through?",
+    "link": "https://www.reddit.com/r/DIYUK/comments/1dp2vii/how_should_i_cut_into_this_arch_to_pass_my_fridge/",
+    "summary": "Best way to approach making a hole into this arch to get my fridge across?\n\nI need to cut through this arch to get my fridge from the living room (right) to the kitchen (left). The kitchen ceiling is low, so while the fridge fits in the kitchen, there isn’t enough height to get the fridge from titled to an upright position. And as you can see from the pics, the fridge needs to be tilted to get und",
+    "source_type": "reddit",
+    "source_name": "r/DIYUK",
+    "region": "europe",
+    "engagement": {
+      "score": 6,
+      "comments": 0
+    },
+    "published": "2024-06-26T16:28:02.000Z",
+    "summary_cn": "讨论如何在不破坏建筑结构的前提下切割拱门以搬运大型冰箱，属于房屋改造的技术实践。"
+  },
+  {
+    "id": "9f89ec1633c3fc34",
+    "title": "How can I make this 2 bed into a 3 bed?",
+    "link": "https://www.reddit.com/r/DIYUK/comments/1lroqpt/how_can_i_make_this_2_bed_into_a_3_bed/",
+    "summary": "So here's the situation. I'm looking to buy this property because it is perfect for me in every way, except the fact that it only has 2 bedrooms instead of 3. Living in a 2 bed is doable, but for many reasons 3 is the ideal. \n\nMy question is - looking at the floor plan, can you see an obvious and not hugely expensive way of making 3 bedrooms? Current thinking my end is either partitioning one of t",
+    "source_type": "reddit",
+    "source_name": "r/DIYUK",
+    "region": "europe",
+    "engagement": {
+      "score": 0,
+      "comments": 0
+    },
+    "published": "2025-07-04T17:42:14.000Z",
+    "summary_cn": "探讨如何将两居室改造为三居室，涉及室内空间规划、房屋结构改动与改造成本价值的分析。"
+  },
+  {
+    "id": "ea2b292d5a8bea0f",
+    "title": "Found this under the felt on my shed.. Uh oh.",
+    "link": "https://www.reddit.com/r/DIYUK/comments/1uyjrqf/found_this_under_the_felt_on_my_shed_uh_oh/",
+    "summary": "",
+    "source_type": "reddit",
+    "source_name": "r/DIYUK",
+    "region": "europe",
+    "engagement": {
+      "score": 0,
+      "comments": 0
+    },
+    "published": "2026-07-17T00:02:22.000Z",
+    "summary_cn": "博主在 Shed 毡布下发现结构损坏，寻求对木制结构老化问题的排查与修缮建议。"
+  },
+  {
+    "id": "8cf3f4dc2e4720fb",
+    "title": "Light Tripping breaker",
+    "link": "https://www.reddit.com/r/DIYUK/comments/1xy2tck/light_tripping_breaker/",
+    "summary": "Hello people, a DIY noob here, I have tasked myself with changing a old light fitting to a new one, this circuit is connected to another light in the next room, when I try and turn my light on it trips to the MCB any help appreciated (image 4 is the old way it was wired up)",
+    "source_type": "reddit",
+    "source_name": "r/DIYUK",
+    "region": "europe",
+    "engagement": {
+      "score": 8,
+      "comments": 0
+    },
+    "published": "2026-11-16T22:07:22.000Z",
+    "summary_cn": "电气DIY初学者在更换灯具时导致电路跳闸，寻求故障排查建议及电路连接的安全指导。"
+  },
+  {
+    "id": "440454876942544e",
+    "title": "Had a wall built and rendered, it’s f*ked right?",
+    "link": "https://www.reddit.com/r/DIYUK/comments/1mqcnq5/had_a_wall_built_and_rendered_its_fked_right/",
+    "summary": "So we just had our entire garden redone for 10k, the guy did a great job, but he left another guy to come in and render the block work he’d built around our new patio, it didn’t look right before we painted it but thought it might with a few coats. Now it’s painted we think it looks awful… what the heck do we do now, or are we overreacting? \n\nBonus pic of a nicer part of the garden. ",
+    "source_type": "reddit",
+    "source_name": "r/DIYUK",
+    "region": "europe",
+    "engagement": {
+      "score": 0,
+      "comments": 0
+    },
+    "published": "2025-08-14T20:44:16.000Z",
+    "summary_cn": "质疑抹灰工程的质量，通过描述庭院改建项目中渲染层的问题，探讨施工工艺标准和返工要求。"
+  },
+  {
+    "id": "964fa0682cf0443b",
+    "title": "Should I offer on this house? Subsidence",
+    "link": "https://www.reddit.com/r/DIYUK/comments/1w4oqe8/should_i_offer_on_this_house_subsidence/",
+    "summary": "Hi!\n\nI’m considering offering on a three story Victorian semi detached house that needs a full renovation. There are obvious signs of subsidence on the first and second floor bedrooms, landings and stairs (the side of building attached to the neighbour) - have attached some photos. There’s also a cellar and I’d hope to do a double story side extension on the opposite side of the house to where the",
+    "source_type": "reddit",
+    "source_name": "r/DIYUK",
+    "region": "europe",
+    "engagement": {
+      "score": 1,
+      "comments": 0
+    },
+    "published": "2026-09-01T20:39:50.000Z",
+    "summary_cn": "针对维多利亚式老宅存在的不均匀沉降问题，询问是否应购买并进行彻底翻新，涉及房屋评估决策。"
+  },
+  {
+    "id": "a92e2b0a632fc0e6",
+    "title": "Tell me why I shouldn't hire this firm...",
+    "link": "https://www.reddit.com/r/DIYUK/comments/1jyukh5/tell_me_why_i_shouldnt_hire_this_firm/",
+    "summary": "I saw these photos on a local facebook group of an extension that the builder 'subbed out' because they were so busy.  I can't put my finger on exactly why I think it's awful, but I'm sure there's a lot of mistakes here!  I'm thinking...\n\nToo close to neighbouring wall.  \nWhat the hell is that lintel?  \nWhy is the guttering resting on it?  \nUnless they take out the house wall, they'll barely fit a",
+    "source_type": "reddit",
+    "source_name": "r/DIYUK",
+    "region": "europe",
+    "engagement": {
+      "score": 140,
+      "comments": 0
+    },
+    "published": "2025-04-14T09:18:04.000Z",
+    "summary_cn": "业主基于承包商转包工程后的照片表现，讨论为何该工程方案存在问题，涉及对工程管理水平的判断。"
+  },
+  {
+    "id": "89562cfadf15cc3f",
+    "title": "Boiler quote £1400 - is this reasonable for one days work?",
+    "link": "https://www.reddit.com/r/DIYUK/comments/17s7p4q/boiler_quote_1400_is_this_reasonable_for_one_days/",
+    "summary": "   \n\n\nI spoke to the contractor that is installing the new boiler. It is costing 1400 (900 labour costs) to install a new cylinder (electric). (take out existing cylinder and install new one). \n\nIs this correct?\n\nI feel as though my landlord didn't do enough research because I am paying for it.\n\n£900 labour for one days work seems extortionate. Does it cost more if its not a gas boiler?",
+    "source_type": "reddit",
+    "source_name": "r/DIYUK",
+    "region": "europe",
+    "engagement": {
+      "score": 5,
+      "comments": 0
+    },
+    "published": "2023-11-10T16:27:13.000Z",
+    "summary_cn": "业主评估1400英镑更换储水罐的报价是否合理，包含人工费与工时对比，属于真实维修采购决策。"
+  },
+  {
+    "id": "f5ef794714292215",
+    "title": "can we please stop with the \"is this asbestos?\" questions???",
+    "link": "https://www.reddit.com/r/DIYUK/comments/tc25dr/can_we_please_stop_with_the_is_this_asbestos/",
+    "summary": "",
+    "source_type": "reddit",
+    "source_name": "r/DIYUK",
+    "region": "europe",
+    "engagement": {
+      "score": 2,
+      "comments": 0
+    },
+    "published": "2022-03-11T22:41:41.000Z",
+    "summary_cn": "讨论针对“石棉检测”的过度提问现状，反映了装修行业对环保材料处理及安全标准认知的混乱。"
+  },
+  {
+    "id": "daf9b2fdba404e4a",
+    "title": "Ban any posts relating to gas",
+    "link": "https://www.reddit.com/r/DIYUK/comments/1y6cal9/ban_any_posts_relating_to_gas/",
+    "summary": "Please ban any posts on gas advice … they only people in the uk that can legally and safely carry out gas work is gas safe engineers!   \nI’d hate for someone to be on the news because they were told by a slightly informed idiot what to do !!   \nTampering with gas is a prisonable offence let alone life endangering !!   \nPlease seek any fans advice from your local gas safe engineer! All of which are",
+    "source_type": "reddit",
+    "source_name": "r/DIYUK",
+    "region": "europe",
+    "engagement": {
+      "score": 0,
+      "comments": 0
+    },
+    "published": "2026-11-26T21:29:55.000Z",
+    "summary_cn": "强调燃气作业的法律合规性，呼吁禁止在平台上发布非专业人员的燃气操作建议，反映安全监管需求。"
+  },
+  {
+    "id": "837112f473c48e22",
+    "title": "First time homeowner and wanted to get new roof.. is this quote reasonable",
+    "link": "https://www.reddit.com/r/DIYUK/comments/1safouh/first_time_homeowner_and_wanted_to_get_new_roof/",
+    "summary": "house is roughly 1930s\n\nits not the exact house in the picture but roof hasnt been changed in over 100 years its only big thing we really need to get done..\n\nimage isnt my house just looks similar with porch etc.\n\n£18k seems a lot?",
+    "source_type": "reddit",
+    "source_name": "r/DIYUK",
+    "region": "europe",
+    "engagement": {
+      "score": 1,
+      "comments": 0
+    },
+    "published": "2026-04-02T12:13:08.000Z",
+    "summary_cn": "首次购房者咨询1930年代旧房屋更换屋顶报价的合理性，涉及大宗翻新项目的预算评估。"
+  },
+  {
+    "id": "dde85cdb3d48b691",
+    "title": "Acceptable? Fibre installer tied fibre across downpipe half pulling it out the gutter outlet",
+    "link": "https://www.reddit.com/r/DIYUK/comments/1wg0c5v/acceptable_fibre_installer_tied_fibre_across/",
+    "summary": "Would you complain about this? Hasn't yet rained enough to see if water escapes the pipe",
+    "source_type": "reddit",
+    "source_name": "r/DIYUK",
+    "region": "europe",
+    "engagement": {
+      "score": 1,
+      "comments": 0
+    },
+    "published": "2026-09-14T11:05:46.000Z",
+    "summary_cn": "质疑光纤安装人员将线材捆绑在落水管上的安装规范性，涉及设备安装对房屋设施安全的影响。"
+  },
+  {
+    "id": "87267455a7de04bc",
+    "title": "How do I remove this from my wall?",
+    "link": "https://www.reddit.com/r/DIYUK/comments/1dggf6t/how_do_i_remove_this_from_my_wall/",
+    "summary": "I have tried using an electric screwdriver but it doesn’t catch, no idea how long it’s been in the wall but there’s 4 of them and they were used to hold a mirror up.",
+    "source_type": "reddit",
+    "source_name": "r/DIYUK",
+    "region": "europe",
+    "engagement": {
+      "score": 0,
+      "comments": 0
+    },
+    "published": "2024-06-15T12:01:54.000Z",
+    "summary_cn": "寻求移除墙面旧固定件的技术方法，讨论在不同墙体材质下拆除五金件的实操技巧。"
+  },
+  {
+    "id": "e0147391a4dc1bb6",
+    "title": "Re-designed my narrow bathroom (toilet/sink proximity bothering me)",
+    "link": "https://www.reddit.com/r/DIYUK/comments/1hmzvpu/redesigned_my_narrow_bathroom_toiletsink/",
+    "summary": "\n",
+    "source_type": "reddit",
+    "source_name": "r/DIYUK",
+    "region": "europe",
+    "engagement": {
+      "score": 9,
+      "comments": 0
+    },
+    "published": "2024-12-26T22:30:26.000Z",
+    "summary_cn": "针对狭窄浴室的空间重新布局设计，解决洁具摆放拥挤的排布问题，属于室内设计与改造方案。"
+  },
+  {
+    "id": "892af199aebb1e6c",
+    "title": "Best way to Remove paint from radiator? Scrub hard or is there a product to help?",
+    "link": "https://www.reddit.com/r/DIYUK/comments/1ff826r/best_way_to_remove_paint_from_radiator_scrub_hard/",
+    "summary": "",
+    "source_type": "reddit",
+    "source_name": "r/DIYUK",
+    "region": "europe",
+    "engagement": {
+      "score": 1,
+      "comments": 0
+    },
+    "published": "2024-09-12T17:21:40.000Z",
+    "summary_cn": "讨论暖气片除漆的最佳工艺，比较机械打磨与化学除漆剂在暖气维护中的应用效果。"
+  },
+  {
+    "id": "eb2f83dc9875e424",
+    "title": "What tool do I need to brake this path?",
+    "link": "https://www.reddit.com/r/DIYUK/comments/1v8zv4u/what_tool_do_i_need_to_brake_this_path/",
+    "summary": "I tried it with hammer but no luck. I googled it and I may need a sds drill. What power do I need? ",
+    "source_type": "reddit",
+    "source_name": "r/DIYUK",
+    "region": "europe",
+    "engagement": {
+      "score": 0,
+      "comments": 0
+    },
+    "published": "2026-07-28T14:18:58.000Z",
+    "summary_cn": "咨询破碎硬化路面的工具选择，讨论SDS电锤与手动工具在硬地拆除中的效能差异。"
+  },
+  {
+    "id": "b26a35626bba4ff2",
+    "title": "BYD Slashes Prices Nearly 40% in Germany on Europe Sales Push",
+    "link": "https://www.reddit.com/r/germany/comments/1y9br12/byd_slashes_prices_nearly_40_in_germany_on_europe/",
+    "summary": "",
+    "source_type": "reddit",
+    "source_name": "r/germany",
+    "region": "europe",
+    "engagement": {
+      "score": 2371,
+      "comments": 0
+    },
+    "published": "2026-11-30T16:00:40.000Z",
+    "summary_cn": "探讨比亚迪在德国的大幅降价及其对欧洲市场推行战略的影响，涉及新能源车市场动态。"
+  },
+  {
+    "id": "812904eda9ba6439",
+    "title": "I've been living in Germany for years, I see the current terrible state of the job market. Yet, I'm visiting my home country in Latin America for the holidays and started seeing these ads.",
+    "link": "https://www.reddit.com/r/germany/comments/1yhnju6/ive_been_living_in_germany_for_years_i_see_the/",
+    "summary": "I was having a hard time understanding how so many people ask about moving to Germany on all Germany related subreddits despite how tough the job market is. Now I'm back in my home country for some weeks and I've been getting these ads from the Agentur für Arbeit non-stop, every time I open reddit. \n\nThis ad is so misleading for foreigners and infuriating for so many reasons. An ad in English, whe",
+    "source_type": "reddit",
+    "source_name": "r/germany",
+    "region": "europe",
+    "engagement": {
+      "score": 1257,
+      "comments": 0
+    },
+    "published": "2026-12-10T16:56:39.000Z",
+    "summary_cn": "针对德国劳动力市场就业环境的恶劣现状与海外招聘广告间的差异进行分析，涉及市场趋势判断。"
+  },
+  {
+    "id": "2834d56d8702a729",
+    "title": "On a fait tourner Mistral 5 Flash chez nous : que vaut l'IA française ? On l'a comparé aux modèles chinois et américains",
+    "link": "https://www.reddit.com/r/france/comments/1yp9b53/on_a_fait_tourner_mistral_5_flash_chez_nous_que/",
+    "summary": "",
+    "source_type": "reddit",
+    "source_name": "r/france",
+    "region": "europe",
+    "engagement": {
+      "score": 201,
+      "comments": 0
+    },
+    "published": "2026-12-20T07:41:24.000Z",
+    "summary_cn": "测评法国 Mistral 5 Flash 模型，将其性能与中国及美国的主流人工智能模型进行对比分析。"
+  },
+  {
+    "id": "823dcb62dcc46668",
+    "title": "L'intelligence artificielle pourrait \"diriger les avions à haute altitude\": les États-Unis veulent un rôle pour l'IA dans le contrôle aérien",
+    "link": "https://www.reddit.com/r/france/comments/1ypnnay/lintelligence_artificielle_pourrait_diriger_les/",
+    "summary": "",
+    "source_type": "reddit",
+    "source_name": "r/france",
+    "region": "europe",
+    "engagement": {
+      "score": 12,
+      "comments": 0
+    },
+    "published": "2026-12-20T20:02:00.000Z",
+    "summary_cn": "讨论美国航空监管部门尝试将人工智能引入高空飞机管制领域的潜在技术应用与前景。"
+  },
+  {
+    "id": "5daec05843b12e81",
+    "title": "Dans les médicaments, la souveraineté promise par Emmanuel Macron se fait attendre",
+    "link": "https://www.reddit.com/r/france/comments/1yplvmy/dans_les_m%C3%A9dicaments_la_souverainet%C3%A9_promise_par/",
+    "summary": "",
+    "source_type": "reddit",
+    "source_name": "r/france",
+    "region": "europe",
+    "engagement": {
+      "score": 52,
+      "comments": 0
+    },
+    "published": "2026-12-20T18:47:44.000Z",
+    "summary_cn": "分析法国在药品主权领域面临的挑战，指出马克龙政府承诺的药物自给能力进展缓慢。"
+  },
+  {
+    "id": "05250769a84a56cf",
+    "title": "Petit sujet de Noël : depuis ~20 ans, les LEDs envahissent les déco de Noël. Des gens trouvent leur aspect trop puissant/froid/bleuté et retournent aux ampoules incandescentes pour leur aspect chaud/doux. Aux US, des marques spécialisées dans des LED simili-incandescentes se développent. Votre avis?",
+    "link": "https://www.reddit.com/r/france/comments/1ypf4u1/petit_sujet_de_no%C3%ABl_depuis_20_ans_les_leds/",
+    "summary": "",
+    "source_type": "reddit",
+    "source_name": "r/france",
+    "region": "europe",
+    "engagement": {
+      "score": 60,
+      "comments": 0
+    },
+    "published": "2026-12-20T13:46:35.000Z",
+    "summary_cn": "探讨LED照明在装饰中因色温过冷而引发的市场反弹，以及模拟白炽灯暖光LED技术的需求趋势。"
+  },
+  {
+    "id": "bd1a72513886c346",
+    "title": "Careem's Response to a Data Breach was an AI Generated Email",
+    "link": "https://www.reddit.com/r/dubai/comments/1rm63uo/careems_response_to_a_data_breach_was_an_ai/",
+    "summary": "Two days ago, Careem sent out an email to users about a service disruption titled \"Update: Service Update on Wallet Withdrawal\"\n\nTheir response today was 100% AI generated 😭",
+    "source_type": "reddit",
+    "source_name": "r/dubai",
+    "region": "middle_east",
+    "engagement": {
+      "score": 0,
+      "comments": 0
+    },
+    "published": "2026-03-06T06:08:21.000Z",
+    "summary_cn": "讨论企业在处理数据泄露等重大事故时，使用AI生成的回复邮件引发用户负面体验的公关问题。"
+  },
+  {
+    "id": "10851ea4d0ce2123",
+    "title": "AI traffic cameras detect alcohol bottles inside your car?",
+    "link": "https://www.reddit.com/r/dubai/comments/1xeaqcj/ai_traffic_cameras_detect_alcohol_bottles_inside/",
+    "summary": "Someone told me that she got fined because she had a bottle of alcohol on the passenger seat, supposedly detected by a road camera.\n\nIs this a real thing ? Can AI traffic cameras see inside cars and detect things like alcohol bottles ? \n\nWhat other things it can detects ?\n\nJust curious if anyone has experienced this or knows how these cameras work.",
+    "source_type": "reddit",
+    "source_name": "r/dubai",
+    "region": "middle_east",
+    "engagement": {
+      "score": 2,
+      "comments": 0
+    },
+    "published": "2026-10-24T14:55:03.000Z",
+    "summary_cn": "查证关于AI交通摄像头是否能识别车内违禁品（如酒瓶）的技术可行性与传言真实性。"
+  },
+  {
+    "id": "248776d170da1ca5",
+    "title": "Getting married in Dubai - Negotiating with hotels",
+    "link": "https://www.reddit.com/r/dubai/comments/1uyy41b/getting_married_in_dubai_negotiating_with_hotels/",
+    "summary": "Hi Everyone! \n\nWe are getting married in Dubai in Dec at one of the hotels on the Palm. About 150 guests. Hotels are charging us through the roof - around DHR 325pp for brunch and DHR 500pp for sit-down lunch. This is the first quote, and I'm a little disturbed with the cost because the same brunch costs just DHR 200pp right now, and the same set-menu lunch is going at DHR 250pp in their restauran",
+    "source_type": "reddit",
+    "source_name": "r/dubai",
+    "region": "middle_east",
+    "engagement": {
+      "score": 0,
+      "comments": 0
+    },
+    "published": "2026-07-17T12:19:31.000Z",
+    "summary_cn": "讨论迪拜酒店婚礼的成本与议价问题，涉及高额餐饮费用及其背后的采购决策逻辑，具有一定的B2B商业参考价值。"
+  },
+  {
+    "id": "3df12b21c06d5344",
+    "title": "UAE’s air defences intercepting and destroying Iranian UAVs",
+    "link": "https://www.reddit.com/r/dubai/comments/1roatvf/uaes_air_defences_intercepting_and_destroying/",
+    "summary": ">Footage showing the UAE’s air defences intercepting and destroying Iranian UAVs that attempted to target the country\n\n>There is no compromise when it comes to the nation’s security and sovereignty. The UAE Armed Forces stand ready to deter  \nany threat\n\nSource: [https://x.com/modgovae/status/2030664175811199400](https://x.com/modgovae/status/2030664175811199400)",
+    "source_type": "reddit",
+    "source_name": "r/dubai",
+    "region": "middle_east",
+    "engagement": {
+      "score": 1183,
+      "comments": 0
+    },
+    "published": "2026-03-08T17:31:57.000Z",
+    "summary_cn": "讨论阿联酋防空系统拦截无人机的视频，涉及国家安全基础设施与应急响应水平，具有行业宏观动态参考意义。"
+  },
+  {
+    "id": "94d06579aa40514d",
+    "title": "Any IT course to take in Dubai to earn higher salary?",
+    "link": "https://www.reddit.com/r/UAE/comments/1y3gmpq/any_it_course_to_take_in_dubai_to_earn_higher/",
+    "summary": "Am m20 I need a suggestion on which course can I really take in Dubai to get a good Salary , am good at IT staffs which no one taught me , (it’s a gift from God) buh have got no certificate in any sector , I want to know which course I can take to earn a good salary?????? ",
+    "source_type": "reddit",
+    "source_name": "r/UAE",
+    "region": "middle_east",
+    "engagement": {
+      "score": 1,
+      "comments": 0
+    },
+    "published": "2026-11-23T12:06:51.000Z",
+    "summary_cn": "咨询迪拜IT领域职业资格课程，反映了劳动力市场中关于专业证书对薪资影响的真实职业决策诉求。"
+  },
+  {
+    "id": "ef41d55c66937132",
+    "title": "salalah port (oman ), this is escalating and not looking good.",
+    "link": "https://www.reddit.com/r/UAE/comments/1rr3c1g/salalah_port_oman_this_is_escalating_and_not/",
+    "summary": "",
+    "source_type": "reddit",
+    "source_name": "r/UAE",
+    "region": "middle_east",
+    "engagement": {
+      "score": 3835,
+      "comments": 0
+    },
+    "published": "2026-03-11T19:15:54.000Z",
+    "summary_cn": "关注阿曼塞拉莱港口的紧张局势，涉及航运、物流供应链的安全与风险，对跨境业务有参考意义。"
+  },
+  {
+    "id": "f3f0cc87278ece91",
+    "title": "Dubai airport hit with drone today",
+    "link": "https://www.reddit.com/r/UAE/comments/1rn3kez/dubai_airport_hit_with_drone_today/",
+    "summary": "",
+    "source_type": "reddit",
+    "source_name": "r/UAE",
+    "region": "middle_east",
+    "engagement": {
+      "score": 3522,
+      "comments": 0
+    },
+    "published": "2026-03-07T07:18:51.000Z",
+    "summary_cn": "讨论迪拜机场受无人机干扰事件，直接关联机场运营安全、空域管控及安防设备领域，专业对口。"
+  },
+  {
+    "id": "39474164be1455f4",
+    "title": "Why can't we??",
+    "link": "https://www.reddit.com/r/UAE/comments/1t64muz/why_cant_we/",
+    "summary": "Are we officially against the rest of the Gulf countries or too deep inside Israel's pocket?\n\nI think we should stop freaking out next time we hear alerts because this could have been easily avoided by the government. ",
+    "source_type": "reddit",
+    "source_name": "r/UAE",
+    "region": "middle_east",
+    "engagement": {
+      "score": 3091,
+      "comments": 0
+    },
+    "published": "2026-05-07T08:43:49.000Z",
+    "summary_cn": "质疑阿联酋在地缘政治中的立场及应对潜在安防警报的决策，涉及国家安全与政策动态对社会的影响。"
+  },
+  {
+    "id": "f4420340243d72aa",
+    "title": "Official Clarification from IRAN.",
+    "link": "https://www.reddit.com/r/UAE/comments/1rlqg6t/official_clarification_from_iran/",
+    "summary": "https://x.com/i/status/2029586042718662745",
+    "source_type": "reddit",
+    "source_name": "r/UAE",
+    "region": "middle_east",
+    "engagement": {
+      "score": 2921,
+      "comments": 0
+    },
+    "published": "2026-03-05T19:05:17.000Z",
+    "summary_cn": "分享伊朗官方针对地缘冲突的澄清声明，是行业决策者关注地缘政治风险和贸易稳定性不可或缺的依据。"
+  },
+  {
+    "id": "bdefd0489a839967",
+    "title": "Get out if you can",
+    "link": "https://www.reddit.com/r/UAE/comments/1s8eqo3/get_out_if_you_can/",
+    "summary": "I wanted to share some honest thoughts to my friends here.  \n\nWar will escalate. Vietnam war lasted around 20 years, Afghanistan war lasted around 18 years, Iraq war lasted 8 years.\n\nWe all know Iran won't back down.\n\nTrump is incompetent and will burn everything down to save his ego. Israel has major influence in US politics and financial ecosystem, they want the entire world to join their war.\n\n",
+    "source_type": "reddit",
+    "source_name": "r/UAE",
+    "region": "middle_east",
+    "engagement": {
+      "score": 2861,
+      "comments": 0
+    },
+    "published": "2026-03-31T05:35:07.000Z",
+    "summary_cn": "预测战争升级并建议逃离，从商业风险评估角度看，涉及跨国企业人员安置与运营安全。"
+  },
+  {
+    "id": "74c85649da518fb2",
+    "title": "Clearest video of the fire at Dubai International Airport - massive.",
+    "link": "https://www.reddit.com/r/UAE/comments/1ruuulj/clearest_video_of_the_fire_at_dubai_international/",
+    "summary": "",
+    "source_type": "reddit",
+    "source_name": "r/UAE",
+    "region": "middle_east",
+    "engagement": {
+      "score": 2374,
+      "comments": 0
+    },
+    "published": "2026-03-16T00:33:28.000Z",
+    "summary_cn": "关于迪拜机场火灾视频的讨论，涉及机场防火规范、基础设施损坏与应急管理，具有高度的工程参考价值。"
+  },
+  {
+    "id": "6b665aa23c18b441",
+    "title": "The first batch of titanium in Yanbu produced by Saudi Arabia-Japanese hands,an achievement that makes KSA 1 of the only 7 countries in the world to produce titanium metal",
+    "link": "https://www.reddit.com/r/saudiarabia/comments/9pniee/the_first_batch_of_titanium_in_yanbu_produced_by/",
+    "summary": "",
+    "source_type": "reddit",
+    "source_name": "r/saudiarabia",
+    "region": "middle_east",
+    "engagement": {
+      "score": 2,
+      "comments": 0
+    },
+    "published": "2018-10-19T20:15:19.000Z",
+    "summary_cn": "报道延布地区生产钛金属的工业成就，显示了沙特本地制造能力的提升，对供应链决策具有参考价值。"
+  },
+  {
+    "id": "3720d209894ba12d",
+    "title": "Over 260 IndiGo flights cancelled as global Microsoft outage hits airline",
+    "link": "https://www.reddit.com/r/india/comments/1ykdg6c/over_260_indigo_flights_cancelled_as_global/",
+    "summary": "",
+    "source_type": "reddit",
+    "source_name": "r/india",
+    "region": "asia",
+    "engagement": {
+      "score": 1382,
+      "comments": 0
+    },
+    "published": "2026-12-14T03:56:29.000Z",
+    "summary_cn": "微软全球故障导致印度Indigo航空公司航班大面积取消，反映了IT基础设施对关键行业运营的极端依赖，具有风险预警价值。"
+  },
+  {
+    "id": "093ba4e13b4c9c20",
+    "title": "Why does a 3-hour Delhi–Kochi flight cost ₹20,174 when similar-distance flights across the world cost a third of that? Let’s talk about the real root causes.",
+    "link": "https://www.reddit.com/r/india/comments/1yl4q0p/why_does_a_3hour_delhikochi_flight_cost_20174/",
+    "summary": "I was checking New Year flights today and ran into numbers that make zero sense unless you look at the structural rot underneath Indian aviation.  \nRight now, a one-way direct economy ticket from New Delhi to Kochi (\\~2,057 km, \\~3h 10m) on January 3 is sitting at ₹20,174. That is nearly ₹10 per kilometer.  \nNow compare that against international equivalents of almost identical distance and flight",
+    "source_type": "reddit",
+    "source_name": "r/india",
+    "region": "asia",
+    "engagement": {
+      "score": 1165,
+      "comments": 0
+    },
+    "published": "2026-12-15T02:05:07.000Z",
+    "summary_cn": "深入分析印度国内机票价格高昂的根源，涉及行业结构性问题，对评估B2B物流成本和差旅预算有参考意义。"
+  },
+  {
+    "id": "7f679c232e61a3c5",
+    "title": "IndiGo routes see airfares soar after Azure outage; Mumbai-Delhi tickets near Rs 40,000",
+    "link": "https://www.reddit.com/r/india/comments/1ykkg8k/indigo_routes_see_airfares_soar_after_azure/",
+    "summary": "",
+    "source_type": "reddit",
+    "source_name": "r/india",
+    "region": "asia",
+    "engagement": {
+      "score": 924,
+      "comments": 0
+    },
+    "published": "2026-12-14T11:11:30.000Z",
+    "summary_cn": "受Azure故障影响，Indigo航空机票价格大幅飙升，涉及突发性市场供需波动分析。"
+  },
+  {
+    "id": "930a85f8d908586b",
+    "title": "Cyber attack on Bank of Maharashtra, Rs 92.5 crores siphoned-off, OTP system hacked",
+    "link": "https://www.reddit.com/r/india/comments/1yp2yv2/cyber_attack_on_bank_of_maharashtra_rs_925_crores/",
+    "summary": "",
+    "source_type": "reddit",
+    "source_name": "r/india",
+    "region": "asia",
+    "engagement": {
+      "score": 916,
+      "comments": 0
+    },
+    "published": "2026-12-20T01:27:05.000Z",
+    "summary_cn": "报道马哈拉施特拉银行遭受网络攻击导致巨额损失，警示B2B企业在跨境支付和金融交易中的网络安全风险。"
+  },
+  {
+    "id": "3267b1970eeed96b",
+    "title": "India-EU FTA: 90.7% of Indian exports to get immediate zero-duty access to European markets",
+    "link": "https://www.reddit.com/r/india/comments/1ymdjd3/indiaeu_fta_907_of_indian_exports_to_get/",
+    "summary": "",
+    "source_type": "reddit",
+    "source_name": "r/india",
+    "region": "asia",
+    "engagement": {
+      "score": 778,
+      "comments": 0
+    },
+    "published": "2026-12-16T16:18:22.000Z",
+    "summary_cn": "印度与欧盟自贸协定进展，90%出口免关税，反映了国际贸易壁垒的降低，对进出口设备采购战略有重大引导意义。"
+  },
+  {
+    "id": "c4eeafebd38a94f5",
+    "title": "India halts subsidised rooftop solar applications after reaching target",
+    "link": "https://www.reddit.com/r/india/comments/1ynvpu4/india_halts_subsidised_rooftop_solar_applications/",
+    "summary": "",
+    "source_type": "reddit",
+    "source_name": "r/india",
+    "region": "asia",
+    "engagement": {
+      "score": 705,
+      "comments": 0
+    },
+    "published": "2026-12-18T13:38:17.000Z",
+    "summary_cn": "印度因达成安装目标而暂停屋顶太阳能补贴申请，涉及可再生能源政策变动与市场准入分析，对行业影响巨大。"
+  },
+  {
+    "id": "a0c6f1ce92274a49",
+    "title": "Renewing my Engineer/Specialist in Humanities visa (Category 3) online",
+    "link": "https://www.reddit.com/r/japanlife/comments/1yp662y/renewing_my_engineerspecialist_in_humanities_visa/",
+    "summary": "Hi everyone.  \nI'm trying to renew my residence status (技術・人文知識・国際業務) through the online Immigration system.\n\nMy employer is Category 3, and I've already received some documents from the company, mostly related to the company's tax records and financial documentation.\n\n  \nAt the end of the online application, there's a section called 資料添付 that allows up to 20 files!! but I can't find a clear check",
+    "source_type": "reddit",
+    "source_name": "r/japanlife",
+    "region": "asia",
+    "engagement": {
+      "score": 10,
+      "comments": 0
+    },
+    "published": "2026-12-20T04:29:46.000Z",
+    "summary_cn": "分享通过线上系统更新日本工作签证的经验，涉及行政流程细节与合规性，对有类似业务的外籍职员有参考价值。"
+  },
+  {
+    "id": "afdebc80768fe4c4",
+    "title": "Singapore’s labour market grows in Q3, but more AI-adopting firms report job cuts, reduced hiring",
+    "link": "https://www.reddit.com/r/singapore/comments/1ypw8hx/singapores_labour_market_grows_in_q3_but_more/",
+    "summary": "",
+    "source_type": "reddit",
+    "source_name": "r/singapore",
+    "region": "asia",
+    "engagement": {
+      "score": 14,
+      "comments": 0
+    },
+    "published": "2026-12-21T03:00:53.000Z",
+    "summary_cn": "分析新加坡劳动力市场动态，指出采纳AI的企业出现裁员，涉及行业就业趋势变化，对企业决策具参考意义。"
+  },
+  {
+    "id": "44122eb7ce25f68a",
+    "title": "Universities and students search for lasting lessons as the future of work becomes a moving target",
+    "link": "https://www.reddit.com/r/singapore/comments/1yp94nf/universities_and_students_search_for_lasting/",
+    "summary": "",
+    "source_type": "reddit",
+    "source_name": "r/singapore",
+    "region": "asia",
+    "engagement": {
+      "score": 75,
+      "comments": 0
+    },
+    "published": "2026-12-20T07:29:52.000Z",
+    "summary_cn": "探讨高等教育如何应对工作未来的不确定性，涉及未来人才储备与行业动态，对企业人才战略有参考意义。"
+  },
+  {
+    "id": "e047ff95d07b5823",
+    "title": "Where to draw the line? Singapore’s creative industry split over generative AI",
+    "link": "https://www.reddit.com/r/singapore/comments/1ypax8h/where_to_draw_the_line_singapores_creative/",
+    "summary": "",
+    "source_type": "reddit",
+    "source_name": "r/singapore",
+    "region": "asia",
+    "engagement": {
+      "score": 69,
+      "comments": 0
+    },
+    "published": "2026-12-20T09:28:12.000Z",
+    "summary_cn": "讨论生成式AI在创意行业的争议，反映技术变革对行业生产流程和商业价值的影响，具有行业深度探讨价值。"
+  },
+  {
+    "id": "7957b782b6a52410",
+    "title": "Commentary: Why is Singapore a target of US tariffs? Blame lazy thinking",
+    "link": "https://www.reddit.com/r/singapore/comments/1ypat6v/commentary_why_is_singapore_a_target_of_us/",
+    "summary": "",
+    "source_type": "reddit",
+    "source_name": "r/singapore",
+    "region": "asia",
+    "engagement": {
+      "score": 26,
+      "comments": 0
+    },
+    "published": "2026-12-20T09:20:14.000Z",
+    "summary_cn": "评论关于新加坡被纳入美国关税范围的误区，涉及宏观贸易政策、经济关系与行业壁垒解读。"
+  },
+  {
+    "id": "8da1d7923208029e",
+    "title": "S’pore prepared to consider new laws against abuse of advanced chip export controls",
+    "link": "https://www.reddit.com/r/singapore/comments/1ypuosf/spore_prepared_to_consider_new_laws_against_abuse/",
+    "summary": "",
+    "source_type": "reddit",
+    "source_name": "r/singapore",
+    "region": "asia",
+    "engagement": {
+      "score": 21,
+      "comments": 0
+    },
+    "published": "2026-12-21T01:39:14.000Z",
+    "summary_cn": "报道新加坡考虑出台针对滥用出口管制法规的法律，涉及半导体行业供应链、国际贸易规则与地缘政治风险。"
+  },
+  {
+    "id": "cf38ae510bf1b505",
+    "title": "What happened to the JB Hifi Business portal?",
+    "link": "https://www.reddit.com/r/australia/comments/1yafpsv/what_happened_to_the_jb_hifi_business_portal/",
+    "summary": "I usually use the JB Hifi Business portal a lot but looks like the website is down? The only thing they show is to contact their JB Hifi email or business portal.\n\nIs there something going on with JB Hifi?",
+    "source_type": "reddit",
+    "source_name": "r/australia",
+    "region": "asia",
+    "engagement": {
+      "score": 0,
+      "comments": 0
+    },
+    "published": "2026-12-01T21:27:33.000Z",
+    "summary_cn": "讨论JB Hifi企业业务门户网站无法访问的问题，涉及企业采购系统稳定性，对工程采购及经销商具有现实参考价值。"
+  },
+  {
+    "id": "37c7fde95fdb4797",
+    "title": "A 31-year-old from Soweto just built a wheelchair that can move up, down, and climb stairs. His name? Ernest Majenge. Remember it. Because this is how the world changes. 🌍",
+    "link": "https://www.reddit.com/r/southafrica/comments/1sm10u2/a_31yearold_from_soweto_just_built_a_wheelchair/",
+    "summary": "",
+    "source_type": "reddit",
+    "source_name": "r/southafrica",
+    "region": "africa",
+    "engagement": {
+      "score": 2431,
+      "comments": 0
+    },
+    "published": "2026-04-15T09:27:06.000Z",
+    "summary_cn": "报道发明家研发可爬楼梯轮椅的案例，具备技术创新和工程实践性质，适合作为行业创新案例研究。"
+  },
+  {
+    "id": "c8005c6d9f53f45e",
+    "title": "Is it worth it to japa as a doctor?",
+    "link": "https://www.reddit.com/r/Nigeria/comments/1ypie9h/is_it_worth_it_to_japa_as_a_doctor/",
+    "summary": "Heyyy everyone \n\nI need some advice here. I have around 2 and a half years to go in medical school and I've really been ruminating on whether or not to practise in Nigeria. The conditions are so poor (I school in a federal school/teaching hospital) and my seniors (those that are already doctors) look like they've already given up on the system.\n\nThe only advantage of staying back I can think of is",
+    "source_type": "reddit",
+    "source_name": "r/Nigeria",
+    "region": "africa",
+    "engagement": {
+      "score": 5,
+      "comments": 0
+    },
+    "published": "2026-12-20T16:16:29.000Z",
+    "summary_cn": "讨论医生职业在尼日利亚的发展及迁徙意向，反映了特定行业人才流失的决策纠结，可作为行业人力资源参考。"
+  },
+  {
+    "id": "8f9f60df033bf0ff",
+    "title": "How do you feel about China?",
+    "link": "https://www.reddit.com/r/Nigeria/comments/1ypgetb/how_do_you_feel_about_china/",
+    "summary": "I saw a post on social media about Nigeria failing to pay a debt to a Chinese firm and surrendering a (was it oil? i think it was an oil refinery or something) in Warri and Port Harcout to Chinese firms. So like, are they selling us out or what? because unless China is paying for it, aren't they stealing the oil?\n\n",
+    "source_type": "reddit",
+    "source_name": "r/Nigeria",
+    "region": "africa",
+    "engagement": {
+      "score": 1,
+      "comments": 0
+    },
+    "published": "2026-12-20T14:47:54.000Z",
+    "summary_cn": "讨论尼日利亚债务危机及其与中国企业的资产抵押关系，涉及宏观经济环境与外资工程背景，具行业参考价值。"
+  },
+  {
+    "id": "0d0ed550cdbde0e2",
+    "title": "Stable electricity is a catalyst for industrialisation and development, why are we still suffering blackouts in 2026?",
+    "link": "https://www.reddit.com/r/Nigeria/comments/1yol895/stable_electricity_is_a_catalyst_for/",
+    "summary": "https://vm.tiktok.com/ZSGqux8fA/",
+    "source_type": "reddit",
+    "source_name": "r/Nigeria",
+    "region": "africa",
+    "engagement": {
+      "score": 72,
+      "comments": 0
+    },
+    "published": "2026-12-19T11:00:07.000Z",
+    "summary_cn": "讨论稳定电力对工业化和发展的重要性，直接关联行业痛点，适合切入分布式能源或备用电源话题。"
+  }
+]

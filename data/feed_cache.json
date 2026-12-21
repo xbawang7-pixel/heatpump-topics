@@ -36,8 +36,8 @@
     "method": "not_found"
   },
   "https://www.installatie.nl/": {
-    "feed_url": null,
-    "method": "not_found"
+    "feed_url": "https://www.installatie.nl/feed/",
+    "method": "html_link_tag"
   },
   "https://www.warmtepompen.info/": {
     "feed_url": null,
@@ -88,8 +88,8 @@
     "method": "not_found"
   },
   "https://www.revistadofrio.com.br/": {
-    "feed_url": null,
-    "method": "not_found"
+    "feed_url": "https://revistadofrio.com.br/feed/",
+    "method": "html_link_tag"
   },
   "https://www.refriamericas.com/": {
     "feed_url": null,

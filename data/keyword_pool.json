@@ -2345,8 +2345,8 @@
     "product_category": "both",
     "content_format": "blog",
     "first_seen": "2026-07-28",
-    "last_seen": "2026-12-20",
-    "times_seen": 28,
+    "last_seen": "2026-12-21",
+    "times_seen": 35,
     "sample_title": "Resumindo essa copa",
     "sample_link": "https://www.reddit.com/r/brasil/comments/1v1ahuv/resumindo_essa_copa/",
     "keyword_validated": false
@@ -13869,6 +13869,90 @@
     "times_seen": 1,
     "sample_title": "HVAC zoning helps improve cooling efficiency",
     "sample_link": "https://refrigerationandaircon.co.za/hvac-zoning-helps-improve-cooling-efficiency/",
+    "keyword_validated": false
+  },
+  "benefits of r290 refrigerant in geothermal heat pumps": {
+    "keyword": "benefits of R290 refrigerant in geothermal heat pumps",
+    "region": "europe",
+    "product_category": "heat_pump",
+    "content_format": "blog",
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "times_seen": 1,
+    "sample_title": "Ecoforest lanza la primera bomba de calor geotérmica de 25 kW con R290",
+    "sample_link": "https://www.caloryfrio.com/energias-renovables/geotermia/ecoforest-ecogeo-4-25-pro-bomba-calor-geotermica-25-kw-r290-instalacion-interior.html",
+    "keyword_validated": false
+  },
+  "hvac system balancing and water quality maintenance": {
+    "keyword": "hvac system balancing and water quality maintenance",
+    "region": "europe",
+    "product_category": "both",
+    "content_format": "buyer_faq",
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "times_seen": 1,
+    "sample_title": "Soluciones Watts para aplicaciones de climatización",
+    "sample_link": "https://www.climanoticias.com/texto-diario/mostrar/6133575/soluciones-watts-aplicaciones-climatizacion",
+    "keyword_validated": false
+  },
+  "latest heat pump regulations and installation requirements europe 2026": {
+    "keyword": "latest heat pump regulations and installation requirements Europe 2026",
+    "region": "europe",
+    "product_category": "heat_pump",
+    "content_format": "blog",
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "times_seen": 1,
+    "sample_title": "Speel de Installatie.nl 2026 Quiz",
+    "sample_link": "https://www.installatie.nl/nieuws/speel-de-installatie-nl-2006-quiz/",
+    "keyword_validated": false
+  },
+  "why homeowners hesitate to switch from gas boiler to heat pump": {
+    "keyword": "why homeowners hesitate to switch from gas boiler to heat pump",
+    "region": "europe",
+    "product_category": "heat_pump",
+    "content_format": "buyer_faq",
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "times_seen": 1,
+    "sample_title": "Cv-ketel bezitter twijfelt (nog) over warmtepomp",
+    "sample_link": "https://www.installatie.nl/nieuws/cv-ketel-bezitter-twijfelt-nog-over-warmtepomp/",
+    "keyword_validated": false
+  },
+  "hvac market trends and installation reports 2026": {
+    "keyword": "HVAC market trends and installation reports 2026",
+    "region": "europe",
+    "product_category": "both",
+    "content_format": "whitepaper",
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "times_seen": 1,
+    "sample_title": "Rapporten installatiebranche op een rij",
+    "sample_link": "https://www.installatie.nl/nieuws/rapporten-over-installatiebranche-op-een-rij/",
+    "keyword_validated": false
+  },
+  "how to export hvac products to eu under free trade agreements": {
+    "keyword": "how to export HVAC products to EU under free trade agreements",
+    "region": "europe",
+    "product_category": "both",
+    "content_format": "blog",
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "times_seen": 1,
+    "sample_title": "India-EU FTA: 90.7% of Indian exports to get immediate zero-duty access to European markets",
+    "sample_link": "https://www.reddit.com/r/india/comments/1ymdjd3/indiaeu_fta_907_of_indian_exports_to_get/",
+    "keyword_validated": false
+  },
+  "how to optimize solar integration with hvac systems": {
+    "keyword": "how to optimize solar integration with HVAC systems",
+    "region": "asia",
+    "product_category": "both",
+    "content_format": "buyer_faq",
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "times_seen": 1,
+    "sample_title": "India halts subsidised rooftop solar applications after reaching target",
+    "sample_link": "https://www.reddit.com/r/india/comments/1ynvpu4/india_halts_subsidised_rooftop_solar_applications/",
     "keyword_validated": false
   }
 }
