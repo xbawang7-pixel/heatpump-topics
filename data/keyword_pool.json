@@ -13954,5 +13954,77 @@
     "sample_title": "India halts subsidised rooftop solar applications after reaching target",
     "sample_link": "https://www.reddit.com/r/india/comments/1ynvpu4/india_halts_subsidised_rooftop_solar_applications/",
     "keyword_validated": false
+  },
+  "heat pump solutions for data center waste heat recovery": {
+    "keyword": "heat pump solutions for data center waste heat recovery",
+    "region": "europe",
+    "product_category": "heat_pump",
+    "content_format": "whitepaper",
+    "first_seen": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "times_seen": 1,
+    "sample_title": "Turning waste heat into an energy system asset: EHPA’s position on data centres",
+    "sample_link": "https://ehpa.org/news-and-resources/position-papers/turning-waste-heat-into-an-energy-system-asset-ehpas-position-on-data-centres/",
+    "keyword_validated": false
+  },
+  "energy efficient air conditioner with heating function in winter": {
+    "keyword": "energy efficient air conditioner with heating function in winter",
+    "region": "europe",
+    "product_category": "air_conditioner",
+    "content_format": "blog",
+    "first_seen": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "times_seen": 1,
+    "sample_title": "Bosch recuerda que el aire acondicionado con bomba de calor calienta en invierno",
+    "sample_link": "https://www.caloryfrio.com/aire-acondicionado/aire-acondicionado-domestico/bosch-aire-acondicionado-bomba-calor-tambien-calentar-hogar-invierno.html",
+    "keyword_validated": false
+  },
+  "cost benefits of using air conditioner for heating vs traditional heating": {
+    "keyword": "cost benefits of using air conditioner for heating vs traditional heating",
+    "region": "europe",
+    "product_category": "air_conditioner",
+    "content_format": "comparison",
+    "first_seen": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "times_seen": 1,
+    "sample_title": "El 38,4 % de los usuarios de aire acondicionado utiliza su equipo en invierno como calefacción",
+    "sample_link": "https://www.climanoticias.com/texto-diario/mostrar/6135285/384-usuarios-aire-acondicionado-utiliza-equipo-invierno-como-calefaccion",
+    "keyword_validated": false
+  },
+  "commercial rooftop hvac unit with advanced heating options": {
+    "keyword": "commercial rooftop hvac unit with advanced heating options",
+    "region": "global",
+    "product_category": "air_conditioner",
+    "content_format": "buyer_faq",
+    "first_seen": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "times_seen": 1,
+    "sample_title": "Valent Expands Rooftop Unit Heating and Exhaust Options",
+    "sample_link": "https://www.achrnews.com/articles/167122-valent-expands-rooftop-unit-heating-and-exhaust-options",
+    "keyword_validated": false
+  },
+  "affordable and reliable hvac equipment for commercial projects": {
+    "keyword": "affordable and reliable hvac equipment for commercial projects",
+    "region": "global",
+    "product_category": "both",
+    "content_format": "buyer_faq",
+    "first_seen": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "times_seen": 1,
+    "sample_title": "Bosch Introduces HVAC Product Line for the Budget-Conscious",
+    "sample_link": "https://www.achrnews.com/articles/167128-bosch-introduces-hvac-product-line-for-the-budget-conscious",
+    "keyword_validated": false
+  },
+  "improving hvac installation quality amid industry labor shortages": {
+    "keyword": "improving HVAC installation quality amid industry labor shortages",
+    "region": "global",
+    "product_category": "both",
+    "content_format": "blog",
+    "first_seen": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "times_seen": 1,
+    "sample_title": "HVAC Technician Shortage Could Reach 89,000 by 2030",
+    "sample_link": "https://www.achrnews.com/articles/167126-hvac-technician-shortage-could-reach-89-000-by-2030",
+    "keyword_validated": false
   }
 }
