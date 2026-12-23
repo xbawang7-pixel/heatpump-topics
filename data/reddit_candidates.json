@@ -1,1 +1,662 @@
-[]
+[
+  {
+    "id": "aea4c63580871706",
+    "title": "Temp propane vs heat pump",
+    "link": "https://www.reddit.com/r/HeatPump/comments/1ymmwos/temp_propane_vs_heat_pump/",
+    "summary": "So I'm wondering where I should have it set that the heat pump cuts out and the propane furnace kicks in.  I work for a large propane company and get a heavy discount on my propane.  Had a heat pump put in today to replace an 27 year old AC unit that was needing replacement.  I have it currently set that if the outside temp is 2 c (35F) or below that it switches to propane.  I live an hour north o",
+    "source_type": "reddit",
+    "source_name": "r/heatpump",
+    "region": null,
+    "engagement": {
+      "score": 2,
+      "comments": 0
+    },
+    "published": "2026-12-16T22:45:20.000Z",
+    "summary_cn": "探讨热泵与丙烷炉双燃料系统切换温度设定的技术问题，涉及能源成本优化与设备配合的实际案例。"
+  },
+  {
+    "id": "db106b72fa3ca93c",
+    "title": "Is anyone else running a Solius system",
+    "link": "https://www.reddit.com/r/HeatPump/comments/1y6bimk/is_anyone_else_running_a_solius_system/",
+    "summary": "We have a Solius probox 9 and  hygenio 330 L accumulator. This supplies our sanitary hot water and radiators. Are there others out there running such a setup?",
+    "source_type": "reddit",
+    "source_name": "r/heatpump",
+    "region": null,
+    "engagement": {
+      "score": 0,
+      "comments": 0
+    },
+    "published": "2026-11-26T20:52:52.000Z",
+    "summary_cn": "询问Solius系统与蓄热水箱的配套使用情况，涉及供暖与热水系统的实地安装与用户体验。"
+  },
+  {
+    "id": "b3e73e4a0b53d484",
+    "title": "Emergency heat connection from Nest Gen 4 with Gree heat pump.",
+    "link": "https://www.reddit.com/r/HeatPump/comments/1yir3ht/emergency_heat_connection_from_nest_gen_4_with/",
+    "summary": "I recently had a Gree heat pump with a fxa60c32ah coil unit installed.  I was look at the wiring tonight and I do not believe that the contractor hooked up the emergency heat terminal (\\*) in the Nest to anything in the coil unit or the furnace.  My question is do I wire the Emergency (\\*) connection directly to the W1 wire on my furnace along with the wire that is already running from the coil un",
+    "source_type": "reddit",
+    "source_name": "r/heatpump",
+    "region": null,
+    "engagement": {
+      "score": 1,
+      "comments": 0
+    },
+    "published": "2026-12-12T00:42:56.000Z",
+    "summary_cn": "涉及Nest温控器与Gree热泵联动时的应急供暖接线问题，属于典型的安装技术细节与兼容性排查。"
+  },
+  {
+    "id": "3aa2f6cfe245b663",
+    "title": "Genvex Preheat 500",
+    "link": "https://www.reddit.com/r/HeatPump/comments/1y896bv/genvex_preheat_500/",
+    "summary": "Help a newbie with a Genvex Preheat 500 /\n\nI'm running a Genvex Preheat 500 with a heat source from a chimney. Heating with the chimney is only possilbe part time. The Genvex 500 runs a integrated heat pump (compressor) and should supply the fresh air with heat from that pump.\n\nVia the Display/Interface (Optima 301) I've been checking the settings, also been looking into the left side of the heatp",
+    "source_type": "reddit",
+    "source_name": "r/heatpump",
+    "region": null,
+    "engagement": {
+      "score": 1,
+      "comments": 0
+    },
+    "published": "2026-11-29T07:53:38.000Z",
+    "summary_cn": "讨论Genvex Preheat 500集成热源系统在烟道热回收应用中的调试问题，具备较高的技术参考性。"
+  },
+  {
+    "id": "7a1c62782dd014f6",
+    "title": "How to stop loud noise from HVAC heat pump liquid line",
+    "link": "https://www.reddit.com/r/HeatPump/comments/1xsjc1b/how_to_stop_loud_noise_from_hvac_heat_pump_liquid/",
+    "summary": "I was troubleshooting my HVAC since it started making a loud noise only in heat mode. I checked inside and cleaned a bit, but then realized the noise is coming from the liquid line near the evaporator where it connects with a brass nut. If I apply a light pressure towards the HVAC unit, the noise stops completely. What’s the best way to fix this issue? Thanks in advance. ",
+    "source_type": "reddit",
+    "source_name": "r/heatpump",
+    "region": null,
+    "engagement": {
+      "score": 2,
+      "comments": 0
+    },
+    "published": "2026-11-10T10:17:28.000Z",
+    "summary_cn": "针对热泵供热模式下管路异常噪音的故障排查，涉及冷媒液管与蒸发器的具体技术细节。"
+  },
+  {
+    "id": "74205cad4004ce4d",
+    "title": "Mitsubishi heat pump drawing 300W at idle when its 50F outside",
+    "link": "https://www.reddit.com/r/HeatPump/comments/1xrj2x9/mitsubishi_heat_pump_drawing_300w_at_idle_when/",
+    "summary": "Hey guys, I just got a heat pump installed last week and I hooked one of my Emporia power monitor clamps on the 240vac circuit to see how much power this system will draw over time. I am noticing so far, that there is a baseline power draw of 300w at all times at the heat pump, when nothing is actually running. This seems high, it is going to cost \\~400$ a year to just have the heat pump stand by ",
+    "source_type": "reddit",
+    "source_name": "r/heatpump",
+    "region": null,
+    "engagement": {
+      "score": 2,
+      "comments": 0
+    },
+    "published": "2026-11-09T05:09:53.000Z",
+    "summary_cn": "监测三菱热泵在环境温度50°F时的待机功率消耗，属于针对设备运行参数的深度测量分析。"
+  },
+  {
+    "id": "01d23856d5e0dbcd",
+    "title": "Rate my plan, AC for heating in small 30's appt",
+    "link": "https://www.reddit.com/r/HeatPump/comments/1xgu151/rate_my_plan_ac_for_heating_in_small_30s_appt/",
+    "summary": "(Hope english is okay)\n\n* 48 m2 appt in The Netherlands.\n* built 1930's\n* No isolation, double brick wall\n* double glass from 1989. Old. At some point these might be changed, no plans currently.\n* Underneath, and on both sides, are neighbours that passively heats our place\n* Back outer wall is almost no wall, its almost entirely balcony doors (3 of them!). Front outer wall is 30% windows. So in to",
+    "source_type": "reddit",
+    "source_name": "r/heatpump",
+    "region": null,
+    "engagement": {
+      "score": 1,
+      "comments": 0
+    },
+    "published": "2026-10-27T14:28:01.000Z",
+    "summary_cn": "针对荷兰老式公寓采用空调（热泵）采暖的可行性评估，涉及建筑能耗与系统选型的真实决策逻辑。"
+  },
+  {
+    "id": "076dba17fab95f72",
+    "title": "Cold climate at 7,000 ft altitude advice requested.",
+    "link": "https://www.reddit.com/r/HeatPump/comments/1x5vc5m/cold_climate_at_7000_ft_altitude_advice_requested/",
+    "summary": "We have a 2400 square-foot home that is 23 years old and was constructed with in floor hydronic heating. We previously had a Propane boiler that serve the hydronic system and supplied domestic hot water. We have supplemental heat with an efficient wood stove upstairs . We really don’t need air-conditioning so that is not an issue. We live at 7000 feet elevation in the Sierra’s. Our boiler just gav",
+    "source_type": "reddit",
+    "source_name": "r/heatpump",
+    "region": null,
+    "engagement": {
+      "score": 1,
+      "comments": 0
+    },
+    "published": "2026-10-14T16:09:33.000Z",
+    "summary_cn": "探讨高海拔地区水地暖系统从丙烷锅炉转型为热泵的技术方案，涵盖安装环境与设备适配性考虑。"
+  },
+  {
+    "id": "1fcbcacea4c2d036",
+    "title": "Conflicting information about efficacy of heat pump for my home. Would love to get some advice.",
+    "link": "https://www.reddit.com/r/HeatPump/comments/1x5v8db/conflicting_information_about_efficacy_of_heat/",
+    "summary": "We have a 2400 square-foot home that is 23 years old and was constructed with in floor hydronic heating. We previously had a Propane boiler that serve the hydronic system and supplied domestic hot water. We have supplemental heat with an efficient wood stove upstairs . We really don’t need air-conditioning so that is not an issue. We live at 7000 feet elevation in the Sierra’s. Our boiler just gav",
+    "source_type": "reddit",
+    "source_name": "r/heatpump",
+    "region": null,
+    "engagement": {
+      "score": 1,
+      "comments": 0
+    },
+    "published": "2026-10-14T16:05:43.000Z",
+    "summary_cn": "针对家庭水地暖系统是否适合换装热泵的对比分析，探讨了不同采暖方案的优劣与技术可行性。"
+  },
+  {
+    "id": "5f2244bba1095f5e",
+    "title": "Heat pump",
+    "link": "https://www.reddit.com/r/HeatPump/comments/1x4btr5/heat_pump/",
+    "summary": "I would appreciate some advice regarding my plans to install a heat pump in my house, particularly concerning the power output I will need.  \n**House details:**  \nTotal area: approximately 180 m².  \nLower floor: 70 m², semi-basement and a separate apartment. It is currently unoccupied and will probably remain unused for another 7–10 years.  \nUpper residence: 2 floors × 55 m² = 110 m², with an inte",
+    "source_type": "reddit",
+    "source_name": "r/heatpump",
+    "region": null,
+    "engagement": {
+      "score": 1,
+      "comments": 0
+    },
+    "published": "2026-10-12T19:44:07.000Z",
+    "summary_cn": "针对180平米住宅的热泵选型与热功率需求计算，属于典型的售前技术咨询与方案规划需求。"
+  },
+  {
+    "id": "1597cb00b85ee991",
+    "title": "Electric furnace vs heat pump",
+    "link": "https://www.reddit.com/r/HeatPump/comments/1x2rfu8/electric_furnace_vs_heat_pump/",
+    "summary": "My parents have a 50 year old house that's still running the original electric furnace. It's a rural property with no access to natural gas nor do they have any appetite to install propane heating, so primary heating is going to be electric regardless. They live in a frigid climate where the average low temperature in winter months is below -20 Celsius, with -30 happening maybe a couple of weeks a",
+    "source_type": "reddit",
+    "source_name": "r/heatpump",
+    "region": null,
+    "engagement": {
+      "score": 4,
+      "comments": 0
+    },
+    "published": "2026-10-10T22:06:52.000Z",
+    "summary_cn": "探讨农村老房从电炉改造为热泵的可行性，涉及成本与技术路径的权衡对比。"
+  },
+  {
+    "id": "07b39b6bbab2d848",
+    "title": "MXZ-3C30NAHZ4 paired with PAA-A30AA1",
+    "link": "https://www.reddit.com/r/HeatPump/comments/1wxolby/mxz3c30nahz4_paired_with_paaa30aa1/",
+    "summary": "MXZ-3C30NAHZ4 paired with PAA-A30AA1  \n Are these compatible or should the indoor unit  be PAA-A24AA1?",
+    "source_type": "reddit",
+    "source_name": "r/heatpump",
+    "region": null,
+    "engagement": {
+      "score": 1,
+      "comments": 0
+    },
+    "published": "2026-10-04T19:42:00.000Z",
+    "summary_cn": "针对三菱多联机室外机与空气处理机组的匹配兼容性问题，属于专业的安装与选型技术咨询。"
+  },
+  {
+    "id": "197364091141faf1",
+    "title": "Heat pump question.",
+    "link": "https://www.reddit.com/r/HeatPump/comments/1wm1r2q/heat_pump_question/",
+    "summary": "We have existing oil heat with ductwork. We have central AC. In a 2 level townhouse in the Hudson Valley. The oil tank is over 30 years old and due to location cannot be replaced easily. Burner is almost 20 years old. AC is about 10 years old. We have new windows and new insulation. Thinking of going with a cold climate heat pump to tie into existing ductwork and remove oil tank. Wondering if anyo",
+    "source_type": "reddit",
+    "source_name": "r/heatpump",
+    "region": null,
+    "engagement": {
+      "score": 1,
+      "comments": 0
+    },
+    "published": "2026-09-21T03:42:00.000Z",
+    "summary_cn": "探讨旧油暖系统改造为热泵的可行方案，针对受限安装环境下的设备更换与节能改造建议。"
+  },
+  {
+    "id": "59f3c5a615ffdf3c",
+    "title": "Bosch Ultra IDS Heat Pump - Hail Protection",
+    "link": "https://www.reddit.com/r/HeatPump/comments/1wlgwuq/bosch_ultra_ids_heat_pump_hail_protection/",
+    "summary": "After having my heat pump installed, it struck me that the grills aren't louvered and the fins are exposed.    We get several hail storms each year where I live and I'm just seeing how poorly protected from hail the unit will be.   It didn't even cross my mind to consider that when the Bosch was proposed by my contractor.    I contacted Bosch support which said it should be fine in small hail stor",
+    "source_type": "reddit",
+    "source_name": "r/heatpump",
+    "region": null,
+    "engagement": {
+      "score": 1,
+      "comments": 0
+    },
+    "published": "2026-09-20T13:19:22.000Z",
+    "summary_cn": "讨论博世热泵室外机防冰雹保护措施，涉及产品设计缺陷与现场防护的实际工程经验。"
+  },
+  {
+    "id": "5868e318c2979a78",
+    "title": "The Whalen Company Heat Pump Solid State Safety Control Board Troublesho...",
+    "link": "https://www.reddit.com/r/HeatPump/comments/1wdpys4/the_whalen_company_heat_pump_solid_state_safety/",
+    "summary": "",
+    "source_type": "reddit",
+    "source_name": "r/heatpump",
+    "region": null,
+    "engagement": {
+      "score": 1,
+      "comments": 0
+    },
+    "published": "2026-09-11T19:21:11.000Z",
+    "summary_cn": "关于Whalen公司热泵安全控制板故障的咨询，属于设备硬件层面的故障诊断与维修信息。"
+  },
+  {
+    "id": "2a5cc2ef57e35fcc",
+    "title": "Geospring hpwh, brushing sound when compressor running",
+    "link": "https://www.reddit.com/r/HeatPump/comments/1waegoo/geospring_hpwh_brushing_sound_when_compressor/",
+    "summary": "I got the geospring 80-gal hpwh installed about a month ago. For my house it runs about once a day, so i don't usually hear it much. Today I just happen to notice the brushing sound while the compressor is running and not sure what is causing it. When recording this, my phone is a few inches away from the top. I don't remember hearing it on initial installation.\n\nI will send this to the plumber wh",
+    "source_type": "reddit",
+    "source_name": "r/heatpump",
+    "region": null,
+    "engagement": {
+      "score": 2,
+      "comments": 0
+    },
+    "published": "2026-09-08T04:37:51.000Z",
+    "summary_cn": "排查热泵热水器压缩机运行时的异响问题，涉及设备日常维护与异常诊断技术。"
+  },
+  {
+    "id": "a0824f9562e1ee19",
+    "title": "Oil leak???",
+    "link": "https://www.reddit.com/r/HeatPump/comments/1w829cq/oil_leak/",
+    "summary": "Hope this question is appropriate.  Today while trimming bushes I noticed a small amount of oil on the pad under the unit. The unit is not making weird noises  and is cooling the house ok. FYI am in the US midwest,  its been extremely hot and humid for the last week. \n\nIs this something to worry about... and worth paying $150 service call fee?",
+    "source_type": "reddit",
+    "source_name": "r/heatpump",
+    "region": null,
+    "engagement": {
+      "score": 1,
+      "comments": 0
+    },
+    "published": "2026-09-05T14:29:35.000Z",
+    "summary_cn": "讨论热泵室外机下方出现疑似冷冻油迹象的故障判断，涉及冷媒泄漏的早期诊断。"
+  },
+  {
+    "id": "688149e94ff66b62",
+    "title": "Québec Vair central heat pump: $10,347 installed, is that a good price?",
+    "link": "https://www.reddit.com/r/HeatPump/comments/1w5u52u/qu%C3%A9bec_vair_central_heat_pump_10347_installed_is/",
+    "summary": "Je suis en train de remplacer ma thermopompe centrale dans ma maison à Côte-Saint-Luc et j’aimerais avoir vos avis avant de signer.\n\nJ’ai reçu une soumission de Chauffage Climatisation Duhamel pour une thermopompe Québec Vair, modèle QVCOND24/36K (R32), 2-3 tonnes.\n\nVoici les détails \n\nPrix de la thermopompe : 9 000 $\n\nInstallation centrale complète : incluse\n\nRetrait de l’ancien système : inclus\n",
+    "source_type": "reddit",
+    "source_name": "r/heatpump",
+    "region": null,
+    "engagement": {
+      "score": 1,
+      "comments": 0
+    },
+    "published": "2026-09-03T01:58:10.000Z",
+    "summary_cn": "加拿大用户询问中央热泵安装报价合理性，属于设备采买决策与市场价格评估参考。"
+  },
+  {
+    "id": "896a6961f6354857",
+    "title": "Is anyone Using CoolCloud?",
+    "link": "https://www.reddit.com/r/HeatPump/comments/1w3ff3y/is_anyone_using_coolcloud/",
+    "summary": "[CoolCloud HVAC 2.0](https://apps.apple.com/ca/app/coolcloud-hvac-2-0/id6463789952) is an app that can be used with Goodman, Amana, and Daikin HVAC equipment to fine tune the settings like the Control Algorithm (Run Time or Rate of Change) for a furnace. Curious if others have used it and what you have learned?",
+    "source_type": "reddit",
+    "source_name": "r/heatpump",
+    "region": null,
+    "engagement": {
+      "score": 1,
+      "comments": 0
+    },
+    "published": "2026-08-31T14:27:36.000Z",
+    "summary_cn": "关于CoolCloud空调调试App的使用反馈，涉及数字化工具在暖通设备维护中的应用。"
+  },
+  {
+    "id": "86ee04ab3b25ae24",
+    "title": "HELP WITH FURNACE",
+    "link": "https://www.reddit.com/r/hvacadvice/comments/1ynvsqx/help_with_furnace/",
+    "summary": "HEAT PUMP- it’s not snowing - frosted over - is this something where I should turn it off for a few hours and let it defrost? Or call a technician immediately?? Thanks!",
+    "source_type": "reddit",
+    "source_name": "r/hvacadvice",
+    "region": null,
+    "engagement": {
+      "score": 751,
+      "comments": 0
+    },
+    "published": "2026-12-18T13:42:12.000Z",
+    "summary_cn": "针对热泵结霜运行问题的操作建议，区分了正常化霜过程与设备故障判断。"
+  },
+  {
+    "id": "69ea1575c95685b9",
+    "title": "House not warming up even though thermostat is set correctly. Blocked furnace access",
+    "link": "https://www.reddit.com/r/hvacadvice/comments/1ypvouo/house_not_warming_up_even_though_thermostat_is/",
+    "summary": "***An HVAC technician has already been contacted and is scheduled to come check it out, we’re just looking for some troubleshooting advice before then.***\n\n*screenshots of home inspection report in the comments*\n\nWe always have our thermostat set to 68 degrees, but since returning home 2 days ago after 6 days away, the house has been around 58-60 despite the thermostat setting still saying 68 or a",
+    "source_type": "reddit",
+    "source_name": "r/hvacadvice",
+    "region": null,
+    "engagement": {
+      "score": 145,
+      "comments": 0
+    },
+    "published": "2026-12-21T02:32:10.000Z",
+    "summary_cn": "排查供暖不足且Furnace检修口被阻挡的问题，涉及系统通风与安装规范的初步诊断。"
+  },
+  {
+    "id": "3f0f05697fb5ba54",
+    "title": "Could this filter have cooked my furnace?",
+    "link": "https://www.reddit.com/r/hvacadvice/comments/1ymab0n/could_this_filter_have_cooked_my_furnace/",
+    "summary": "Had some burnt smelling plastic smell coming from my floor vents, inspected the lower blower unit and the furnace wiring/PLC and saw nothing suspect (no strong odur down there either).   \n  \nCould this filter have restricted airflow enough to the point of causing some damage up stream somewhere? To my variable speed blower maybe?",
+    "source_type": "reddit",
+    "source_name": "r/hvacadvice",
+    "region": null,
+    "engagement": {
+      "score": 126,
+      "comments": 0
+    },
+    "published": "2026-12-16T14:01:02.000Z",
+    "summary_cn": "分析滤网过脏是否导致设备电机受损或电路过热，涉及设备维护习惯与系统安全保护逻辑。"
+  },
+  {
+    "id": "451f591185a7c8b3",
+    "title": "New boiler installation has a piece of metal thay vibrates with a high frequency",
+    "link": "https://www.reddit.com/r/hvacadvice/comments/1yousus/new_boiler_installation_has_a_piece_of_metal_thay/",
+    "summary": "Hi everyone, like the title says we had a new boiler installed after ours died. While it seems to be working well there is a piece of metal near the oil filter that vibrates with a really annoying high frequency when the boiler is on. There is also a decently loud hum in general throughout the house when it's on. I'm not sure if the hum is just something we need to get used to but the metal piece ",
+    "source_type": "reddit",
+    "source_name": "r/hvacadvice",
+    "region": null,
+    "engagement": {
+      "score": 75,
+      "comments": 0
+    },
+    "published": "2026-12-19T18:50:53.000Z",
+    "summary_cn": "新装锅炉出现金属振动异响的案例，涉及安装细节、共振排查与工程验收问题。"
+  },
+  {
+    "id": "beae2fc4b5e7cb9d",
+    "title": "Why is this in my duct work?",
+    "link": "https://www.reddit.com/r/hvacadvice/comments/1yn78jl/why_is_this_in_my_duct_work/",
+    "summary": "Old home, worried about asbestos then took a picture and found this in my ductwork? Why is it there? It seems to be perfectly lined with the ductwork and there’s no way it’s just something that slid in",
+    "source_type": "reddit",
+    "source_name": "r/hvacadvice",
+    "region": null,
+    "engagement": {
+      "score": 46,
+      "comments": 0
+    },
+    "published": "2026-12-17T16:44:43.000Z",
+    "summary_cn": "老房管道内出现不明衬垫材料的鉴定咨询，涉及暖通管道施工材料与隔热防火规范。"
+  },
+  {
+    "id": "b24602d17160a9a4",
+    "title": "What do I do?",
+    "link": "https://www.reddit.com/r/hvacadvice/comments/1ypxnih/what_do_i_do/",
+    "summary": "Just got back into town. What’s wrong and what should I do?\n\nUPDATE: Bad control board ",
+    "source_type": "reddit",
+    "source_name": "r/hvacadvice",
+    "region": null,
+    "engagement": {
+      "score": 33,
+      "comments": 0
+    },
+    "published": "2026-12-21T04:17:38.000Z",
+    "summary_cn": "设备故障后询问如何处理并更新为控制板故障，属于典型的突发硬件失效分析与维修流程。"
+  },
+  {
+    "id": "7269f194091eabb2",
+    "title": "Does a 2 stage furnace really improve comfort all that much?",
+    "link": "https://www.reddit.com/r/hvacadvice/comments/1yoaou6/does_a_2_stage_furnace_really_improve_comfort_all/",
+    "summary": "We have a \\~2900 square foot colonial in need of a new natural gas furnace.  I'm currently on the fence between getting a 2 stage Goodman (96% efficiency) or just sticking with a single stage.  Any thoughts or experiences?  We plan to be in this house for a while, so I'm trying to avoid having to purchase high-cost replacement parts after the warranty expires.  It looks like the single stage Goodm",
+    "source_type": "reddit",
+    "source_name": "r/hvacadvice",
+    "region": null,
+    "engagement": {
+      "score": 29,
+      "comments": 0
+    },
+    "published": "2026-12-19T00:32:57.000Z",
+    "summary_cn": "讨论双级炉相比单级炉在舒适度方面的实际改善，涉及系统选型配置与使用感受的决策对比。"
+  },
+  {
+    "id": "cc324a9a48df44bd",
+    "title": "What is wrong?",
+    "link": "https://www.reddit.com/r/hvacadvice/comments/1yqn2ba/what_is_wrong/",
+    "summary": "The hvac guys came out and fixed the furnace and recommended this thermostat. I’m replacing a very old one. Took pictures of the old wiring and followed instructions on how to wire in new thermostat, still heat will not turn on??? Is there something I did wrong? Help!! ",
+    "source_type": "reddit",
+    "source_name": "r/hvacadvice",
+    "region": null,
+    "engagement": {
+      "score": 24,
+      "comments": 0
+    },
+    "published": "2026-12-22T00:56:26.000Z",
+    "summary_cn": "讨论更换旧温控器后系统运行异常，涉及接线规则与设备兼容性排查。"
+  },
+  {
+    "id": "278f38151a0c270a",
+    "title": "New Rheem furnace leaning backward, installer said it was the floor",
+    "link": "https://www.reddit.com/r/hvacadvice/comments/1ypsaes/new_rheem_furnace_leaning_backward_installer_said/",
+    "summary": "I'm reading that backward lean isn't great because the drains are on the front. It's leaning about 3/4\" from the bottom to the top. Math actually says that's a little less than 1 deg lean.  \n  \nIf this is ok I'm fine with leaving it but I'm reading it could cause standing water and slime to grow. I pointed it out while they were installing and they said it was the floor.   \n  \nUpdate: they came ba",
+    "source_type": "reddit",
+    "source_name": "r/hvacadvice",
+    "region": null,
+    "engagement": {
+      "score": 24,
+      "comments": 0
+    },
+    "published": "2026-12-20T23:40:05.000Z",
+    "summary_cn": "讨论新装锅炉安装倾斜度问题及排水风险，涉及施工安装标准与验收规范。"
+  },
+  {
+    "id": "f7c974d685f1c1f2",
+    "title": "Furnace doesn't ignite",
+    "link": "https://www.reddit.com/r/hvacadvice/comments/1yot38o/furnace_doesnt_ignite/",
+    "summary": "What is problem here? How can I fix it myself? Yesterday was working fine",
+    "source_type": "reddit",
+    "source_name": "r/hvacadvice",
+    "region": null,
+    "engagement": {
+      "score": 23,
+      "comments": 0
+    },
+    "published": "2026-12-19T17:35:24.000Z",
+    "summary_cn": "关于炉具点火失败的故障咨询，涉及燃烧控制系统与点火器的排查维修。"
+  },
+  {
+    "id": "44e27a552e151674",
+    "title": "Gas leak, need new valve?",
+    "link": "https://www.reddit.com/r/hvacadvice/comments/1ympfdd/gas_leak_need_new_valve/",
+    "summary": "Wanted a second opinion to confirm, during our winter tune up, our technician found a leak at the valve. Is this serious and warrant replacing the whole valve by the furnace? This along with replacing a capacitor will cost me 1.2k",
+    "source_type": "reddit",
+    "source_name": "r/hvacadvice",
+    "region": null,
+    "engagement": {
+      "score": 20,
+      "comments": 0
+    },
+    "published": "2026-12-17T00:40:34.000Z",
+    "summary_cn": "讨论燃气阀泄漏处理方案，涉及安全维修等级与部件更换决策的技术评估。"
+  },
+  {
+    "id": "c35b187df0572e37",
+    "title": "Update: Bluetooth HVAC, The Inspection, and My Final Product",
+    "link": "https://www.reddit.com/r/hvacadvice/comments/1ymo2us/update_bluetooth_hvac_the_inspection_and_my_final/",
+    "summary": "First Pic: 2021 Inspection Report - 2nd Pic: How I found it this weekend. - 3rd Pic - Current state of affairs.\n\nHey all. For those who saw my first post, you’ll remember that I found my crawlspace ductwork to be completely unattached after 5 years of living in this home. This essentially left my living room unheated. TL;DR: of the two ducts, one was never attached, and one was hastily/poorly/inco",
+    "source_type": "reddit",
+    "source_name": "r/hvacadvice",
+    "region": null,
+    "engagement": {
+      "score": 20,
+      "comments": 0
+    },
+    "published": "2026-12-16T23:39:45.000Z",
+    "summary_cn": "爬行空间管道改造的技术细节更新，涉及空气质量维护与防潮施工规范。"
+  },
+  {
+    "id": "4fc06cb7e2c01e53",
+    "title": "Can HVAC fumes selectively make someone sick?",
+    "link": "https://www.reddit.com/r/hvacadvice/comments/1yphiic/can_hvac_fumes_selectively_make_someone_sick/",
+    "summary": "We had a massive hole spring a leak in our refrigerant coils and it filled the whole house with refrigerant fog. We left the house and aired it out, got the coils replaced, and HVAC guy said there are no more leaks. Now, when the heater comes on, my wife immediately feels sick. She feels heat spread through her body, jittery, nauseous, and her throat feels warm and dry. But no one else feels any s",
+    "source_type": "reddit",
+    "source_name": "r/hvacadvice",
+    "region": null,
+    "engagement": {
+      "score": 19,
+      "comments": 0
+    },
+    "published": "2026-12-20T15:38:10.000Z",
+    "summary_cn": "冷媒泄漏导致室内空气质量问题的讨论，涉及冷媒化学属性与系统维修后的室内环境评估。"
+  },
+  {
+    "id": "ef7f98df098e9c95",
+    "title": "Split System Air-cond. Warning!",
+    "link": "https://www.reddit.com/r/AirConditioners/comments/1yp6w2b/split_system_aircond_warning/",
+    "summary": "Today I learned that turning off your split system air-conditioner at the meter box to save parasitic electrical draw ($5 to $25 per year) has hidden dangers.\n\nThe compressor has a small heating element to stop refrigerant condensing into a liquid and migrating down into the compressor motor sump oil. If you turn the meter box power back on, you need to do it 12 hours before running the system. Th",
+    "source_type": "reddit",
+    "source_name": "r/AirConditioners",
+    "region": null,
+    "engagement": {
+      "score": 2,
+      "comments": 0
+    },
+    "published": "2026-12-20T05:11:41.000Z",
+    "summary_cn": "讨论频繁断电对空调压缩机加热带的影响，涉及设备停机保护逻辑的技术警告。"
+  },
+  {
+    "id": "6185f4c54d4fd77d",
+    "title": "Do not buy Costway mini split",
+    "link": "https://www.reddit.com/r/AirConditioners/comments/1yi1p7j/do_not_buy_costway_mini_split/",
+    "summary": "Going on day 6 of dealing with what has honestly been the worst customer service experience I have ever encountered.  \nAs you can see in the picture, my outdoor unit has been completely frozen up. The system was professionally installed and is rated to operate down to -5°F, yet the temperatures here have only dropped to around 20°F. There is absolutely no reason I should be dealing with an issue l",
+    "source_type": "reddit",
+    "source_name": "r/AirConditioners",
+    "region": null,
+    "engagement": {
+      "score": 0,
+      "comments": 0
+    },
+    "published": "2026-12-11T03:37:29.000Z",
+    "summary_cn": "对特定品牌冷暖一体机除霜故障的差评，涉及产品性能评估与售后服务体验。"
+  },
+  {
+    "id": "08ef5471d3892d2e",
+    "title": "I am a bot when it comes to AC, but i have a question regarding the AC clean feature on the ChangHong multi-split AC.",
+    "link": "https://www.reddit.com/r/AirConditioners/comments/1ykhz8i/i_am_a_bot_when_it_comes_to_ac_but_i_have_a/",
+    "summary": "I am a bot when it comes to AC, but i have a question regarding the AC clean feature on the Chang-Hong multi-split unit, i live in Southeast asia, it's always hot & humid or wet & humid, when i use the clean feature on this AC, it becomes hotter, why is that? And i do leave it to dry after clean mode.",
+    "source_type": "reddit",
+    "source_name": "r/AirConditioners",
+    "region": null,
+    "engagement": {
+      "score": 1,
+      "comments": 0
+    },
+    "published": "2026-12-14T08:29:24.000Z",
+    "summary_cn": "针对潮湿地区多联机清洁功能的机制询问，涉及设备防霉防潮技术与日常维护逻辑。"
+  },
+  {
+    "id": "45306e5c867bae23",
+    "title": "Can you run ac when it’s 39-41 degrees outside?? My roommate thinks they can owners of the house don’t care seems odd to me tor December// shouldn’t the heat be on 68-70 for those temperatures??",
+    "link": "https://www.reddit.com/r/AirConditioners/comments/1yc4h1f/can_you_run_ac_when_its_3941_degrees_outside_my/",
+    "summary": "",
+    "source_type": "reddit",
+    "source_name": "r/AirConditioners",
+    "region": null,
+    "engagement": {
+      "score": 1,
+      "comments": 0
+    },
+    "published": "2026-12-03T20:26:01.000Z",
+    "summary_cn": "讨论低温天气下空调运行逻辑及供暖温度设定，涉及热泵在极端温度下的性能与系统调用。"
+  },
+  {
+    "id": "33bd6d40cc86c6f6",
+    "title": "UK: these are the rules to install air conditioning splits and other air source heat pumps (permitted development rights, planning permissions, and a FAQ)",
+    "link": "https://www.reddit.com/r/AirConditioners/comments/1yj76md/uk_these_are_the_rules_to_install_air/",
+    "summary": "I wanted to make a post to explain the rules on the installation of air conditioning in the UK: when it's permitted development, ie when you can install it without asking your council (municipality) for permission, and when instead you need permission.\n\n \n\nThe rules changed in May 2025: before then, air conditioning was *never* permitted development - only heat pumps which heated without cooling.\n",
+    "source_type": "reddit",
+    "source_name": "r/AirConditioners",
+    "region": null,
+    "engagement": {
+      "score": 3,
+      "comments": 0
+    },
+    "published": "2026-12-12T16:07:01.000Z",
+    "summary_cn": "英国空调与热泵安装合规性指南，涉及规划许可与政策要求的权威解读。"
+  },
+  {
+    "id": "e0a8931106c58907",
+    "title": "WTF just came out of my AC??",
+    "link": "https://www.reddit.com/r/AirConditioners/comments/1yemlqp/wtf_just_came_out_of_my_ac/",
+    "summary": "I was putting away my Midea 8,000 BTU Window AC unit given the upcoming Winter, and as I was pulling it out, water and a bunch of black gunk came out and spilled all over my floor. I'm not surprised of the water surplus (after all we have had a few rainy days), but I was slightly disgusted by the black stuff that came along with it. I had thought maybe it's dirt or residue from above, but I couldn",
+    "source_type": "reddit",
+    "source_name": "r/AirConditioners",
+    "region": null,
+    "engagement": {
+      "score": 0,
+      "comments": 0
+    },
+    "published": "2026-12-06T22:28:12.000Z",
+    "summary_cn": "讨论分体空调拆卸时排出积水与污垢的现象，涉及室内机排水系统维护与积水隐患。"
+  },
+  {
+    "id": "053e68349c2355a5",
+    "title": "Help, I’m desperate.",
+    "link": "https://www.reddit.com/r/AirConditioners/comments/1yewcvq/help_im_desperate/",
+    "summary": "I live in a bottom floor apartment. My maintenance man came and shop vacced out a wall panel in the opposing wall and said it was the solution. It’s still dripping. That was 3 days ago that he sucked in the wall. What does anyone think is actually wrong? Am I going to get legionnaires? ",
+    "source_type": "reddit",
+    "source_name": "r/AirConditioners",
+    "region": null,
+    "engagement": {
+      "score": 0,
+      "comments": 0
+    },
+    "published": "2026-12-07T06:42:17.000Z",
+    "summary_cn": "公寓空调渗漏问题的后续维修排查，涉及排水管道堵塞与维修方案的有效性评估。"
+  },
+  {
+    "id": "40da9062a43f22d6",
+    "title": "Air con Vs mattress cooling.",
+    "link": "https://www.reddit.com/r/AirConditioners/comments/1ykol80/air_con_vs_mattress_cooling/",
+    "summary": "Our bedroom is south facing and gets really hot in the evenings. I'm considering the benefits of getting a fixed wall air con Vs buying a water-cooling mattress topper like the pulsio thermasleep. \n\nWhat are people's opinions on the 2 options and what did people end up going with?\n\nOnly really need it for sleeping I think otherwise in the day we're ok with fans and staying at the back of the house",
+    "source_type": "reddit",
+    "source_name": "r/AirConditioners",
+    "region": null,
+    "engagement": {
+      "score": 0,
+      "comments": 0
+    },
+    "published": "2026-12-14T14:43:00.000Z",
+    "summary_cn": "对比固定墙挂式空调与水冷床垫的降温效果，涉及针对特定热舒适需求的方案评估。"
+  },
+  {
+    "id": "0409f262273b7b37",
+    "title": "Is TCL brand good for airconds?",
+    "link": "https://www.reddit.com/r/AirConditioners/comments/1yr4x3x/is_tcl_brand_good_for_airconds/",
+    "summary": "Need to buy an Aircond for my room and budget is tight at the moment. I know is TCL is famous for their TVs but what about airconds? \n\nI've been using Midea and Haier airconds in my house and so far I have mixed feelings about both of them. \n\nMax budget RM800 for a 1hp Aircond. Please suggest any other brands worth considering.\n\nOn a side note, does inverter Aircond makes huge difference?",
+    "source_type": "reddit",
+    "source_name": "r/AirConditioners",
+    "region": null,
+    "engagement": {
+      "score": 0,
+      "comments": 0
+    },
+    "published": "2026-12-22T16:44:34.000Z",
+    "summary_cn": "针对TCL品牌空调性价比与产品性能的咨询，涉及新兴品牌在HVAC市场的信任度评估。"
+  },
+  {
+    "id": "1a406ca8b31bfc8a",
+    "title": "I've just installed a new old Daikin R32, and on the handheld remote there is small eco button",
+    "link": "https://www.reddit.com/r/AirConditioners/comments/1yj1ju2/ive_just_installed_a_new_old_daikin_r32_and_on/",
+    "summary": "I'm just wondering if eco does anything, or yeah.",
+    "source_type": "reddit",
+    "source_name": "r/AirConditioners",
+    "region": null,
+    "engagement": {
+      "score": 0,
+      "comments": 0
+    },
+    "published": "2026-12-12T11:11:23.000Z",
+    "summary_cn": "探讨分体空调ECO模式的工作机制，涉及能耗管理功能在实际运行中的具体逻辑。"
+  },
+  {
+    "id": "882a5ba387b65cfa",
+    "title": "Air conditioner doesn’t cool well enough and making hissing noise can I still use it",
+    "link": "https://www.reddit.com/r/AirConditioners/comments/1yili7g/air_conditioner_doesnt_cool_well_enough_and/",
+    "summary": "",
+    "source_type": "reddit",
+    "source_name": "r/AirConditioners",
+    "region": null,
+    "engagement": {
+      "score": 0,
+      "comments": 0
+    },
+    "published": "2026-12-11T20:25:56.000Z",
+    "summary_cn": "分析空调制冷不足及产生嘶嘶声的现象，涉及冷媒泄漏与系统运行安全性评估。"
+  },
+  {
+    "id": "28d34a2afe25abcd",
+    "title": "Ductwork Layout and Spill Vent Location",
+    "link": "https://www.reddit.com/r/AirConditioners/comments/1yp6l91/ductwork_layout_and_spill_vent_location/",
+    "summary": "So, I bought a house earlier this year with a 12.5kW Daikin FDYAN125 ducted air conditioner system already installed which is approximately 3 years old. \n\nHoping someone who designs and plans these type of installations can tell me what they think about the type/size of air con for the property, the ductwork plan and the location of the spill vent.\n\nIssues I've found so are:\n\n* If cooling one zone",
+    "source_type": "reddit",
+    "source_name": "r/AirConditioners",
+    "region": null,
+    "engagement": {
+      "score": 0,
+      "comments": 0
+    },
+    "published": "2026-12-20T04:54:47.000Z",
+    "summary_cn": "针对Daikin中央空调通风管路布局与溢流口设计的优化建议，属于专业的系统风路规划与工程设计讨论。"
+  }
+]
