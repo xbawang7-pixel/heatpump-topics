@@ -14086,5 +14086,41 @@
     "sample_title": "HELP WITH FURNACE",
     "sample_link": "https://www.reddit.com/r/hvacadvice/comments/1ynvsqx/help_with_furnace/",
     "keyword_validated": false
+  },
+  "hvac refrigerant transition regulations": {
+    "keyword": "hvac refrigerant transition regulations",
+    "region": "global",
+    "product_category": "both",
+    "content_format": "buyer_faq",
+    "first_seen": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "times_seen": 1,
+    "sample_title": "HVACR Industry Suffers Legal Setback in New York Refrigerant Fight",
+    "sample_link": "https://www.achrnews.com/articles/167145-hvacr-industry-suffers-legal-setback-in-new-york-refrigerant-fight",
+    "keyword_validated": false
+  },
+  "troubleshooting commercial hvac system controllers": {
+    "keyword": "troubleshooting commercial hvac system controllers",
+    "region": "global",
+    "product_category": "air_conditioner",
+    "content_format": "installation_maintenance",
+    "first_seen": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "times_seen": 1,
+    "sample_title": "Troubleshooting Large Refrigeration System Controllers",
+    "sample_link": "https://www.achrnews.com/articles/167134-troubleshooting-large-refrigeration-system-controllers",
+    "keyword_validated": false
+  },
+  "hvac training and installer certification standards": {
+    "keyword": "hvac training and installer certification standards",
+    "region": "south_america",
+    "product_category": "both",
+    "content_format": "buyer_faq",
+    "first_seen": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "times_seen": 1,
+    "sample_title": "Remildo Francisco aposta na capacitação para edificar o setor de HVAC-R",
+    "sample_link": "https://revistadofrio.com.br/remildo-francisco-capacitacao-instaladores-hvac-r/",
+    "keyword_validated": false
   }
 }
