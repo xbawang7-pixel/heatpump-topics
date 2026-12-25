@@ -14122,5 +14122,29 @@
     "sample_title": "Remildo Francisco aposta na capacitação para edificar o setor de HVAC-R",
     "sample_link": "https://revistadofrio.com.br/remildo-francisco-capacitacao-instaladores-hvac-r/",
     "keyword_validated": false
+  },
+  "hvac distribution network reliability": {
+    "keyword": "hvac distribution network reliability",
+    "region": "global",
+    "product_category": "both",
+    "content_format": "blog",
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "times_seen": 1,
+    "sample_title": "New Outlet Expands Winsupply's Presence in Atlanta Area",
+    "sample_link": "https://www.achrnews.com/articles/167142-new-outlet-expands-winsupplys-presence-in-atlanta-area",
+    "keyword_validated": false
+  },
+  "data center liquid cooling flow control solutions": {
+    "keyword": "data center liquid cooling flow control solutions",
+    "region": "global",
+    "product_category": "air_conditioner",
+    "content_format": "whitepaper",
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "times_seen": 1,
+    "sample_title": "KROHNE WATERFLUX Flowmeters Support Data Center Liquid Cooling",
+    "sample_link": "https://www.achrnews.com/articles/167123-krohne-waterflux-flowmeters-support-data-center-liquid-cooling",
+    "keyword_validated": false
   }
 }

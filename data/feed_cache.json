@@ -28,8 +28,8 @@
     "method": "common_path:feed"
   },
   "https://www.climanoticias.com/": {
-    "feed_url": "https://www.climanoticias.com/feed/all",
-    "method": "html_link_tag"
+    "feed_url": null,
+    "method": "not_found"
   },
   "https://www.afec.es/": {
     "feed_url": null,
