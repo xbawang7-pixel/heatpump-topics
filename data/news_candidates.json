@@ -1,5 +1,18 @@
 [
   {
+    "id": "9343db01e2748b2c",
+    "title": "R290 heat pump proves itself in Arctic truckwash",
+    "link": "https://www.coolingpost.com/features/r290-heat-pump-proves-itself-in-arctic-truckwash/",
+    "summary": "<p>SWEDEN: A new Mitsubishi Electric R290 commercial heat pump is proving itself in sub-zero conditions to a truck washing facility in Junosuando, Sweden, 150km north of the Arctic Circle....</p>\n<p class=\"text-end\"><a class=\"btn btn-outline-secondary picostrap-read-more-link mt-3\" href=\"https://www.coolingpost.com/features/r290-heat-pump-proves-itself-in-arctic-truckwash/\">Read More...</a></p>\n<p",
+    "source_type": "news",
+    "source_name": "Cooling Post (欧洲制冷/热泵行业媒体)",
+    "region": "europe",
+    "country": "UK",
+    "language": "en",
+    "engagement": null,
+    "published": "2026-12-25T11:46:58+00:00"
+  },
+  {
     "id": "3681595273f49868",
     "title": "Fraud sold banned R404A labelled as  R448A",
     "link": "https://www.coolingpost.com/world-news/fraud-sold-banned-r404a-labelled-as-r448a/",
@@ -117,19 +130,6 @@
     "published": "2026-12-21T16:11:11+00:00"
   },
   {
-    "id": "587d92c668a6c33f",
-    "title": "South Korea to fund switch to low GWP refrigeration",
-    "link": "https://www.coolingpost.com/world-news/south-korea-to-fund-switch-to-low-gwp-refrigeration/",
-    "summary": "<p>SOUTH KOREA: The South Korean government has announced funding of KRW20bn (US$15m) in 2027 for SMEs replacing refrigeration equipment with units using a refrigerant with a GWP under 150....</p>\n<p class=\"text-end\"><a class=\"btn btn-outline-secondary picostrap-read-more-link mt-3\" href=\"https://www.coolingpost.com/world-news/south-korea-to-fund-switch-to-low-gwp-refrigeration/\">Read More...</a><",
-    "source_type": "news",
-    "source_name": "Cooling Post (欧洲制冷/热泵行业媒体)",
-    "region": "europe",
-    "country": "UK",
-    "language": "en",
-    "engagement": null,
-    "published": "2026-12-21T15:15:34+00:00"
-  },
-  {
     "id": "a25ed74adf74c928",
     "title": "16.000 slimme apparaten helpen stroomnet te ontlasten",
     "link": "https://www.installatie.nl/nieuws/16-000-slimme-apparaten-helpen-stroomnet-te-ontlasten/",
@@ -141,6 +141,19 @@
     "language": "nl",
     "engagement": null,
     "published": "2026-12-22T14:28:25+00:00"
+  },
+  {
+    "id": "bce4ac76bd519a71",
+    "title": "Doctor's Orders: The High-Performance Contractor",
+    "link": "https://www.achrnews.com/articles/167165-doctors-orders-the-high-performance-contractor",
+    "summary": "Brynn Cooksey Sr. challenges HVAC contractors to diagnose before they prescribe, verify system performance, and rethink how they deliver value to customers.",
+    "source_type": "news",
+    "source_name": "ACHR News (北美HVACR行业权威媒体)",
+    "region": "global",
+    "country": "",
+    "language": "",
+    "engagement": null,
+    "published": "2026-12-25T12:00:00+00:00"
   },
   {
     "id": "1bea645e8c7d0d90",
@@ -375,32 +388,6 @@
     "language": "",
     "engagement": null,
     "published": "2026-12-19T14:00:00+00:00"
-  },
-  {
-    "id": "8aefad9a0f528036",
-    "title": "HVACR Industry Suffers Legal Setback in New York Refrigerant Fight",
-    "link": "https://www.achrnews.com/articles/167145-hvacr-industry-suffers-legal-setback-in-new-york-refrigerant-fight",
-    "summary": "Appeals court upholds New York's refrigerant restrictions as R-404A, R-507A sales ban resumes.",
-    "source_type": "news",
-    "source_name": "ACHR News (北美HVACR行业权威媒体)",
-    "region": "global",
-    "country": "",
-    "language": "",
-    "engagement": null,
-    "published": "2026-12-18T19:30:00+00:00"
-  },
-  {
-    "id": "b47347a4f2be5d1a",
-    "title": "Troubleshooting Large Refrigeration System Controllers",
-    "link": "https://www.achrnews.com/articles/167134-troubleshooting-large-refrigeration-system-controllers",
-    "summary": "Diagnosing problems in large refrigeration systems means looking beyond mechanical components and knowing how to navigate increasingly complex electronic controls.",
-    "source_type": "news",
-    "source_name": "ACHR News (北美HVACR行业权威媒体)",
-    "region": "global",
-    "country": "",
-    "language": "",
-    "engagement": null,
-    "published": "2026-12-18T12:00:00+00:00"
   },
   {
     "id": "7bba1dc18e23e827",

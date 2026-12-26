@@ -13625,8 +13625,8 @@
     "product_category": "both",
     "content_format": "buyer_faq",
     "first_seen": "2026-12-17",
-    "last_seen": "2026-12-17",
-    "times_seen": 1,
+    "last_seen": "2026-12-26",
+    "times_seen": 2,
     "sample_title": "Plaintiffs Push to Keep HVAC Price-Fixing Lawsuit Alive",
     "sample_link": "https://www.achrnews.com/articles/167109-plaintiffs-push-to-keep-hvac-price-fixing-lawsuit-alive",
     "keyword_validated": false
@@ -14145,6 +14145,18 @@
     "times_seen": 1,
     "sample_title": "KROHNE WATERFLUX Flowmeters Support Data Center Liquid Cooling",
     "sample_link": "https://www.achrnews.com/articles/167123-krohne-waterflux-flowmeters-support-data-center-liquid-cooling",
+    "keyword_validated": false
+  },
+  "r-410a refrigerant phase out impact on hvac maintenance": {
+    "keyword": "R-410A refrigerant phase out impact on hvac maintenance",
+    "region": "global",
+    "product_category": "both",
+    "content_format": "buyer_faq",
+    "first_seen": "2026-12-26",
+    "last_seen": "2026-12-26",
+    "times_seen": 1,
+    "sample_title": "R-410A Supply Crunch Could Be Just Two Years Away",
+    "sample_link": "https://www.achrnews.com/articles/167148-r-410a-supply-crunch-could-be-just-two-years-away",
     "keyword_validated": false
   }
 }
