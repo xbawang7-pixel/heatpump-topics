@@ -449,8 +449,8 @@
     "product_category": "both",
     "content_format": "blog",
     "first_seen": "2026-07-11",
-    "last_seen": "2026-07-11",
-    "times_seen": 1,
+    "last_seen": "2026-12-27",
+    "times_seen": 2,
     "sample_title": "APR Supply Honored by 2 Manufacturing Partners",
     "sample_link": "https://www.achrnews.com/articles/166403-apr-supply-honored-by-2-manufacturing-partners",
     "keyword_validated": false
@@ -14157,6 +14157,90 @@
     "times_seen": 1,
     "sample_title": "R-410A Supply Crunch Could Be Just Two Years Away",
     "sample_link": "https://www.achrnews.com/articles/167148-r-410a-supply-crunch-could-be-just-two-years-away",
+    "keyword_validated": false
+  },
+  "co2 vrv systems for commercial buildings": {
+    "keyword": "CO2 VRV systems for commercial buildings",
+    "region": "europe",
+    "product_category": "air_conditioner",
+    "content_format": "case_study",
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "times_seen": 1,
+    "sample_title": "Supermarket adds Daikin CO2 VRV",
+    "sample_link": "https://www.coolingpost.com/features/supermarket-adds-daikin-co2-vrv/",
+    "keyword_validated": false
+  },
+  "commercial industrial cooling system investment guide": {
+    "keyword": "commercial industrial cooling system investment guide",
+    "region": "global",
+    "product_category": "air_conditioner",
+    "content_format": "blog",
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "times_seen": 1,
+    "sample_title": "Trane Technologies to Acquire Baltimore Aircoil Company for $6.75 Billion",
+    "sample_link": "https://www.achrnews.com/articles/167157-trane-technologies-to-acquire-baltimore-aircoil-company-for-675-billion",
+    "keyword_validated": false
+  },
+  "heat pumps for new home construction efficiency": {
+    "keyword": "heat pumps for new home construction efficiency",
+    "region": "global",
+    "product_category": "heat_pump",
+    "content_format": "blog",
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "times_seen": 1,
+    "sample_title": "Study Shows Growth in New Construction Heat Pumps",
+    "sample_link": "https://www.achrnews.com/articles/167151-study-shows-growth-in-new-construction-heat-pumps",
+    "keyword_validated": false
+  },
+  "expert verified hvac installation and service": {
+    "keyword": "expert verified HVAC installation and service",
+    "region": "global",
+    "product_category": "both",
+    "content_format": "buyer_faq",
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "times_seen": 1,
+    "sample_title": "Top 25 Most Influential HVACR Trainers Announced",
+    "sample_link": "https://www.achrnews.com/articles/167155-top-25-most-influential-hvacr-trainers-announced",
+    "keyword_validated": false
+  },
+  "how to choose a reputable local hvac contractor": {
+    "keyword": "how to choose a reputable local HVAC contractor",
+    "region": "global",
+    "product_category": "both",
+    "content_format": "buyer_faq",
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "times_seen": 1,
+    "sample_title": "Orlando HVAC Contractor Gives $200,000 to Children's Hospital",
+    "sample_link": "https://www.achrnews.com/articles/167139-orlando-hvac-contractor-gives-200-000-to-childrens-hospital",
+    "keyword_validated": false
+  },
+  "modern vrf system energy efficiency for commercial buildings": {
+    "keyword": "modern VRF system energy efficiency for commercial buildings",
+    "region": "global",
+    "product_category": "air_conditioner",
+    "content_format": "blog",
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "times_seen": 1,
+    "sample_title": "Inside Modern VRF: How AI and Precision Engineering Solve HVAC’s Space, Sound and Energy Challenges",
+    "sample_link": "https://www.achrnews.com/articles/167138-inside-modern-vrf-how-ai-and-precision-engineering-solve-hvacs-space-sound-and-energy-challenges",
+    "keyword_validated": false
+  },
+  "ai impact on hvac maintenance and system management": {
+    "keyword": "AI impact on HVAC maintenance and system management",
+    "region": "global",
+    "product_category": "both",
+    "content_format": "whitepaper",
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "times_seen": 1,
+    "sample_title": "2027 AHR Expo Trend Report Highlights AI Opportunities in HVAC",
+    "sample_link": "https://www.achrnews.com/articles/167150-2027-ahr-expo-trend-report-highlights-ai-opportunities-in-hvac",
     "keyword_validated": false
   }
 }
