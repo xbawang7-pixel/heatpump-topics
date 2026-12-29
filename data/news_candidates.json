@@ -1,5 +1,18 @@
 [
   {
+    "id": "d42722a851ec9399",
+    "title": "Lu-Ve begins shipping from US factory",
+    "link": "https://www.coolingpost.com/world-news/lu-ve-begins-shipping-from-us-factory/",
+    "summary": "<p>USA: Lu-Ve has made the first delivery of its Alfa V Mega MVDC cooling unit from its new facility in Jacksonville, Texas....</p>\n<p class=\"text-end\"><a class=\"btn btn-outline-secondary picostrap-read-more-link mt-3\" href=\"https://www.coolingpost.com/world-news/lu-ve-begins-shipping-from-us-factory/\">Read More...</a></p>\n<p>The post <a href=\"https://www.coolingpost.com/world-news/lu-ve-begins-sh",
+    "source_type": "news",
+    "source_name": "Cooling Post (欧洲制冷/热泵行业媒体)",
+    "region": "europe",
+    "country": "UK",
+    "language": "en",
+    "engagement": null,
+    "published": "2026-12-28T13:15:35+00:00"
+  },
+  {
     "id": "9343db01e2748b2c",
     "title": "R290 heat pump proves itself in Arctic truckwash",
     "link": "https://www.coolingpost.com/features/r290-heat-pump-proves-itself-in-arctic-truckwash/",
@@ -104,30 +117,43 @@
     "published": "2026-12-22T13:05:41+00:00"
   },
   {
-    "id": "14163d9cf82040af",
-    "title": "Trane Technologies to buy BAC for $6.75bn",
-    "link": "https://www.coolingpost.com/world-news/trane-technologies-to-buy-bac-for-6-75bn/",
-    "summary": "<p>USA: Trane Technologies has agreed to acquire heat rejection technology company Baltimore Aircoil (BAC) from owners Amsted Industries for up to US$6.75bn....</p>\n<p class=\"text-end\"><a class=\"btn btn-outline-secondary picostrap-read-more-link mt-3\" href=\"https://www.coolingpost.com/world-news/trane-technologies-to-buy-bac-for-6-75bn/\">Read More...</a></p>\n<p>The post <a href=\"https://www.coolin",
+    "id": "19c006553cc04e83",
+    "title": "Data center tra competizione tecnologica e sfida energetica",
+    "link": "https://www.impiantinews.it/rci/attualita/data-center-tra-competizione-tecnologica-e-sfida-energetica/",
+    "summary": "<p>Parlare di data center significa parlare anche di HVAC, dato il ruolo dei sistemi di climatizzazione negli spazi dove questi server sono dislocati e le conseguenze in termini di sostenibilità e di recupero del calore. Digitalizzazione dell’economia, diffusione dei servizi cloud, intelligenza artificiale e crescita dei volumi di dati elaborati stanno trasformando i data center&#8230;</p>\n<p>L'ar",
     "source_type": "news",
-    "source_name": "Cooling Post (欧洲制冷/热泵行业媒体)",
+    "source_name": "Impianti News (意大利)",
     "region": "europe",
-    "country": "UK",
-    "language": "en",
+    "country": "IT",
+    "language": "it",
     "engagement": null,
-    "published": "2026-12-21T22:19:52+00:00"
+    "published": "2026-12-28T06:00:14+00:00"
   },
   {
-    "id": "d0d6b233d982448e",
-    "title": "Supermarket adds Daikin CO2 VRV",
-    "link": "https://www.coolingpost.com/features/supermarket-adds-daikin-co2-vrv/",
-    "summary": "<p>GERMANY: A supermarket using CO2 refrigeration has now added a Daikin CO2 VRV system to provide comfort cooling across its sales area....</p>\n<p class=\"text-end\"><a class=\"btn btn-outline-secondary picostrap-read-more-link mt-3\" href=\"https://www.coolingpost.com/features/supermarket-adds-daikin-co2-vrv/\">Read More...</a></p>\n<p>The post <a href=\"https://www.coolingpost.com/features/supermarket-",
+    "id": "0bbab87bc72d795f",
+    "title": "La videosorveglianza per l’ecosistema smart home",
+    "link": "https://www.impiantinews.it/sicurezza/prodotti/la-videosorveglianza-per-lecosistema-smart-home/",
+    "summary": "<p>Il denominatore delle nuove telecamere Homematic IP è l’integrazione nell’o­monima piattaforma: gestione tramite un’unica app, inserimento nel sistema di allarme e un’architettura di sicurezza condivisa con il resto dell’ecosistema. Homematic IP è la piattaforma dell’a­zienda tedesca eQ-3 per climatizzazione, illuminazione, controllo acces­si, sicurezza e automazione. La nuova gamma di telecame",
     "source_type": "news",
-    "source_name": "Cooling Post (欧洲制冷/热泵行业媒体)",
+    "source_name": "Impianti News (意大利)",
     "region": "europe",
-    "country": "UK",
-    "language": "en",
+    "country": "IT",
+    "language": "it",
     "engagement": null,
-    "published": "2026-12-21T16:11:11+00:00"
+    "published": "2026-12-28T06:00:06+00:00"
+  },
+  {
+    "id": "440f1f3b1d090012",
+    "title": "Warmtepomp en elektrische auto verhogen zelfconsumptie nauwelijks",
+    "link": "https://www.installatie.nl/nieuws/warmtepomp-en-elektrische-auto-verhogen-zelfconsumptie-nauwelijks/",
+    "summary": "Huishoudens met zonnepanelen gebruiken gemiddeld slechts 27 procent van hun zelf opgewekte stroom. Opvallend is dat dit percentage bij huishoudens...",
+    "source_type": "news",
+    "source_name": "Installatie.nl (荷兰)",
+    "region": "europe",
+    "country": "NL",
+    "language": "nl",
+    "engagement": null,
+    "published": "2026-12-28T08:42:59+00:00"
   },
   {
     "id": "a25ed74adf74c928",
@@ -141,6 +167,58 @@
     "language": "nl",
     "engagement": null,
     "published": "2026-12-22T14:28:25+00:00"
+  },
+  {
+    "id": "80e8b2dd5eff42c6",
+    "title": "Pompa ciepła w 100-letnim domu wyłączona na 5 godzin podczas mrozu. Co z temperaturą wewnątrz?",
+    "link": "https://globenergia.pl/pompa-ciepla-w-domu-wylaczona-na-5-godzin/",
+    "summary": "<p>Czy pompa ciepła musi pracować bez przerwy, gdy temperatura na zewnątrz spada poniżej zera? Okazuje się, że nie zawsze. Podczas testów omawianych przez Bartosza Piekarza z firmy Galmet w ramach szkolenia z cyklu Webinarowa Środa sprawdzono, jak na kilkugodzinne wyłączenie ogrzewania reaguje gruntownie zmodernizowany, niemal stuletni budynek. Wyniki mogą zaskakiwać, szczególnie że przerwa w prac",
+    "source_type": "news",
+    "source_name": "GlobEnergia (波兰)",
+    "region": "europe",
+    "country": "PL",
+    "language": "pl",
+    "engagement": null,
+    "published": "2026-12-28T06:34:00+00:00"
+  },
+  {
+    "id": "036c0a36fdd0720f",
+    "title": "Pompa ciepła to nie tylko niższe rachunki. Ile warte są czas i komfort?",
+    "link": "https://globenergia.pl/pompa-ciepla-nizsze-rachunki-i-komfort/",
+    "summary": "<p>Wybór pompy ciepła często zaczyna się od pytania o koszty. Ile będzie kosztowało ogrzewanie? Jak szybko zwróci się inwestycja? Czy rachunki rzeczywiście będą niższe niż w przypadku dotychczasowego źródła ciepła? To ważne kwestie, ale nie pokazują wszystkich korzyści, jakie może przynieść zmiana systemu grzewczego. Pompa ciepła może bowiem wpłynąć również na codzienne funkcjonowanie domowników. ",
+    "source_type": "news",
+    "source_name": "GlobEnergia (波兰)",
+    "region": "europe",
+    "country": "PL",
+    "language": "pl",
+    "engagement": null,
+    "published": "2026-12-28T05:34:00+00:00"
+  },
+  {
+    "id": "0b060655cd06c080",
+    "title": "Designed for the Real World: Engineering HVAC Systems for Today's Challenges",
+    "link": "https://www.achrnews.com/articles/167064-designed-for-the-real-world-engineering-hvac-systems-for-todays-challenges",
+    "summary": "Extreme weather, smarter controls and evolving technologies are changing HVAC design. But engineering systems that perform reliably under real-world conditions remains the ultimate test.",
+    "source_type": "news",
+    "source_name": "ACHR News (北美HVACR行业权威媒体)",
+    "region": "global",
+    "country": "",
+    "language": "",
+    "engagement": null,
+    "published": "2026-12-28T15:00:29+00:00"
+  },
+  {
+    "id": "d1b6536b3e7b4bbe",
+    "title": "2026 Wrapped: 8 Stories That Shaped the HVAC Industry",
+    "link": "https://www.achrnews.com/articles/167160-2026-wrapped-8-stories-that-shaped-the-hvac-industry",
+    "summary": "From price increases to AI, find out which stories and issues readers were most interested in during 2026.",
+    "source_type": "news",
+    "source_name": "ACHR News (北美HVACR行业权威媒体)",
+    "region": "global",
+    "country": "",
+    "language": "",
+    "engagement": null,
+    "published": "2026-12-28T12:00:00+00:00"
   },
   {
     "id": "28d05a7d2a6bdb6b",
@@ -299,71 +377,6 @@
     "published": "2026-12-22T12:00:00+00:00"
   },
   {
-    "id": "01248d51a4bbb56b",
-    "title": "Trane Technologies to Acquire Baltimore Aircoil Company for $6.75 Billion",
-    "link": "https://www.achrnews.com/articles/167157-trane-technologies-to-acquire-baltimore-aircoil-company-for-675-billion",
-    "summary": "Trane Technologies’ $6.75 billion deal signals further investment in commercial, industrial, and data center cooling, with opportunities for aftermarket and service growth",
-    "source_type": "news",
-    "source_name": "ACHR News (北美HVACR行业权威媒体)",
-    "region": "global",
-    "country": "",
-    "language": "",
-    "engagement": null,
-    "published": "2026-12-21T23:01:00+00:00"
-  },
-  {
-    "id": "20bcf7b931aba663",
-    "title": "Study Shows Growth in New Construction Heat Pumps",
-    "link": "https://www.achrnews.com/articles/167151-study-shows-growth-in-new-construction-heat-pumps",
-    "summary": "Heat pumps are no longer niche, with a study from Ekotrope showing the technology is increasingly being installed in new homes, even in cold-climate markets.",
-    "source_type": "news",
-    "source_name": "ACHR News (北美HVACR行业权威媒体)",
-    "region": "global",
-    "country": "",
-    "language": "",
-    "engagement": null,
-    "published": "2026-12-21T18:30:00+00:00"
-  },
-  {
-    "id": "a68e051e09e2269d",
-    "title": "Top 25 Most Influential HVACR Trainers Announced",
-    "link": "https://www.achrnews.com/articles/167155-top-25-most-influential-hvacr-trainers-announced",
-    "summary": "HVAC Excellence and TruTech Tools have unveiled their annual list of the 25 most influential HVACR educators and trainers.",
-    "source_type": "news",
-    "source_name": "ACHR News (北美HVACR行业权威媒体)",
-    "region": "global",
-    "country": "",
-    "language": "",
-    "engagement": null,
-    "published": "2026-12-21T18:00:00+00:00"
-  },
-  {
-    "id": "466b696663de0a24",
-    "title": "Orlando HVAC Contractor Gives $200,000 to Children's Hospital",
-    "link": "https://www.achrnews.com/articles/167139-orlando-hvac-contractor-gives-200-000-to-childrens-hospital",
-    "summary": "Smart Home Air & Heat's gift to the Family Resource Center at Nemours Children’s Hospital will help provide food assistance, hygiene essentials, and access to community resources to families navigating a child's medical care.",
-    "source_type": "news",
-    "source_name": "ACHR News (北美HVACR行业权威媒体)",
-    "region": "global",
-    "country": "",
-    "language": "",
-    "engagement": null,
-    "published": "2026-12-21T16:00:00+00:00"
-  },
-  {
-    "id": "86fbc4b90d95e6d8",
-    "title": "2027 AHR Expo Trend Report Highlights AI Opportunities in HVAC",
-    "link": "https://www.achrnews.com/articles/167150-2027-ahr-expo-trend-report-highlights-ai-opportunities-in-hvac",
-    "summary": "Artificial intelligence is becoming an increasingly important tool for HVACR professionals. Industry experts identify core trends AHR Expo attendees should explore when attending the event.",
-    "source_type": "news",
-    "source_name": "ACHR News (北美HVACR行业权威媒体)",
-    "region": "global",
-    "country": "",
-    "language": "",
-    "engagement": null,
-    "published": "2026-12-21T12:00:39+00:00"
-  },
-  {
     "id": "7bba1dc18e23e827",
     "title": "Vendas de sistemas VRF crescem 12% no mercado nordestino",
     "link": "https://revistadofrio.com.br/mercado-vrf-nordeste-crescimento-daikin-2026/",
@@ -375,18 +388,5 @@
     "language": "pt",
     "engagement": null,
     "published": "2026-12-22T12:00:38+00:00"
-  },
-  {
-    "id": "815bde7d25a64f8d",
-    "title": "Propano amplia aplicações na refrigeração e climatização",
-    "link": "https://revistadofrio.com.br/r290-propano-aplicacoes-refrigeracao-climatizacao/",
-    "summary": "Projetos na cadeia do frio, no transporte ferroviário e no gerenciamento térmico de baterias mostram a diversificação das aplicações do refrigerante natural.",
-    "source_type": "news",
-    "source_name": "Revista do Frio (巴西)",
-    "region": "south_america",
-    "country": "BR",
-    "language": "pt",
-    "engagement": null,
-    "published": "2026-12-22T07:37:08+00:00"
   }
 ]

@@ -14542,5 +14542,89 @@
     "sample_title": "My Friday In Less Than 4min",
     "sample_link": "https://www.reddit.com/r/HVAC/comments/1yodl6f/my_friday_in_less_than_4min/",
     "keyword_validated": false
+  },
+  "how to verify refrigerant quality for heat pump maintenance": {
+    "keyword": "how to verify refrigerant quality for heat pump maintenance",
+    "region": "europe",
+    "product_category": "both",
+    "content_format": "buyer_faq",
+    "first_seen": "2026-12-29",
+    "last_seen": "2026-12-29",
+    "times_seen": 1,
+    "sample_title": "Fraud sold banned R404A labelled as  R448A",
+    "sample_link": "https://www.coolingpost.com/world-news/fraud-sold-banned-r404a-labelled-as-r448a/",
+    "keyword_validated": false
+  },
+  "benefits of sourcing heat pumps manufactured in europe": {
+    "keyword": "benefits of sourcing heat pumps manufactured in Europe",
+    "region": "europe",
+    "product_category": "heat_pump",
+    "content_format": "blog",
+    "first_seen": "2026-12-29",
+    "last_seen": "2026-12-29",
+    "times_seen": 1,
+    "sample_title": "LG to produce heat pumps in Poland",
+    "sample_link": "https://www.coolingpost.com/world-news/lg-to-produce-heat-pumps-in-poland/",
+    "keyword_validated": false
+  },
+  "hvac equipment recycling and waste compliance guide": {
+    "keyword": "HVAC equipment recycling and waste compliance guide",
+    "region": "europe",
+    "product_category": "both",
+    "content_format": "buyer_faq",
+    "first_seen": "2026-12-29",
+    "last_seen": "2026-12-29",
+    "times_seen": 1,
+    "sample_title": "£80,170 fine for flouting waste fridge regulations",
+    "sample_link": "https://www.coolingpost.com/uk-news/80170-fine-for-flouting-waste-fridge-regulations/",
+    "keyword_validated": false
+  },
+  "advanced anti-icing technology for heat pump efficiency": {
+    "keyword": "advanced anti-icing technology for heat pump efficiency",
+    "region": "europe",
+    "product_category": "heat_pump",
+    "content_format": "blog",
+    "first_seen": "2026-12-29",
+    "last_seen": "2026-12-29",
+    "times_seen": 1,
+    "sample_title": "Anti-icing technology seeks to eliminate defrosts",
+    "sample_link": "https://www.coolingpost.com/uk-news/anti-icing-technology-seeks-to-eliminate-defrosts/",
+    "keyword_validated": false
+  },
+  "refrigerant compliance and supplier selection": {
+    "keyword": "refrigerant compliance and supplier selection",
+    "region": "europe",
+    "product_category": "both",
+    "content_format": "buyer_faq",
+    "first_seen": "2026-12-29",
+    "last_seen": "2026-12-29",
+    "times_seen": 1,
+    "sample_title": "One arrested in refrigerant fraud investigation",
+    "sample_link": "https://www.coolingpost.com/world-news/one-arrested-in-refrigerant-fraud-investigation/",
+    "keyword_validated": false
+  },
+  "hvac equipment electrical safety and fault current protection": {
+    "keyword": "HVAC equipment electrical safety and fault current protection",
+    "region": "global",
+    "product_category": "both",
+    "content_format": "buyer_faq",
+    "first_seen": "2026-12-29",
+    "last_seen": "2026-12-29",
+    "times_seen": 1,
+    "sample_title": "The Nameplate Nobody Checks: Matching HVAC Equipment SCCR to Available Fault Current",
+    "sample_link": "https://www.achrnews.com/articles/167068-the-nameplate-nobody-checks-matching-hvac-equipment-sccr-to-available-fault-current",
+    "keyword_validated": false
+  },
+  "future of propane refrigerants in commercial hvac": {
+    "keyword": "future of propane refrigerants in commercial HVAC",
+    "region": "global",
+    "product_category": "air_conditioner",
+    "content_format": "blog",
+    "first_seen": "2026-12-29",
+    "last_seen": "2026-12-29",
+    "times_seen": 1,
+    "sample_title": "How Soon Could HVAC Move to Propane?",
+    "sample_link": "https://www.achrnews.com/articles/167153-how-soon-could-hvac-move-to-propane",
+    "keyword_validated": false
   }
 }
