@@ -1,5 +1,18 @@
 [
   {
+    "id": "8e9e934b0f82698d",
+    "title": "Munters lands €420m data centre orders",
+    "link": "https://www.coolingpost.com/world-news/munters-lands-e420m-data-centre-orders/",
+    "summary": "<p>SWEDEN: Munters reports receiving orders totalling around €420m for a colocation data centre company in the US....</p>\n<p class=\"text-end\"><a class=\"btn btn-outline-secondary picostrap-read-more-link mt-3\" href=\"https://www.coolingpost.com/world-news/munters-lands-e420m-data-centre-orders/\">Read More...</a></p>\n<p>The post <a href=\"https://www.coolingpost.com/world-news/munters-lands-e420m-data",
+    "source_type": "news",
+    "source_name": "Cooling Post (欧洲制冷/热泵行业媒体)",
+    "region": "europe",
+    "country": "UK",
+    "language": "en",
+    "engagement": null,
+    "published": "2026-12-29T10:16:20+00:00"
+  },
+  {
     "id": "d42722a851ec9399",
     "title": "Lu-Ve begins shipping from US factory",
     "link": "https://www.coolingpost.com/world-news/lu-ve-begins-shipping-from-us-factory/",
@@ -91,32 +104,6 @@
     "published": "2026-12-23T09:59:12+00:00"
   },
   {
-    "id": "6e60732e4a37ecfc",
-    "title": "Syclef buys Portuguese contractor FN hotelaria",
-    "link": "https://www.coolingpost.com/world-news/syclef-buys-portuguese-contractor-fn-hotelaria/",
-    "summary": "<p>FRANCE/PORTUGAL: Syclef Iberia, the subsidiary of the French industrial and commercial refrigeration contractor, has acquired Portuguese family-owned contractor FN hotelaria....</p>\n<p class=\"text-end\"><a class=\"btn btn-outline-secondary picostrap-read-more-link mt-3\" href=\"https://www.coolingpost.com/world-news/syclef-buys-portuguese-contractor-fn-hotelaria/\">Read More...</a></p>\n<p>The post <",
-    "source_type": "news",
-    "source_name": "Cooling Post (欧洲制冷/热泵行业媒体)",
-    "region": "europe",
-    "country": "UK",
-    "language": "en",
-    "engagement": null,
-    "published": "2026-12-22T13:22:57+00:00"
-  },
-  {
-    "id": "fe804dc807f81e4c",
-    "title": "Solstice and Chemours file 1234yf injunctions against US distributor",
-    "link": "https://www.coolingpost.com/world-news/solstice-and-chemours-file-1234yf-injunctions-against-us-distributor/",
-    "summary": "<p>USA: Refrigerant manufacturers Solstice and Chemours have co-filed alleged HFO-1234yf patent infringement actions against Tampa-based refrigerant blender and distributor iGas....</p>\n<p class=\"text-end\"><a class=\"btn btn-outline-secondary picostrap-read-more-link mt-3\" href=\"https://www.coolingpost.com/world-news/solstice-and-chemours-file-1234yf-injunctions-against-us-distributor/\">Read More..",
-    "source_type": "news",
-    "source_name": "Cooling Post (欧洲制冷/热泵行业媒体)",
-    "region": "europe",
-    "country": "UK",
-    "language": "en",
-    "engagement": null,
-    "published": "2026-12-22T13:05:41+00:00"
-  },
-  {
     "id": "19c006553cc04e83",
     "title": "Data center tra competizione tecnologica e sfida energetica",
     "link": "https://www.impiantinews.it/rci/attualita/data-center-tra-competizione-tecnologica-e-sfida-energetica/",
@@ -130,17 +117,17 @@
     "published": "2026-12-28T06:00:14+00:00"
   },
   {
-    "id": "0bbab87bc72d795f",
-    "title": "La videosorveglianza per l’ecosistema smart home",
-    "link": "https://www.impiantinews.it/sicurezza/prodotti/la-videosorveglianza-per-lecosistema-smart-home/",
-    "summary": "<p>Il denominatore delle nuove telecamere Homematic IP è l’integrazione nell’o­monima piattaforma: gestione tramite un’unica app, inserimento nel sistema di allarme e un’architettura di sicurezza condivisa con il resto dell’ecosistema. Homematic IP è la piattaforma dell’a­zienda tedesca eQ-3 per climatizzazione, illuminazione, controllo acces­si, sicurezza e automazione. La nuova gamma di telecame",
+    "id": "1d61f342bee801ea",
+    "title": "Por qué conviene planificar la refrigeración al renovar la calefacción de un edificio",
+    "link": "https://www.caloryfrio.com/ferias/refrigeracion-renovar-calefaccion-edificios-ish-2027.html",
+    "summary": "<div class=\"K2FeedImage\"><img alt=\"Por qué conviene planificar la refrigeración al renovar la calefacción de un edificio\" src=\"https://www.caloryfrio.com/media/k2/items/cache/ba960e8c88fbcb6b70dc1444d3df6891_L.jpg\" /></div><div class=\"K2FeedIntroText\"><p>Una familia quiere sustituir la caldera por una bomba de calor y conservar los radiadores. Si elige un equipo reversible, ¿podrá también refresca",
     "source_type": "news",
-    "source_name": "Impianti News (意大利)",
+    "source_name": "Caloryfrio (西班牙)",
     "region": "europe",
-    "country": "IT",
-    "language": "it",
+    "country": "ES",
+    "language": "es",
     "engagement": null,
-    "published": "2026-12-28T06:00:06+00:00"
+    "published": "2026-12-29T12:23:38+00:00"
   },
   {
     "id": "440f1f3b1d090012",
@@ -156,43 +143,56 @@
     "published": "2026-12-28T08:42:59+00:00"
   },
   {
-    "id": "a25ed74adf74c928",
-    "title": "16.000 slimme apparaten helpen stroomnet te ontlasten",
-    "link": "https://www.installatie.nl/nieuws/16-000-slimme-apparaten-helpen-stroomnet-te-ontlasten/",
-    "summary": "Netbeheerders en energieleveranciers hebben in november voor het eerst op grote schaal thuisbatterijen, laadpalen en warmtepompen ingezet om piekbelasting op...",
-    "source_type": "news",
-    "source_name": "Installatie.nl (荷兰)",
-    "region": "europe",
-    "country": "NL",
-    "language": "nl",
-    "engagement": null,
-    "published": "2026-12-22T14:28:25+00:00"
-  },
-  {
-    "id": "80e8b2dd5eff42c6",
-    "title": "Pompa ciepła w 100-letnim domu wyłączona na 5 godzin podczas mrozu. Co z temperaturą wewnątrz?",
-    "link": "https://globenergia.pl/pompa-ciepla-w-domu-wylaczona-na-5-godzin/",
-    "summary": "<p>Czy pompa ciepła musi pracować bez przerwy, gdy temperatura na zewnątrz spada poniżej zera? Okazuje się, że nie zawsze. Podczas testów omawianych przez Bartosza Piekarza z firmy Galmet w ramach szkolenia z cyklu Webinarowa Środa sprawdzono, jak na kilkugodzinne wyłączenie ogrzewania reaguje gruntownie zmodernizowany, niemal stuletni budynek. Wyniki mogą zaskakiwać, szczególnie że przerwa w prac",
+    "id": "5b3ed2be604bdd91",
+    "title": "Pompa ciepła i kocioł gazowy zamiast jednego dużego urządzenia. Kiedy hybryda ma największy sens?",
+    "link": "https://globenergia.pl/pompa-ciepla-kociol-gazowy-ogrzewanie-hybrydowe/",
+    "summary": "<p>Pompa ciepła ogrzewa budynek, a kocioł gazowy przygotowuje ciepłą wodę. Kiedy warto połączyć oba urządzenia i jak uniknąć przewymiarowania pompy ciepła?</p>\n<p>Artykuł <a href=\"https://globenergia.pl/pompa-ciepla-kociol-gazowy-ogrzewanie-hybrydowe/\" rel=\"nofollow\">Pompa ciepła i kocioł gazowy zamiast jednego dużego urządzenia. Kiedy hybryda ma największy sens?</a> pochodzi z serwisu <a href=\"ht",
     "source_type": "news",
     "source_name": "GlobEnergia (波兰)",
     "region": "europe",
     "country": "PL",
     "language": "pl",
     "engagement": null,
-    "published": "2026-12-28T06:34:00+00:00"
+    "published": "2026-12-29T10:00:00+00:00"
   },
   {
-    "id": "036c0a36fdd0720f",
-    "title": "Pompa ciepła to nie tylko niższe rachunki. Ile warte są czas i komfort?",
-    "link": "https://globenergia.pl/pompa-ciepla-nizsze-rachunki-i-komfort/",
-    "summary": "<p>Wybór pompy ciepła często zaczyna się od pytania o koszty. Ile będzie kosztowało ogrzewanie? Jak szybko zwróci się inwestycja? Czy rachunki rzeczywiście będą niższe niż w przypadku dotychczasowego źródła ciepła? To ważne kwestie, ale nie pokazują wszystkich korzyści, jakie może przynieść zmiana systemu grzewczego. Pompa ciepła może bowiem wpłynąć również na codzienne funkcjonowanie domowników. ",
+    "id": "6573f60263a2e427",
+    "title": "Pompa ciepła w Niemczech kosztuje nawet 160 tys. zł. Dlaczego w Polsce jest tak dużo taniej?",
+    "link": "https://globenergia.pl/ceny-pomp-ciepla-polska-niemcy-roznice/",
+    "summary": "<p>W Polsce na instalację pompy ciepła powietrze-woda w domu jednorodzinnym trzeba przeznaczyć zazwyczaj od 40 do 70 tys. zł. Tymczasem w Niemczech średnia wartość analizowanych ofert przekracza 160 tys. zł. Skąd tak duża różnica? Okazuje się, że spore znaczenie mają nawet sposób wykonania fundamentu pod urządzenie i konstrukcja systemu dotacji.</p>\n<p>Artykuł <a href=\"https://globenergia.pl/ceny-",
     "source_type": "news",
     "source_name": "GlobEnergia (波兰)",
     "region": "europe",
     "country": "PL",
     "language": "pl",
     "engagement": null,
-    "published": "2026-12-28T05:34:00+00:00"
+    "published": "2026-12-29T07:02:00+00:00"
+  },
+  {
+    "id": "06e841477859b396",
+    "title": "ATS Offers Free Thermal Design Tools for Engineers",
+    "link": "https://www.achrnews.com/articles/167140-ats-offers-free-thermal-design-tools-for-engineers",
+    "summary": "Free online engineering tools help engineers evaluate thermal performance, size cooling components, and compare air and liquid cooling solutions for electronic equipment.",
+    "source_type": "news",
+    "source_name": "ACHR News (北美HVACR行业权威媒体)",
+    "region": "global",
+    "country": "",
+    "language": "",
+    "engagement": null,
+    "published": "2026-12-29T13:00:06+00:00"
+  },
+  {
+    "id": "fddd238a7b8ffe48",
+    "title": "Is the HVAC Gold Rush Over?",
+    "link": "https://www.achrnews.com/articles/167167-is-the-hvac-gold-rush-over",
+    "summary": "The days of bidding wars and eye-popping multiples may be fading, but HVAC contractors looking to sell are still finding plenty of willing buyers.",
+    "source_type": "news",
+    "source_name": "ACHR News (北美HVACR行业权威媒体)",
+    "region": "global",
+    "country": "",
+    "language": "",
+    "engagement": null,
+    "published": "2026-12-29T12:00:00+00:00"
   },
   {
     "id": "0b060655cd06c080",
@@ -297,96 +297,5 @@
     "language": "",
     "engagement": null,
     "published": "2026-12-23T12:00:00+00:00"
-  },
-  {
-    "id": "4f405571b59bce02",
-    "title": "METUS, EnergyHub Team Up to Expand Grid Flexibility",
-    "link": "https://www.achrnews.com/articles/167159-metus-energyhub-team-up-to-expand-grid-flexibility",
-    "summary": "Mitsubishi Electric is the first residential mini-split heat pump manufacturer to integrate with EnergyHub’s grid flexibility platform.",
-    "source_type": "news",
-    "source_name": "ACHR News (北美HVACR行业权威媒体)",
-    "region": "global",
-    "country": "",
-    "language": "",
-    "engagement": null,
-    "published": "2026-12-22T16:00:00+00:00"
-  },
-  {
-    "id": "0a929f5a801c7cbb",
-    "title": "National Pump Company Highlights Vertical Turbine Pumps for Data Center Cooling",
-    "link": "https://www.achrnews.com/articles/167098-national-pump-company-highlights-vertical-turbine-pumps-for-data-center-cooling",
-    "summary": "National Pump Company’s vertical turbine pumps support efficient, reliable data center cooling with quick-ship and engineered solutions.",
-    "source_type": "news",
-    "source_name": "ACHR News (北美HVACR行业权威媒体)",
-    "region": "global",
-    "country": "",
-    "language": "",
-    "engagement": null,
-    "published": "2026-12-22T14:30:50+00:00"
-  },
-  {
-    "id": "9d413337a6266eea",
-    "title": "Inside Modern VRF: How AI and Precision Engineering Solve HVAC’s Space, Sound and Energy Challenges",
-    "link": "https://www.achrnews.com/articles/167138-inside-modern-vrf-how-ai-and-precision-engineering-solve-hvacs-space-sound-and-energy-challenges",
-    "summary": "Facility managers and building owners face a constant balancing act between occupant comfort, stricter energy targets and tighter site constraints. For commercial buildings with fluctuating thermal loads, meeting these demands hinges on the technologies operating behind the scenes.",
-    "source_type": "news",
-    "source_name": "ACHR News (北美HVACR行业权威媒体)",
-    "region": "global",
-    "country": "",
-    "language": "",
-    "engagement": null,
-    "published": "2026-12-22T14:00:00+00:00"
-  },
-  {
-    "id": "09e41192217bc121",
-    "title": "A2L Refrigerants in Commercial Refrigeration",
-    "link": "https://www.achrnews.com/articles/167129-a2l-refrigerants-in-commercial-refrigeration",
-    "summary": "The transition to lower-global-warming-potential (GWP) refrigerants is reshaping commercial refrigeration. But for contractors, engineers and food retailers, selecting the right technology involves more than meeting a regulatory requirement.",
-    "source_type": "news",
-    "source_name": "ACHR News (北美HVACR行业权威媒体)",
-    "region": "global",
-    "country": "",
-    "language": "",
-    "engagement": null,
-    "published": "2026-12-22T14:00:00+00:00"
-  },
-  {
-    "id": "45fc67e39598881a",
-    "title": "The Clock is Ticking on the 2029 HFC Stepdown",
-    "link": "https://www.achrnews.com/blogs/17-opinions/post/167152-the-clock-is-ticking-on-the-2029-hfc-stepdown",
-    "summary": "With another major HFC phasedown approaching in 2029, the HVACR industry must address financial and logistical barriers to refrigerant recovery and reclamation.",
-    "source_type": "news",
-    "source_name": "ACHR News (北美HVACR行业权威媒体)",
-    "region": "global",
-    "country": "",
-    "language": "",
-    "engagement": null,
-    "published": "2026-12-22T12:00:00+00:00"
-  },
-  {
-    "id": "9b85a9cd8ba15934",
-    "title": "Survey Says the Contractor’s Word Carries Weight in HVAC Brand Decisions",
-    "link": "https://www.achrnews.com/articles/167141-survey-says-the-contractors-word-carries-weight-in-hvac-brand-decisions",
-    "summary": "Homeowners may enter the HVAC buying process with a preferred brand, but contractors often help determine what ultimately gets installed. New survey data reveals what carries the most weight in that decision.",
-    "source_type": "news",
-    "source_name": "ACHR News (北美HVACR行业权威媒体)",
-    "region": "global",
-    "country": "",
-    "language": "",
-    "engagement": null,
-    "published": "2026-12-22T12:00:00+00:00"
-  },
-  {
-    "id": "7bba1dc18e23e827",
-    "title": "Vendas de sistemas VRF crescem 12% no mercado nordestino",
-    "link": "https://revistadofrio.com.br/mercado-vrf-nordeste-crescimento-daikin-2026/",
-    "summary": "Construção civil, turismo e investimentos em infraestrutura impulsionaram a demanda por equipamentos de climatização comercial na região.",
-    "source_type": "news",
-    "source_name": "Revista do Frio (巴西)",
-    "region": "south_america",
-    "country": "BR",
-    "language": "pt",
-    "engagement": null,
-    "published": "2026-12-22T12:00:38+00:00"
   }
 ]
