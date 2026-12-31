@@ -14638,5 +14638,29 @@
     "sample_title": "HVAC Industry Outlook: What to Expect in 2027",
     "sample_link": "https://www.achrnews.com/articles/167156-hvac-industry-outlook-what-to-expect-in-2027",
     "keyword_validated": false
+  },
+  "r290 heat pump efficiency in sub-zero temperatures": {
+    "keyword": "R290 heat pump efficiency in sub-zero temperatures",
+    "region": "europe",
+    "product_category": "heat_pump",
+    "content_format": "case_study",
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "times_seen": 1,
+    "sample_title": "R290 heat pump proves itself in Arctic truckwash",
+    "sample_link": "https://www.coolingpost.com/features/r290-heat-pump-proves-itself-in-arctic-truckwash/",
+    "keyword_validated": false
+  },
+  "best practices for hvac installation and system diagnosis": {
+    "keyword": "best practices for HVAC installation and system diagnosis",
+    "region": "global",
+    "product_category": "both",
+    "content_format": "blog",
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "times_seen": 1,
+    "sample_title": "Doctor's Orders: The High-Performance Contractor",
+    "sample_link": "https://www.achrnews.com/articles/167165-doctors-orders-the-high-performance-contractor",
+    "keyword_validated": false
   }
 }
