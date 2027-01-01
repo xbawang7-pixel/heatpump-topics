@@ -1,5 +1,18 @@
 [
   {
+    "id": "3ef0cdee224b2f2e",
+    "title": "Hello 2027, farewell from the Cooling Post",
+    "link": "https://www.coolingpost.com/world-news/hello-2027-farewell-from-the-cooling-post/",
+    "summary": "<p>After over 13 years providing news and information to the global cooling sector, this last day of 2026 marks the closure of the Cooling Post. ...</p>\n<p class=\"text-end\"><a class=\"btn btn-outline-secondary picostrap-read-more-link mt-3\" href=\"https://www.coolingpost.com/world-news/hello-2027-farewell-from-the-cooling-post/\">Read More...</a></p>\n<p>The post <a href=\"https://www.coolingpost.com/w",
+    "source_type": "news",
+    "source_name": "Cooling Post (欧洲制冷/热泵行业媒体)",
+    "region": "europe",
+    "country": "UK",
+    "language": "en",
+    "engagement": null,
+    "published": "2026-12-31T21:00:44+00:00"
+  },
+  {
     "id": "cc539854a2cccbe7",
     "title": "Graeme Maidment awarded OBE",
     "link": "https://www.coolingpost.com/uk-news/graeme-maidment-awarded-obe/",
@@ -91,6 +104,32 @@
     "published": "2026-12-28T08:42:59+00:00"
   },
   {
+    "id": "57d46eb894dbbc5d",
+    "title": "Pompa ciepła minimum 3 metry od granicy działki. Kto może jeszcze korzystać ze starych przepisów?",
+    "link": "https://globenergia.pl/pompa-ciepla-odleglosc-od-granicy-dzialki/",
+    "summary": "<p>Na wąskich działkach znalezienie miejsca na pompę ciepła może być teraz trudniejsze. Co z urządzeniami zamontowanymi wcześniej przy ogrodzeniu? Część inwestorów może korzystać ze starych przepisów aż do marca 2028 roku.</p>\n<p>Artykuł <a href=\"https://globenergia.pl/pompa-ciepla-odleglosc-od-granicy-dzialki/\" rel=\"nofollow\">Pompa ciepła minimum 3 metry od granicy działki. Kto może jeszcze korzy",
+    "source_type": "news",
+    "source_name": "GlobEnergia (波兰)",
+    "region": "europe",
+    "country": "PL",
+    "language": "pl",
+    "engagement": null,
+    "published": "2026-12-31T11:54:00+00:00"
+  },
+  {
+    "id": "992917d17501a82e",
+    "title": "Po co każdemu własna pompa ciepła? Duńczycy postanowili wspólnie ogrzewać całe wsie",
+    "link": "https://globenergia.pl/pompy-ciepla-ogrzewanie-calych-wsi-dania/",
+    "summary": "<p>Mieszkańcy sześciu duńskich wsi postanowili pożegnać się z ogrzewaniem gazowym. Mogli indywidualnie zainwestować w pompy ciepła, jednak zdecydowali się na wspólne przedsięwzięcie. Budują własne ciepłownie, z których pierwsze dwie już dostarczają ciepło do domów. Czy podobne rozwiązanie sprawdziłoby się na polskiej wsi?</p>\n<p>Artykuł <a href=\"https://globenergia.pl/pompy-ciepla-ogrzewanie-calyc",
+    "source_type": "news",
+    "source_name": "GlobEnergia (波兰)",
+    "region": "europe",
+    "country": "PL",
+    "language": "pl",
+    "engagement": null,
+    "published": "2026-12-31T05:14:00+00:00"
+  },
+  {
     "id": "c667f4652d1b3663",
     "title": "Ta pompa ciepła zużywa 80% prądu w najtańszych godzinach. Jak ją ustawiono?",
     "link": "https://globenergia.pl/pompa-ciepla-taryfa-g13-jak-ustawic/",
@@ -102,6 +141,32 @@
     "language": "pl",
     "engagement": null,
     "published": "2026-12-30T10:12:00+00:00"
+  },
+  {
+    "id": "b21edb07acb6e4d2",
+    "title": "Trump Hits Refined Copper With 15% Tariff, Sending Prices Higher",
+    "link": "https://www.achrnews.com/articles/167177-trump-hits-refined-copper-with-15-tariff-sending-prices-higher",
+    "summary": "President Donald Trump announced a 15% tariff on imported refined copper beginning Jan. 1, 2027, rising to 30% in 2028 and raising material cost concerns across the HVAC and sheet metal industries.",
+    "source_type": "news",
+    "source_name": "ACHR News (北美HVACR行业权威媒体)",
+    "region": "global",
+    "country": "",
+    "language": "",
+    "engagement": null,
+    "published": "2026-12-31T17:41:17+00:00"
+  },
+  {
+    "id": "be0e56b372894137",
+    "title": "Johnson Controls Invests $3 Million to Help Close HVAC Skills Gap",
+    "link": "https://www.achrnews.com/articles/167169-johnson-controls-invests-3-million-to-help-close-hvac-skills-gap",
+    "summary": "Johnson Controls executive Todd Grabowski discusses what's holding back the HVAC workforce pipeline and how contractors of all sizes can help build it.",
+    "source_type": "news",
+    "source_name": "ACHR News (北美HVACR行业权威媒体)",
+    "region": "global",
+    "country": "",
+    "language": "",
+    "engagement": null,
+    "published": "2026-12-31T12:00:00+00:00"
   },
   {
     "id": "1bebd046d5f4f4b4",
@@ -208,16 +273,55 @@
     "published": "2026-12-25T12:00:00+00:00"
   },
   {
-    "id": "1bea645e8c7d0d90",
-    "title": "HVAC Industry Outlook: What to Expect in 2027",
-    "link": "https://www.achrnews.com/articles/167156-hvac-industry-outlook-what-to-expect-in-2027",
-    "summary": "ACHR NEWS spoke with manufacturers, technology experts, trainers, and marketing gurus to find out what 2027 has in store for the HVAC industry.",
+    "id": "6533e1368668fd82",
+    "title": "Chillventa 2026: Some business can only be done in person",
+    "link": "https://refrigerationandaircon.co.za/chillventa-2026-some-business-can-only-be-done-in-person/",
+    "summary": "<p>By Eamonn Ryan RACA Journal was on the floor at Chillventa 2026 in Nuremberg, tracking the technology that will shape refrigeration, air-conditioning and heat pump projects. An exhibition of this scale offers something no desk-based research can match: the chance to see equipment up close, hear how its makers position it, and test those positions  [...]</p>\n<p>The post <a href=\"https://refriger",
     "source_type": "news",
-    "source_name": "ACHR News (北美HVACR行业权威媒体)",
-    "region": "global",
-    "country": "",
-    "language": "",
+    "source_name": "RACA Journal (南非)",
+    "region": "africa",
+    "country": "ZA",
+    "language": "en",
     "engagement": null,
-    "published": "2026-12-24T12:00:00+00:00"
+    "published": "2027-01-01T05:00:43+00:00"
+  },
+  {
+    "id": "aa8bf15826d70642",
+    "title": "FRIGAIR Cape Town 2027: Exhibitors prepare to showcase the latest HVAC&R technologies",
+    "link": "https://refrigerationandaircon.co.za/frigair-cape-town-2027-exhibitors-prepare-to-showcase-the-latest-hvacr-technologies/",
+    "summary": "<p>By Eamonn Ryan With less than three months to go before FRIGAIR Cape Town 2027, a steadily growing number of exhibitors have confirmed their participation. RACA Journal will be profiling what visitors can expect to see from participating companies in the run-up to the exhibition. The countdown to FRIGAIR Cape Town 2027 is entering its  [...]</p>\n<p>The post <a href=\"https://refrigerationandairc",
+    "source_type": "news",
+    "source_name": "RACA Journal (南非)",
+    "region": "africa",
+    "country": "ZA",
+    "language": "en",
+    "engagement": null,
+    "published": "2027-01-01T04:00:38+00:00"
+  },
+  {
+    "id": "391cb2def197bc91",
+    "title": "Eurocool: From refrigeration to an air-conditioning-led business",
+    "link": "https://refrigerationandaircon.co.za/eurocool-from-refrigeration-to-an-air-conditioning-led-business/",
+    "summary": "<p>By Eamonn Ryan After reshaping itself around Gree, Eurocool is now chasing larger commercial projects, and it plans to win them by getting to consultants, developers and contractors early. When Eurocool’s general manager, Philip Theunissen, joined the company in 2018, it was a refrigeration business and nothing else. Today it is an air-conditioning business, and  [...]</p>\n<p>The post <a href=\"",
+    "source_type": "news",
+    "source_name": "RACA Journal (南非)",
+    "region": "africa",
+    "country": "ZA",
+    "language": "en",
+    "engagement": null,
+    "published": "2027-01-01T03:00:08+00:00"
+  },
+  {
+    "id": "4eb4c108aff4dd98",
+    "title": "From trade tests to occupational qualifications",
+    "link": "https://refrigerationandaircon.co.za/from-trade-tests-to-occupational-qualifications/",
+    "summary": "<p>By Eamonn Ryan This article summarises a SAIRAC TechTalk presentation by Grant Laidlaw of ACRA on the major changes taking place in South Africa’s HVAC&amp;R skills and qualification system. The presentation covered the newly implemented national Refrigeration Occupational Qualifications, including the different refrigeration contexts, the new air-conditioning and refrigeration qualification, t",
+    "source_type": "news",
+    "source_name": "RACA Journal (南非)",
+    "region": "africa",
+    "country": "ZA",
+    "language": "en",
+    "engagement": null,
+    "published": "2027-01-01T02:00:43+00:00"
   }
 ]
