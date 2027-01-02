@@ -65,19 +65,6 @@
     "published": "2026-12-28T13:15:35+00:00"
   },
   {
-    "id": "9343db01e2748b2c",
-    "title": "R290 heat pump proves itself in Arctic truckwash",
-    "link": "https://www.coolingpost.com/features/r290-heat-pump-proves-itself-in-arctic-truckwash/",
-    "summary": "<p>SWEDEN: A new Mitsubishi Electric R290 commercial heat pump is proving itself in sub-zero conditions to a truck washing facility in Junosuando, Sweden, 150km north of the Arctic Circle....</p>\n<p class=\"text-end\"><a class=\"btn btn-outline-secondary picostrap-read-more-link mt-3\" href=\"https://www.coolingpost.com/features/r290-heat-pump-proves-itself-in-arctic-truckwash/\">Read More...</a></p>\n<p",
-    "source_type": "news",
-    "source_name": "Cooling Post (欧洲制冷/热泵行业媒体)",
-    "region": "europe",
-    "country": "UK",
-    "language": "en",
-    "engagement": null,
-    "published": "2026-12-25T11:46:58+00:00"
-  },
-  {
     "id": "1d61f342bee801ea",
     "title": "ISH 2027: por qué conviene planificar la refrigeración al renovar la calefacción de un edificio",
     "link": "https://www.caloryfrio.com/ferias/refrigeracion-renovar-calefaccion-edificios-ish-2027.html",
@@ -102,6 +89,19 @@
     "language": "nl",
     "engagement": null,
     "published": "2026-12-28T08:42:59+00:00"
+  },
+  {
+    "id": "e53eb8354ce0b841",
+    "title": "Pompa ciepła nie musi pracować, gdy prąd jest najdroższy. Jak wykorzystać taryfy dynamiczne?",
+    "link": "https://globenergia.pl/pompa-ciepla-taryfy-dynamiczne/",
+    "summary": "<p>Pompa ciepła może ogrzewać dom wtedy, gdy prąd jest tańszy. Sprawdź, jak magazynowanie ciepła i automatyka pomagają wykorzystać taryfy dynamiczne.</p>\n<p>Artykuł <a href=\"https://globenergia.pl/pompa-ciepla-taryfy-dynamiczne/\" rel=\"nofollow\">Pompa ciepła nie musi pracować, gdy prąd jest najdroższy. Jak wykorzystać taryfy dynamiczne?</a> pochodzi z serwisu <a href=\"https://globenergia.pl\" rel=\"n",
+    "source_type": "news",
+    "source_name": "GlobEnergia (波兰)",
+    "region": "europe",
+    "country": "PL",
+    "language": "pl",
+    "engagement": null,
+    "published": "2027-01-01T10:42:16+00:00"
   },
   {
     "id": "57d46eb894dbbc5d",
@@ -130,17 +130,30 @@
     "published": "2026-12-31T05:14:00+00:00"
   },
   {
-    "id": "c667f4652d1b3663",
-    "title": "Ta pompa ciepła zużywa 80% prądu w najtańszych godzinach. Jak ją ustawiono?",
-    "link": "https://globenergia.pl/pompa-ciepla-taryfa-g13-jak-ustawic/",
-    "summary": "<p>Pompa ciepła zużywała aż 80% prądu w najtańszej strefie taryfy G13. Jak ustawiono urządzenie i czy podobne rozwiązanie sprawdzi się w każdym domu?</p>\n<p>Artykuł <a href=\"https://globenergia.pl/pompa-ciepla-taryfa-g13-jak-ustawic/\" rel=\"nofollow\">Ta pompa ciepła zużywa 80% prądu w najtańszych godzinach. Jak ją ustawiono?</a> pochodzi z serwisu <a href=\"https://globenergia.pl\" rel=\"nofollow\">GLO",
+    "id": "6e8758a1651daf93",
+    "title": "7 Refrigeration Industry Trends to Watch in 2027",
+    "link": "https://www.achrnews.com/articles/167135-7-refrigeration-industry-trends-to-watch-in-2027",
+    "summary": "Technician shortages, data center growth, and rising energy costs are among seven trends expected to shape refrigeration operations in 2027.",
     "source_type": "news",
-    "source_name": "GlobEnergia (波兰)",
-    "region": "europe",
-    "country": "PL",
-    "language": "pl",
+    "source_name": "ACHR News (北美HVACR行业权威媒体)",
+    "region": "global",
+    "country": "",
+    "language": "",
     "engagement": null,
-    "published": "2026-12-30T10:12:00+00:00"
+    "published": "2027-01-01T21:00:00+00:00"
+  },
+  {
+    "id": "4f472c70aaed3206",
+    "title": "The 2020s: Heat Pump Mania",
+    "link": "https://www.achrnews.com/articles/167171-the-2020s-heat-pump-mania",
+    "summary": "From billions in federal incentives to a changing political landscape, heat pumps emerged as one of the HVAC industry's biggest stories of the decade.",
+    "source_type": "news",
+    "source_name": "ACHR News (北美HVACR行业权威媒体)",
+    "region": "global",
+    "country": "",
+    "language": "",
+    "engagement": null,
+    "published": "2027-01-01T12:00:00+00:00"
   },
   {
     "id": "b21edb07acb6e4d2",
@@ -260,17 +273,56 @@
     "published": "2026-12-26T14:00:52+00:00"
   },
   {
-    "id": "bce4ac76bd519a71",
-    "title": "Doctor's Orders: The High-Performance Contractor",
-    "link": "https://www.achrnews.com/articles/167165-doctors-orders-the-high-performance-contractor",
-    "summary": "Brynn Cooksey Sr. challenges HVAC contractors to diagnose before they prescribe, verify system performance, and rethink how they deliver value to customers.",
+    "id": "ad362ac3713c1125",
+    "title": "From grid burden to strategic asset: Data centres and renewable energy",
+    "link": "https://refrigerationandaircon.co.za/from-grid-burden-to-strategic-asset-data-centres-and-renewable-energy/",
+    "summary": "<p>By Eamonn Ryan South Africa’s expanding data centre sector is placing heavy, constant demand on the grid, and a large share of that demand is the energy needed to keep servers cool. SolarAfrica’s Matthew Turner shows how solar, batteries and wheeled power could cut the cost and carbon intensity of running these facilities, and why  [...]</p>\n<p>The post <a href=\"https://refrigerationandaircon.c",
     "source_type": "news",
-    "source_name": "ACHR News (北美HVACR行业权威媒体)",
-    "region": "global",
-    "country": "",
-    "language": "",
+    "source_name": "RACA Journal (南非)",
+    "region": "africa",
+    "country": "ZA",
+    "language": "en",
     "engagement": null,
-    "published": "2026-12-25T12:00:00+00:00"
+    "published": "2027-01-01T09:00:23+00:00"
+  },
+  {
+    "id": "624342225d41d6a4",
+    "title": "EV cooling: A project management perspective",
+    "link": "https://refrigerationandaircon.co.za/ev-cooling-a-project-management-perspective/",
+    "summary": "<p>By Eugene le Roux, FSAIRAC, and Eamonn Ryan As electric vehicles (EVs) proliferate at speed, would it not make sense for those of us in the HVAC&amp;R industry to become more familiar with this technology? Perhaps we can take a somewhat cryptic look at the workings of its cooling system – and consider what this  [...]</p>\n<p>The post <a href=\"https://refrigerationandaircon.co.za/ev-cooling-a-pr",
+    "source_type": "news",
+    "source_name": "RACA Journal (南非)",
+    "region": "africa",
+    "country": "ZA",
+    "language": "en",
+    "engagement": null,
+    "published": "2027-01-01T08:00:58+00:00"
+  },
+  {
+    "id": "5c26c10db29bfe90",
+    "title": "Centralised cooling powers UMP’s growing West Campus",
+    "link": "https://refrigerationandaircon.co.za/centralised-cooling-powers-umps-growing-west-campus/",
+    "summary": "<p>By Eamonn Ryan, with technical input from Muteo Consulting (Midalo Makwarela, Pr Tech Eng | MSAIMechE; and Mthandazo Ngozo MSAIMechE) and Drew Martin: York sales engineer – chillers and airside. A 6.4MW York chiller plant cools the University of Mpumalanga’s West Campus, pairing central production with building-level pumping and BMS control. As the University of  [...]</p>\n<p>The post <a href=\"",
+    "source_type": "news",
+    "source_name": "RACA Journal (南非)",
+    "region": "africa",
+    "country": "ZA",
+    "language": "en",
+    "engagement": null,
+    "published": "2027-01-01T07:00:33+00:00"
+  },
+  {
+    "id": "0996faec108a0ee7",
+    "title": "Engineering efficient, AI-ready cooling in an unreliable grid",
+    "link": "https://refrigerationandaircon.co.za/engineering-efficient-ai-ready-cooling-in-an-unreliable-grid/",
+    "summary": "<p>By Eamonn Ryan At a time when AI is pushing rack densities to unprecedented levels and grid reliability remains a daily concern in much of Africa, Master Power Technologies (MPT) is positioning itself at the intersection of flexibility, scalability and efficiency. Speaking at the Pan African Data Centre conference and exhibition, Rory Reid, head of  [...]</p>\n<p>The post <a href=\"https://refrig",
+    "source_type": "news",
+    "source_name": "RACA Journal (南非)",
+    "region": "africa",
+    "country": "ZA",
+    "language": "en",
+    "engagement": null,
+    "published": "2027-01-01T06:00:00+00:00"
   },
   {
     "id": "6533e1368668fd82",
